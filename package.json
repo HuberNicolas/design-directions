@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "serve . --listen 4321",
     "lint": "npm run lint:html && npm run format:check",
-    "lint:html": "html-validate \"index.html\" \"directions/**/*.html\"",
+    "lint:html": "html-validate \"index.html\" \"directions/**/*.html\" \"formenatlas/*.html\"",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },

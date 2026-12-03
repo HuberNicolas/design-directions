@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formenatlas: ikonische Formen als Generatoren</title>
+    <meta
+      name="description"
+      content="Achtzehn ikonische grafische Formen, vom Liniennetzplan bis zum DNA-Chromatogramm, als kleine SVG-Generatoren."
+    />
+    <link rel="stylesheet" href="../assets/fonts.css" />
+    <link rel="stylesheet" href="atlas.css" />
+    <script type="module" src="atlas.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#tafeln">Zu den Tafeln</a>
+    <header class="masthead">
+      <p class="back"><a href="../index.html">Design Directions</a></p>
+      <h1>Formenatlas</h1>
+      <p class="lede">
+        Achtzehn Formen, die man auf einen Blick erkennt, auch ohne Beschriftung: ein Liniennetz,
+        ein EKG-Streifen, eine Lochkarte, ein gelber Wegweiser. Jede ist hier ein kleiner Generator,
+        der SVG ausgibt, mit ihrer Grammatik in drei Regeln.
+      </p>
+      <nav class="index" aria-labelledby="index-title">
+        <h2 id="index-title" class="sr-only">Verzeichnis</h2>
+        <ol id="verzeichnis"></ol>
+      </nav>
+    </header>
+    <main id="tafeln">
+      <noscript><p class="noscript">Die Tafeln werden mit JavaScript gezeichnet.</p></noscript>
+    </main>
+    <footer class="colophon">
+      <p>
+        Alle Formen sind nachgezeichnet nach ihrer Grammatik, nicht kopiert. Wo Zahlen oder Namen
+        erfunden sind, steht es auf der Tafel. Herkunft und Gebrauch je Form im
+        <a href="KATALOG.md">Katalog</a>.
+      </p>
+    </footer>
+  </body>
+</html>

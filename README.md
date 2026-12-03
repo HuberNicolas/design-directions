@@ -60,6 +60,15 @@ grids, no glyph icons, no fake textures).
 
 More seeds that did not make it yet are in [`docs/backlog.md`](docs/backlog.md).
 
+## Formenatlas
+
+[`formenatlas/`](formenatlas/) is a separate collection of iconic graphic forms: the octilinear
+transit diagram, the Swiss clock-face timetable node, a signal-box track panel, a Sanger DNA trace,
+an ECG strip, a weather chart with fronts, a punched card, a Swiss hiking signpost and ten more.
+Each form is a dependency-free ES module that returns an SVG string, most of them seeded. They are
+building blocks for new projects, not a site direction. See its [README](formenatlas/README.md) and
+[Katalog](formenatlas/KATALOG.md).
+
 ## What each direction contains
 
 ```
