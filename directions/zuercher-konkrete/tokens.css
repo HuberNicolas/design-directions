@@ -1,0 +1,17 @@
+/* Zürcher Konkrete: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  --white: #f7f6f2;
+  --black: #111111;
+  --grey: #6b6b66;
+  --line: rgba(17, 17, 17, 0.16);
+
+  --red: #d6302b;
+  --orange: #ef8a1f;
+  --yellow: #f3c300;
+  --green: #23955a;
+  --blue: #2457c5;
+  --violet: #6a3fb2;
+
+  --font: "Inter Tight", system-ui, sans-serif;
+  --module: 8px;
+}

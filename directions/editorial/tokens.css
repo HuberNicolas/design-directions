@@ -1,0 +1,25 @@
+/* Editorial (standard): design tokens. */
+:root {
+  color-scheme: light dark;
+  --paper: #fbfaf7;
+  --ink: #1b1a18;
+  --ink-dim: #5c5952;
+  --rule: rgba(27, 26, 24, 0.14);
+  --accent: #b4442a;
+  --code-bg: #f1eee7;
+
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+  --font-serif: "Crimson Pro", Georgia, serif;
+  --font-code: "Geist Mono", ui-monospace, monospace;
+  --measure: 66ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141311;
+    --ink: #ece8df;
+    --ink-dim: #a7a297;
+    --rule: rgba(236, 232, 223, 0.14);
+    --accent: #e8866d;
+    --code-bg: #1e1c19;
+  }
+}

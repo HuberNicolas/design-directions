@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kunstkammer · Neun Muster</title>
+    <meta
+      name="description"
+      content="Designrichtung für das Design Patterns Cheatsheet: ein Auktionskatalog am Vorabend der Premiere."
+    />
+    <meta name="theme-color" content="#17110d" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-chev" viewBox="0 0 14 14">
+        <path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" />
+      </symbol>
+    </svg>
+
+    <header class="playbill wrap">
+      <p class="sc">Auktion am Vorabend der Premiere</p>
+      <h1>Neun Muster</h1>
+      <p class="rule sc">Lose 1 bis 9</p>
+      <p class="sub">
+        Aus der Sammlung von Nicolas Huber, angelegt im Juli 2023. Jedes Muster in einer kurzen,
+        lauffähigen Python-Datei.
+      </p>
+
+      <nav class="plan" aria-label="Grundriss des Hauses">
+        <svg viewBox="0 0 560 120">
+          <a href="#foyer">
+            <rect x="2" y="20" width="170" height="80" />
+            <text x="87" y="66" text-anchor="middle">Foyer</text>
+          </a>
+          <a href="#galerie">
+            <rect x="190" y="20" width="180" height="80" />
+            <text x="280" y="66" text-anchor="middle">Galerie</text>
+          </a>
+          <a href="#buehne">
+            <rect x="388" y="2" width="170" height="116" />
+            <text x="473" y="66" text-anchor="middle">Bühne</text>
+          </a>
+          <path class="door" d="M172 60h18M370 60h18" />
+        </svg>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <!-- Foyer: creational -->
+      <section class="room" id="foyer" aria-labelledby="foyer-t">
+        <div class="room-head">
+          <span class="sc">Erster Raum · Erzeugungsmuster</span>
+          <h2 id="foyer-t">Das Foyer</h2>
+          <p>Wie Dinge entstehen, bevor der Vorhang aufgeht.</p>
+        </div>
+
+        <article class="lot lot--feature">
+          <figure class="frame">
+            <div class="painting">
+              <svg
+                viewBox="0 0 300 225"
+                role="img"
+                aria-label="Ein Haus entsteht in drei Schritten: Fundament, Wände, Dach"
+              >
+                <g stroke="#3b2f25" stroke-width="2.5" stroke-linejoin="round">
+                  <rect x="40" y="170" width="70" height="20" fill="#3b2f25" opacity=".85" />
+                  <rect x="120" y="170" width="70" height="20" fill="#3b2f25" opacity=".85" />
+                  <rect x="120" y="120" width="70" height="50" fill="#2b4a9b" />
+                  <rect x="200" y="170" width="70" height="20" fill="#3b2f25" opacity=".85" />
+                  <rect x="200" y="120" width="70" height="50" fill="#2b4a9b" />
+                  <path d="M195 120 235 82 275 120Z" fill="#a33a2c" />
+                  <rect x="226" y="140" width="16" height="30" fill="#e1bf55" />
+                </g>
+                <g fill="none" stroke="#3b2f25" stroke-width="1.5" stroke-dasharray="4 5">
+                  <path d="M112 150h6M192 110h6" />
+                </g>
+              </svg>
+            </div>
+          </figure>
+          <div class="entry">
+            <span class="sc">Los 1</span>
+            <h3>Builder, oder: Haus im Bau</h3>
+            <p class="intent">Ein komplexes Objekt Schritt für Schritt bauen.</p>
+            <p class="repo">
+              Im Repository: ein Architekt lässt einen HouseBuilder ein Haus errichten, Teil um
+              Teil.
+            </p>
+            <a
+              href="https://github.com/HuberNicolas/design-patterns-cheatsheet/blob/main/creational/builder.py"
+              >builder.py ansehen</a
+            >
+            <details>
+              <summary>
+                <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+              </summary>
+              <p class="q">
+                Ein Architekt, ein Haus, viele Schritte, und erst am Ende steht es. Welches Muster?
+              </p>
+              <p class="a">
+                <span class="stamp">Zu&shy;schlag</span>Builder: Die Konstruktion ist von der
+                Darstellung getrennt.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <div class="lots-pair">
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Eine Fabrik liefert ein Baumhaus und einen Wolkenkratzer"
+                >
+                  <g stroke="#3b2f25" stroke-width="2.5" stroke-linejoin="round">
+                    <path d="M30 180V110l30 18v-18l30 18V80h16v100Z" fill="#3b2f25" opacity=".85" />
+                    <path d="M120 140h40" fill="none" />
+                    <path d="M152 132l10 8-10 8" fill="none" />
+                    <rect x="236" y="70" width="34" height="110" fill="#2b4a9b" />
+                    <path d="M200 180v-26M184 156l16-22 16 22Z" fill="#e1bf55" />
+                    <path d="M200 180v-24" stroke-width="4" />
+                  </g>
+                  <g fill="#ece6d6">
+                    <rect x="244" y="84" width="6" height="8" />
+                    <rect x="256" y="84" width="6" height="8" />
+                    <rect x="244" y="104" width="6" height="8" />
+                    <rect x="256" y="104" width="6" height="8" />
+                  </g>
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 2</span>
+              <h3>Factory</h3>
+              <p class="intent">
+                Objekte über eine Methode erzeugen, damit Aufrufer keine konkreten Klassen kennen.
+              </p>
+              <p class="repo">
+                Im Repository: eine HouseFactory baut Baumhäuser und Wolkenkratzer.
+              </p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">
+                  Wer bestellt, nennt nur die Art des Hauses. Welche Klasse entsteht, entscheidet
+                  ein anderer.
+                </p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Factory.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Viele Pfeile zeigen auf ein einziges Radio"
+                >
+                  <g stroke="#3b2f25" stroke-width="2.5" stroke-linejoin="round" fill="none">
+                    <path d="M40 40 112 92M260 40l-72 52M40 190l72-52M260 190l-72-52" />
+                  </g>
+                  <rect
+                    x="110"
+                    y="84"
+                    width="80"
+                    height="58"
+                    rx="6"
+                    fill="#a33a2c"
+                    stroke="#3b2f25"
+                    stroke-width="2.5"
+                  />
+                  <circle
+                    cx="168"
+                    cy="113"
+                    r="14"
+                    fill="#e1bf55"
+                    stroke="#3b2f25"
+                    stroke-width="2.5"
+                  />
+                  <path d="M122 100h24M122 112h24M122 124h24" stroke="#ece6d6" stroke-width="3" />
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 3</span>
+              <h3>Singleton</h3>
+              <p class="intent">Genau eine Instanz, mit einem globalen Zugriffspunkt.</p>
+              <p class="repo">
+                Im Repository: die RadioSettings, die es im ganzen Haus nur einmal gibt.
+              </p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">Wie viele Radioeinstellungen gibt es im ganzen Haus?</p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Genau eine: Singleton.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Galerie: structural -->
+      <section class="room" id="galerie" aria-labelledby="galerie-t">
+        <div class="room-head">
+          <span class="sc">Zweiter Raum · Strukturmuster</span>
+          <h2 id="galerie-t">Die Galerie</h2>
+          <p>Wie Teile zusammenpassen, die nicht füreinander gemacht wurden.</p>
+        </div>
+
+        <article class="lot lot--feature">
+          <figure class="frame">
+            <div class="painting">
+              <svg
+                viewBox="0 0 300 225"
+                role="img"
+                aria-label="Eine Tasse Kaffee, umhüllt von Milch, umhüllt von Zucker"
+              >
+                <g stroke="#3b2f25" stroke-width="2.5" stroke-linejoin="round">
+                  <path d="M60 70h150l-14 110H74Z" fill="#a33a2c" />
+                  <path d="M76 86h118l-11 82H87Z" fill="#ece6d6" />
+                  <path d="M92 102h86l-8 54h-70Z" fill="#3b2f25" />
+                  <path d="M210 92c34 0 34 52 0 52" fill="none" stroke-width="6" />
+                </g>
+                <path
+                  d="M110 58c-6-10 6-14 0-26M140 58c-6-10 6-14 0-26M170 58c-6-10 6-14 0-26"
+                  fill="none"
+                  stroke="#2b4a9b"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </figure>
+          <div class="entry">
+            <span class="sc">Los 4</span>
+            <h3>Decorator, oder: Kaffee mit Milch und Zucker</h3>
+            <p class="intent">
+              Verhalten hinzufügen, indem man ein Objekt umhüllt, ohne seine Klasse zu ändern.
+            </p>
+            <p class="repo">
+              Im Repository: ein BasicCoffee, zuerst in Milch, dann in Zucker gehüllt.
+            </p>
+            <a
+              href="https://github.com/HuberNicolas/design-patterns-cheatsheet/blob/main/structural/decorator.py"
+              >decorator.py ansehen</a
+            >
+            <details>
+              <summary>
+                <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+              </summary>
+              <p class="q">Milch, dann Zucker, und der Kaffee weiss von nichts.</p>
+              <p class="a"><span class="stamp">Zu&shy;schlag</span>Decorator.</p>
+            </details>
+          </div>
+        </article>
+
+        <div class="lots-pair">
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Ein Schweizer Stecker, ein Adapter, eine europäische Steckdose"
+                >
+                  <g stroke="#3b2f25" stroke-width="2.5" stroke-linejoin="round">
+                    <path d="M40 84h44l14 28-14 28H40l-14-28Z" fill="#a33a2c" />
+                    <rect x="124" y="92" width="52" height="40" fill="#e1bf55" />
+                    <circle cx="232" cy="112" r="34" fill="#2b4a9b" />
+                  </g>
+                  <g fill="#ece6d6">
+                    <circle cx="52" cy="104" r="4" />
+                    <circle cx="72" cy="104" r="4" />
+                    <circle cx="62" cy="122" r="4" />
+                    <circle cx="220" cy="112" r="5" />
+                    <circle cx="244" cy="112" r="5" />
+                  </g>
+                  <path d="M98 112h26M176 112h22" stroke="#3b2f25" stroke-width="2.5" />
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 5</span>
+              <h3>Adapter</h3>
+              <p class="intent">Eine Schnittstelle in die übersetzen, die ein Client erwartet.</p>
+              <p class="repo">
+                Im Repository: ein Schweizer Stecker in einer europäischen Steckdose.
+              </p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">Ein Schweizer Stecker, eine europäische Steckdose. Wer vermittelt?</p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Adapter.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Eine schlichte Fassade mit einer Tür, dahinter eine Reihe von Speicherzellen"
+                >
+                  <g stroke="#3b2f25" stroke-width="2" fill="#2b4a9b" opacity=".55">
+                    <rect x="40" y="40" width="28" height="28" />
+                    <rect x="72" y="40" width="28" height="28" />
+                    <rect x="104" y="40" width="28" height="28" />
+                    <rect x="136" y="40" width="28" height="28" />
+                    <rect x="168" y="40" width="28" height="28" />
+                    <rect x="200" y="40" width="28" height="28" />
+                    <rect x="232" y="40" width="28" height="28" />
+                  </g>
+                  <rect
+                    x="70"
+                    y="80"
+                    width="160"
+                    height="110"
+                    fill="#e1bf55"
+                    stroke="#3b2f25"
+                    stroke-width="2.5"
+                  />
+                  <rect
+                    x="134"
+                    y="132"
+                    width="32"
+                    height="58"
+                    fill="#a33a2c"
+                    stroke="#3b2f25"
+                    stroke-width="2.5"
+                  />
+                  <path d="M92 104h36M172 104h36" stroke="#3b2f25" stroke-width="2.5" />
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 6</span>
+              <h3>Facade</h3>
+              <p class="intent">Eine einfache Schnittstelle vor ein komplexes Subsystem stellen.</p>
+              <p class="repo">
+                Im Repository: ein Stack mit push und pop vor einem dynamischen Array.
+              </p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">Vorne nur push und pop, dahinter ein ganzes Array.</p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Facade.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bühne: behavioural -->
+      <section class="room" id="buehne" aria-labelledby="buehne-t">
+        <div class="room-head">
+          <span class="sc">Dritter Raum · Verhaltensmuster</span>
+          <h2 id="buehne-t">Die Bühne</h2>
+          <p>Wer mit wem spricht, wenn das Stück läuft.</p>
+        </div>
+
+        <article class="lot lot--feature">
+          <figure class="frame">
+            <div class="painting">
+              <svg
+                viewBox="0 0 300 225"
+                role="img"
+                aria-label="Ein Kanal oben, Linien führen zu vier Abonnenten darunter"
+              >
+                <g stroke="#3b2f25" stroke-width="2.5" fill="none">
+                  <path d="M150 74 60 150M150 74l-30 76M150 74l30 76M150 74l90 76" />
+                </g>
+                <circle
+                  cx="150"
+                  cy="56"
+                  r="26"
+                  fill="#a33a2c"
+                  stroke="#3b2f25"
+                  stroke-width="2.5"
+                />
+                <path d="M142 44v24l20-12Z" fill="#ece6d6" />
+                <g stroke="#3b2f25" stroke-width="2.5">
+                  <circle cx="60" cy="166" r="16" fill="#2b4a9b" />
+                  <circle cx="120" cy="166" r="16" fill="#e1bf55" />
+                  <circle cx="180" cy="166" r="16" fill="#2b4a9b" />
+                  <circle cx="240" cy="166" r="16" fill="#e1bf55" />
+                </g>
+              </svg>
+            </div>
+          </figure>
+          <div class="entry">
+            <span class="sc">Los 7</span>
+            <h3>Observer, oder: Der Kanal geht live</h3>
+            <p class="intent">Ändert sich ein Objekt, erfahren es alle Abonnenten automatisch.</p>
+            <p class="repo">
+              Im Repository: ein TwitchChannel benachrichtigt seine TwitchSubscriber.
+            </p>
+            <a
+              href="https://github.com/HuberNicolas/design-patterns-cheatsheet/blob/main/behavioural/observer.py"
+              >observer.py ansehen</a
+            >
+            <details>
+              <summary>
+                <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+              </summary>
+              <p class="q">Ein Kanal geht live, und alle erfahren es, ohne nachzufragen.</p>
+              <p class="a"><span class="stamp">Zu&shy;schlag</span>Observer.</p>
+            </details>
+          </div>
+        </article>
+
+        <div class="lots-pair">
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Ein Binärbaum, ein gelber Pfad besucht die Knoten der Reihe nach"
+                >
+                  <g stroke="#3b2f25" stroke-width="2.5">
+                    <path
+                      d="M150 50 90 110M150 50l60 60M90 110l-34 60M90 110l34 60M210 110l34 60"
+                    />
+                  </g>
+                  <path
+                    d="M56 170 90 110 124 170M124 170 150 50"
+                    fill="none"
+                    stroke="#e1bf55"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                    opacity=".9"
+                  />
+                  <g stroke="#3b2f25" stroke-width="2.5" fill="#2b4a9b">
+                    <circle cx="150" cy="50" r="15" />
+                    <circle cx="90" cy="110" r="15" />
+                    <circle cx="210" cy="110" r="15" />
+                    <circle cx="56" cy="170" r="15" />
+                    <circle cx="124" cy="170" r="15" />
+                    <circle cx="244" cy="170" r="15" />
+                  </g>
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 8</span>
+              <h3>Iterator</h3>
+              <p class="intent">
+                Die Elemente einer Sammlung einzeln durchgehen, ohne ihre Struktur offenzulegen.
+              </p>
+              <p class="repo">Im Repository: ein BinaryTreeIterator wandert durch einen Baum.</p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">Durch den Baum gehen, ohne seine Äste zu kennen.</p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Iterator.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="lot">
+            <figure class="frame">
+              <div class="painting">
+                <svg
+                  viewBox="0 0 300 225"
+                  role="img"
+                  aria-label="Eine Reihe von Werten läuft durch einen Rahmen, in den drei austauschbare Filter passen"
+                >
+                  <g stroke="#3b2f25" stroke-width="2.5">
+                    <rect x="26" y="96" width="26" height="26" fill="#2b4a9b" />
+                    <rect x="58" y="96" width="26" height="26" fill="#a33a2c" />
+                    <rect x="90" y="96" width="26" height="26" fill="#2b4a9b" />
+                    <rect
+                      x="130"
+                      y="70"
+                      width="40"
+                      height="80"
+                      fill="none"
+                      stroke-dasharray="6 5"
+                    />
+                    <rect x="136" y="88" width="28" height="44" fill="#e1bf55" />
+                    <rect x="186" y="96" width="26" height="26" fill="#2b4a9b" />
+                    <rect x="218" y="96" width="26" height="26" fill="#2b4a9b" />
+                    <rect x="120" y="170" width="20" height="32" fill="#a33a2c" />
+                    <rect x="146" y="170" width="20" height="32" fill="#ece6d6" />
+                    <rect x="172" y="170" width="20" height="32" fill="#2b4a9b" />
+                  </g>
+                </svg>
+              </div>
+            </figure>
+            <div class="entry">
+              <span class="sc">Los 9</span>
+              <h3>Strategy</h3>
+              <p class="intent">
+                Austauschbare Algorithmen in eigene Klassen packen und zur Laufzeit wählen.
+              </p>
+              <p class="repo">
+                Im Repository: Filter, die negative, gerade oder ungerade Werte entfernen.
+              </p>
+              <details>
+                <summary>
+                  <svg aria-hidden="true"><use href="#i-chev" /></svg>Rätsel
+                </summary>
+                <p class="q">
+                  Negative, gerade oder ungerade Zahlen entfernen, je nach Laune des Abends.
+                </p>
+                <p class="a"><span class="stamp">Zu&shy;schlag</span>Strategy.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon wrap">
+      Designrichtung «Kunstkammer», eine Studie. Alle Beispiele aus
+      <a href="https://github.com/HuberNicolas/design-patterns-cheatsheet"
+        >design-patterns-cheatsheet</a
+      >. · <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

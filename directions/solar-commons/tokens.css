@@ -1,0 +1,62 @@
+/* Solar Commons: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  color-scheme: light dark;
+
+  --ground: #f4f2ea;
+  --surface: #fbfaf5;
+  --ink: #0f2621;
+  --ink-dim: #44574f;
+  --ink-faint: #5d6e66;
+  --line: rgba(15, 38, 33, 0.14);
+  --line-strong: rgba(15, 38, 33, 0.32);
+  --chlorophyll: #137a4f;
+  --on-chlorophyll: #ffffff;
+  --sun: #f2b632;
+  --sun-tint: rgba(242, 182, 50, 0.18);
+  --track: rgba(15, 38, 33, 0.08);
+
+  --font-wide: "Michroma", "Geist", sans-serif;
+  --font-ui: "Geist", system-ui, -apple-system, sans-serif;
+  --font-data: "Geist Mono", ui-monospace, monospace;
+
+  --r-control: 12px;
+  --r-panel: 22px;
+  --gap: clamp(16px, 2vw, 24px);
+  --pad: clamp(20px, 2.4vw, 32px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --sdg-1: #e5243b;
+  --sdg-2: #dda63a;
+  --sdg-3: #4c9f38;
+  --sdg-4: #c5192d;
+  --sdg-5: #ff3a21;
+  --sdg-6: #26bde2;
+  --sdg-7: #fcc30b;
+  --sdg-8: #a21942;
+  --sdg-9: #fd6925;
+  --sdg-10: #dd1367;
+  --sdg-11: #fd9d24;
+  --sdg-12: #bf8b2e;
+  --sdg-13: #3f7e44;
+  --sdg-14: #0a97d9;
+  --sdg-15: #56c02b;
+  --sdg-16: #00689d;
+  --sdg-17: #19486a;
+}
+
+/* Night shift */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0b1714;
+    --surface: #11211d;
+    --ink: #e8efe9;
+    --ink-dim: #a9bab2;
+    --ink-faint: #82958c;
+    --line: rgba(232, 239, 233, 0.12);
+    --line-strong: rgba(232, 239, 233, 0.3);
+    --chlorophyll: #4fd69a;
+    --on-chlorophyll: #062016;
+    --sun-tint: rgba(242, 182, 50, 0.16);
+    --track: rgba(232, 239, 233, 0.08);
+  }
+}

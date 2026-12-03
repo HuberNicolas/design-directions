@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Höhenkurven · Blatt 842</title>
+    <meta
+      name="description"
+      content="Designrichtung: Dichtekarten als Wanderkarte. Cluster sind Gipfel, fehlende Werte ein See, Ausreisser Hütten."
+    />
+    <meta name="theme-color" content="#f3efe4" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="map.js"></script>
+  </head>
+  <body>
+    <main class="sheet">
+      <figure class="map-wrap">
+        <svg
+          id="map"
+          viewBox="0 0 960 680"
+          role="img"
+          aria-label="Dichtekarte mit vier Clustern als Gipfeln: Gipfel Nord mit 312 Punkten, Ostgrat mit 268, Südhorn mit 171, Westkopf mit 91. Unten ein See für fehlende Werte, vier Ausreisser als Hütten, ein markierter Weg verbindet die Gipfel."
+        ></svg>
+        <figcaption>
+          Synthetische Daten: 842 Punkte in vier Clustern. Höhe bedeutet Punktdichte.
+        </figcaption>
+      </figure>
+
+      <aside class="margin" aria-label="Kartenrand">
+        <div class="title-block">
+          <span class="sheet-no">Blatt 842 · Dichtekarte</span>
+          <h1>Höhenkurven</h1>
+          <p>Wie sich 842 Profile im Raum der ersten zwei Hauptkomponenten verteilen.</p>
+        </div>
+
+        <section aria-labelledby="leg">
+          <h2 id="leg">Legende</h2>
+          <dl class="legend">
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <path d="M2 14c10-10 30-10 40 0" fill="none" stroke="#b07a43" stroke-width="1" />
+              </svg>
+            </dt>
+            <dd>Höhenkurve: gleiche Dichte</dd>
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <path d="M2 14c10-10 30-10 40 0" fill="none" stroke="#8a5a2b" stroke-width="2" />
+              </svg>
+            </dt>
+            <dd>Zählkurve, jede fünfte, mit Anteil am Maximum</dd>
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <path d="M22 4l8 14H14z" fill="#22201b" />
+              </svg>
+            </dt>
+            <dd>Gipfel: ein Cluster, mit Anzahl Punkte</dd>
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <rect x="18" y="7" width="8" height="8" fill="#22201b" />
+              </svg>
+            </dt>
+            <dd>Hütte: ein Ausreisser</dd>
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <ellipse cx="22" cy="11" rx="18" ry="8" fill="#cfe3f1" stroke="#3a86c8" />
+              </svg>
+            </dt>
+            <dd>See: Bereich ohne gültige Werte</dd>
+            <dt>
+              <svg viewBox="0 0 44 22" aria-hidden="true">
+                <path d="M2 11h40" stroke="#fff" stroke-width="5" />
+                <path d="M2 11h40" stroke="#d1352b" stroke-width="2.5" stroke-dasharray="9 6" />
+              </svg>
+            </dt>
+            <dd>Weg: kürzeste Route zwischen den Clustern</dd>
+          </dl>
+        </section>
+
+        <section class="scale" aria-labelledby="sc">
+          <h2 id="sc">Massstab</h2>
+          <svg
+            viewBox="0 0 220 34"
+            role="img"
+            aria-label="Massstab: 100 Pixel entsprechen einer Standardabweichung"
+          >
+            <rect x="1" y="4" width="50" height="8" fill="#22201b" />
+            <rect x="51" y="4" width="50" height="8" fill="none" stroke="#22201b" />
+            <rect x="101" y="4" width="50" height="8" fill="#22201b" />
+            <text x="1" y="28">0</text>
+            <text x="92" y="28">1 σ</text>
+            <text x="140" y="28">1.5 σ</text>
+          </svg>
+        </section>
+
+        <p class="note">
+          Eine Studie. Höhe ist Dichte, nicht Wichtigkeit. Für echte Daten:
+          <code>d3.contourDensity</code>
+          auf die Projektion anwenden, Gipfel nach Cluster-Labels benennen.
+          <br /><a href="../../">Zurück zu allen Richtungen</a>
+        </p>
+      </aside>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+/* Kunstkammer: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  color-scheme: dark;
+
+  --night: #17110d;
+  --umber: #2a1e16;
+  --velvet: #4a1a20;
+  --gold: #c8a45a;
+  --gold-light: #e6cf96;
+  --cream: #efe6d2;
+  --cream-dim: #bfb39a;
+
+  /* Painting palette: only inside frames */
+  --pearl: #ece6d6;
+  --ultramarine: #2b4a9b;
+  --lead-tin: #e1bf55;
+  --madder: #a33a2c;
+  --shadow-ink: #3b2f25;
+
+  --font-display: "Cormorant", Georgia, serif;
+  --font-sc: "Cormorant SC", "Cormorant", serif;
+  --font-body: "Crimson Pro", Georgia, serif;
+
+  --section: clamp(80px, 11vw, 150px);
+  --measure: 62ch;
+  --hang: 18px 30px 50px -20px rgba(0, 0, 0, 0.75);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

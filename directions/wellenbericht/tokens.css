@@ -1,0 +1,20 @@
+/* Wellenbericht: design tokens. */
+:root {
+  --foam: #f6f3ec;
+  --sand: #eadfc6;
+  --deep: #0d3b4a;
+  --sea: #1f6f84;
+  --shallow: #7fbcc4;
+  --ink: #10252c;
+  --ink-dim: #4a6066;
+  --line: rgba(16, 37, 44, 0.14);
+  --good: #1d8a6e;
+  --fair: #c99712;
+  --poor: #c4553b;
+
+  --font-verdict: "Unbounded", sans-serif;
+  --font-ui: "Figtree", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+  --r-card: 16px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

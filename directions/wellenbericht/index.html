@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wellenbericht · Praia do Exemplo</title>
+    <meta
+      name="description"
+      content="Freie Designstudie: ein Surf-Report, in dem jede Prognose als echte Welle gezeichnet ist."
+    />
+    <meta name="theme-color" content="#f6f3ec" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="waves.js"></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="spot">
+        <div>
+          <h1>Praia do Exemplo</h1>
+          <p>Beachbreak · erfundener Spot, erfundene Daten</p>
+        </div>
+        <p>Aktualisiert 06:00</p>
+      </header>
+
+      <section class="verdict" aria-labelledby="v">
+        <div>
+          <p class="label">Beste Session</p>
+          <h2 id="v">Samstag früh: <em>gut</em></h2>
+          <p class="why">
+            Langer Groundswell aus Nordwest, ablandiger Wind bis etwa 10 Uhr, Flut steigt durch die
+            Session.
+          </p>
+        </div>
+        <dl class="window">
+          <div>
+            <dt>Höhe</dt>
+            <dd>1.9 m</dd>
+          </div>
+          <div>
+            <dt>Periode</dt>
+            <dd>15 s</dd>
+          </div>
+          <div>
+            <dt>Fenster</dt>
+            <dd>07–10</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="h">
+        <div class="horizon-head">
+          <h2 id="h">Die Woche, als Wellen gezeichnet</h2>
+          <p>Höhe = Höhe, Wellenlänge = Periode, Gischt = Wind · Skala 0–2.5 m</p>
+        </div>
+        <ul id="horizon"></ul>
+      </section>
+
+      <section class="tide" aria-labelledby="t">
+        <div>
+          <h2 id="t">Gezeiten Samstag</h2>
+          <p>Hochwasser 11:40, Niedrigwasser 04:30 und 18:50.</p>
+        </div>
+        <svg
+          viewBox="0 0 600 120"
+          role="img"
+          aria-label="Tidenkurve: Niedrigwasser um 04:30, Hochwasser um 11:40, Niedrigwasser um 18:50"
+        >
+          <rect x="175" y="0" width="75" height="100" fill="rgba(29,138,110,.18)" />
+          <path
+            d="M0 70 C60 100 90 104 133 96 S230 20 292 16 S400 60 446 92 S560 70 600 50"
+            fill="none"
+            stroke="#1f6f84"
+            stroke-width="3"
+          />
+          <line x1="0" y1="100" x2="600" y2="100" stroke="rgba(16,37,44,.25)" />
+          <text x="0" y="116">00</text>
+          <text x="146" y="116">06</text>
+          <text x="294" y="116">12</text>
+          <text x="444" y="116">18</text>
+          <text x="578" y="116">24</text>
+          <text x="180" y="14">Session</text>
+        </svg>
+      </section>
+    </main>
+    <footer class="foot wrap">
+      Freie Designstudie «Wellenbericht». Spot und Zahlen sind erfunden.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

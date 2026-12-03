@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Heart Disease, revisited · Editorial</title>
+    <meta
+      name="description"
+      content="Standard design direction: a calm long-read layout, shown with a write-up of the Heart Disease rewrite."
+    />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <div class="masthead"><a href="../../">Nicolas Huber · Notes</a></div>
+
+      <header class="title">
+        <h1>Heart Disease, revisited</h1>
+        <p class="dek">
+          Our first data science project had wonderful accuracy. Five years later I found out why,
+          and it was not a good reason.
+        </p>
+        <p class="meta">Data science · 2021, rewritten 2026 · 5 min read</p>
+      </header>
+
+      <nav class="toc" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#too-good">Too good to be true</a></li>
+          <li><a href="#leak">Where the leak was</a></li>
+          <li><a href="#rewrite">The rewrite</a></li>
+          <li><a href="#learned">What I took from it</a></li>
+        </ol>
+      </nav>
+
+      <article class="article">
+        <p class="lead">
+          In 2021, as students at UZH, we trained classifiers on a heart disease dataset and were
+          proud of the numbers. The models looked excellent. In 2026 I opened the notebooks again to
+          clean them up, and the first thing I noticed was that they looked <em>too</em> excellent.
+        </p>
+
+        <h2 id="too-good">Too good to be true</h2>
+        <p>
+          Medical prediction from a handful of risk factors is hard. When a simple model on tabular
+          data seems to solve it, the honest first question is not “which model is best?” but “what
+          is the model seeing that it should not?”.
+          <span class="note-ref">1</span>
+          <span class="side"
+            ><b>1</b> A rule of thumb worth keeping: suspicion should grow with the score, not
+            shrink.</span
+          >
+        </p>
+
+        <h2 id="leak">Where the leak was</h2>
+        <p>
+          The answer was target leakage: information that is only known once the diagnosis exists
+          had found its way into the features. The model was not predicting heart disease; it was
+          reading the answer off a column.
+        </p>
+        <blockquote>
+          <p>The model was not predicting the disease. It was reading the answer.</p>
+        </blockquote>
+
+        <figure class="wide">
+          <pre><code># before: every column except the label
+X = df.drop(columns=["target"])
+
+# after: only what is known before the diagnosis
+X = df[PRE_DIAGNOSIS_FEATURES]</code></pre>
+          <figcaption>
+            Illustrative sketch, not the actual code. The fix is one line; finding it took looking
+            at the data instead of the leaderboard.
+          </figcaption>
+        </figure>
+
+        <h2 id="rewrite">The rewrite</h2>
+        <p>
+          Without the leak, the models barely beat the baseline. That is a much less exciting
+          result, and a much more useful one: it says what this data can and cannot tell you. The
+          rewrite keeps the autoencoder projection of the patients, now as an honest picture of how
+          little the remaining features separate the two groups.
+          <span class="note-ref">2</span>
+          <span class="side"
+            ><b>2</b> Code and notebooks:
+            <a href="https://github.com/HuberNicolas/heart-disease-risk-factors-uzh"
+              >heart-disease-risk-factors-uzh</a
+            >.</span
+          >
+        </p>
+
+        <h2 id="learned">What I took from it</h2>
+        <p>
+          Check what a feature means before checking what it scores. Write down when each column
+          becomes known. And when an old project looks better than you remember, read it twice.
+        </p>
+      </article>
+
+      <footer class="end">
+        Standard direction “Editorial”. The story follows the project description on
+        nicolas-huber.dev; no figures were added. <a href="../../">Back to all directions</a>
+      </footer>
+    </div>
+  </body>
+</html>

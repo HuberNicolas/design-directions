@@ -1,0 +1,26 @@
+/* Skyline Arcade: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  color-scheme: dark;
+
+  --sky-deep: #0c1a22;
+  --sky-mid: #13303a;
+  --verdigris: #4f9a8c;
+  --verdigris-light: #8cc7ba;
+  --brass: #c9a24d;
+  --brass-light: #e9cf8a;
+  --oxblood: #7d1f26;
+  --oxblood-deep: #5a141a;
+  --cream: #f4e8cc;
+  --cream-dim: #cbbf9f;
+  --bulb: #ffe3a1;
+
+  --font-marquee: "Rye", Georgia, serif;
+  --font-label: "Alegreya Sans SC", "Alegreya Sans", sans-serif;
+  --font-body: "Alegreya Sans", system-ui, sans-serif;
+
+  --bulb-pitch: 22px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --section: clamp(64px, 9vw, 120px);
+  --hang: 0 24px 40px -18px #000;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

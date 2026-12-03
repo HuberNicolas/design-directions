@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Herbarium · Bogen 0417</title>
+    <meta
+      name="description"
+      content="Freie Designstudie: Sammlungsobjekte als Herbarbögen, hier am Beispiel eines Datensatzes."
+    />
+    <meta name="theme-color" content="#e7e1d2" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="specimen.js"></script>
+  </head>
+  <body>
+    <main class="cabinet">
+      <nav class="drawer" aria-labelledby="drawer-t">
+        <h1 id="drawer-t">Schublade S</h1>
+        <p>Domäne Verkauf · 5 Bögen</p>
+        <ol>
+          <li>
+            <a href="#sheet" aria-current="page"
+              ><i>Transactio diurna</i><small>0417 · sales.daily_transactions</small></a
+            >
+          </li>
+          <li>
+            <a href="#sheet"
+              ><i>Promotio hebdomadalis</i><small>0418 · sales.weekly_promotions</small></a
+            >
+          </li>
+          <li>
+            <a href="#sheet"><i>Filialis vulgaris</i><small>0419 · sales.stores</small></a>
+          </li>
+          <li>
+            <a href="#sheet"><i>Articulus catalogi</i><small>0420 · sales.products</small></a>
+          </li>
+          <li>
+            <a href="#sheet"><i>Reditus rarus</i><small>0421 · sales.returns</small></a>
+          </li>
+        </ol>
+      </nav>
+
+      <article class="sheet" id="sheet" aria-labelledby="bin">
+        <header class="sheet-head">
+          <span class="inst">Herbarium der Daten<br />Synthetisches Beispiel</span>
+          <span class="stamp" role="img" aria-label="Eingangsstempel 0417"
+            >Eingang<b>0417</b>2.12.2026</span
+          >
+        </header>
+
+        <section class="specimen" aria-label="Exemplar: Verteilungen der Spalten">
+          <figure class="mount" data-hist="2,5,11,19,26,30,27,21,15,9,5,3,2,1">
+            <span class="strip strip--l" aria-hidden="true"></span
+            ><span class="strip strip--r" aria-hidden="true"></span>
+            <figcaption>Betrag in CHF, <code>amount</code></figcaption>
+          </figure>
+          <figure class="mount" data-hist="3,2,2,4,9,16,22,18,14,17,24,20,11,6">
+            <span class="strip strip--l" aria-hidden="true"></span
+            ><span class="strip strip--r" aria-hidden="true"></span>
+            <figcaption>Uhrzeit, <code>hour</code></figcaption>
+          </figure>
+          <figure class="mount" data-hist="30,24,19,15,12,9,7,5,4,3,2,2,1,1">
+            <span class="strip strip--l" aria-hidden="true"></span
+            ><span class="strip strip--r" aria-hidden="true"></span>
+            <figcaption>Artikel pro Bon, <code>items</code></figcaption>
+          </figure>
+          <figure class="mount" data-hist="18,19,18,20,19,24,29">
+            <span class="strip strip--l" aria-hidden="true"></span
+            ><span class="strip strip--r" aria-hidden="true"></span>
+            <figcaption>Wochentag, <code>weekday</code></figcaption>
+          </figure>
+        </section>
+
+        <div class="corner">
+          <p class="slip">
+            <span class="when">Det. 2.12.2026 · dbt test</span><br />212 Prüfungen bestanden, Schema
+            unverändert.
+          </p>
+          <p class="slip">
+            <span class="when">Det. 14.11.2026 · Datenpflege</span><br />Spalte
+            <code>channel</code> neu, rückwirkend befüllt.
+          </p>
+          <div class="label">
+            <p class="binomial" id="bin">Transactio diurna</p>
+            <p class="real">sales.daily_transactions</p>
+            <dl>
+              <dt>Familie</dt>
+              <dd>Verkauf</dd>
+              <dt>Fundort</dt>
+              <dd>Kassensystem, nächtlicher Export</dd>
+              <dt>Datum</dt>
+              <dd>Stand 2.12.2026, 4.1 Mio. Zeilen</dd>
+              <dt>leg.</dt>
+              <dd>Data Engineering</dd>
+              <dt>det.</dt>
+              <dd>Data Steward Verkauf</dd>
+            </dl>
+            <div class="barcode"><span data-barcode="HD-0417"></span>HD-0417</div>
+          </div>
+        </div>
+      </article>
+
+      <p class="back">
+        Freie Designstudie «Herbarium». Alle Werte sind erfunden.
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </p>
+    </main>
+  </body>
+</html>

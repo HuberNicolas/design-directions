@@ -1,0 +1,250 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font: 450 18px/1.5 var(--font);
+}
+::selection {
+  background: var(--yellow);
+}
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+.wrap {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 48px);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: clamp(16px, 2vw, 24px);
+}
+
+/* Head */
+.head {
+  padding-top: clamp(48px, 8vw, 112px);
+  padding-bottom: clamp(40px, 6vw, 80px);
+}
+.head h1 {
+  grid-column: 1 / span 9;
+  margin: 0;
+  font-size: clamp(44px, 7vw, 104px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+.head p {
+  grid-column: 1 / span 6;
+  margin: 28px 0 0;
+  font-size: clamp(19px, 1.7vw, 22px);
+  max-width: 46ch;
+}
+.head .rules {
+  grid-column: 9 / span 4;
+  align-self: end;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+}
+.head .rules li {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.head .rules b {
+  font-weight: 600;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--grey);
+}
+
+/* Wall */
+.wall-section {
+  padding-bottom: clamp(56px, 8vw, 112px);
+}
+#wall {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 3vw, 40px);
+}
+.work {
+  margin: 0;
+}
+.work svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 1px 2px rgba(17, 17, 17, 0.12);
+}
+.work figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--grey);
+}
+
+/* Workbench */
+.bench {
+  padding: clamp(48px, 7vw, 96px) 0;
+  border-top: 2px solid var(--black);
+}
+.bench form {
+  grid-column: 1 / span 4;
+  display: grid;
+  gap: 22px;
+  align-content: start;
+}
+.bench .live {
+  grid-column: 6 / span 5;
+}
+.bench .live svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 1px 2px rgba(17, 17, 17, 0.12);
+}
+.bench h2 {
+  color: var(--black);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.field {
+  display: grid;
+  gap: 6px;
+}
+.field label,
+.field legend {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0;
+}
+.field input[type="text"],
+.field input[type="number"] {
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 2px solid var(--black);
+  background: transparent;
+  font: 500 22px/1.2 var(--font);
+  border-radius: 0;
+}
+.field input:focus-visible {
+  outline: none;
+  border-bottom-color: var(--blue);
+}
+fieldset.field {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.segmented {
+  display: flex;
+  border: 2px solid var(--black);
+}
+.segmented label {
+  flex: 1;
+  position: relative;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.segmented label + label {
+  border-left: 2px solid var(--black);
+}
+.segmented input {
+  position: absolute;
+  opacity: 0;
+}
+.segmented label:has(input:checked) {
+  background: var(--black);
+  color: var(--white);
+}
+.segmented label:has(input:focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.hint {
+  margin: 0;
+  font-size: 14px;
+  color: var(--grey);
+}
+.button {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  background: var(--black);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover {
+  background: var(--blue);
+}
+.button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.foot {
+  padding-top: 32px;
+  padding-bottom: 48px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--grey);
+}
+
+@media (max-width: 960px) {
+  .head h1,
+  .head p,
+  .head .rules,
+  .bench form,
+  .bench .live {
+    grid-column: 1 / -1;
+  }
+  .bench .live {
+    margin-top: 32px;
+    max-width: 480px;
+  }
+  #wall {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  #wall {
+    grid-template-columns: 1fr;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

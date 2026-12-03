@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design Directions · Nicolas Huber</title>
+    <meta
+      name="description"
+      content="A collection of design directions: ten unique visual worlds and two well-made standards, each with PRODUCT.md, DESIGN.md, IDEA.md, tokens and a working prototype."
+    />
+    <meta name="theme-color" content="#f5f4f0" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <style>
+      :root {
+        --ground: #f5f4f0;
+        --ink: #141414;
+        --dim: #5d5b55;
+        --line: rgba(20, 20, 20, 0.14);
+        --accent: #2346d1;
+        color-scheme: light;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--ground);
+        color: var(--ink);
+        font:
+          450 17px/1.5 "Inter Tight",
+          system-ui,
+          sans-serif;
+      }
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 clamp(16px, 4vw, 48px);
+      }
+      header.wrap {
+        padding-top: clamp(48px, 8vw, 104px);
+        padding-bottom: clamp(36px, 5vw, 64px);
+      }
+      h1 {
+        margin: 0;
+        max-width: 16ch;
+        font-size: clamp(40px, 6vw, 80px);
+        font-weight: 800;
+        line-height: 0.98;
+        letter-spacing: -0.035em;
+      }
+      .intro {
+        max-width: 60ch;
+        margin: 24px 0 0;
+        font-size: clamp(18px, 1.6vw, 21px);
+        color: var(--dim);
+      }
+      .files {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 24px 0 0;
+        padding: 0;
+        list-style: none;
+        font-size: 14px;
+      }
+      .files li {
+        padding: 4px 10px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+      }
+      section.wrap {
+        padding-bottom: clamp(56px, 7vw, 96px);
+      }
+      h2 {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        margin: 0 0 24px;
+        padding-top: 20px;
+        border-top: 2px solid var(--ink);
+        font-size: clamp(22px, 2.4vw, 28px);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      h2 span {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--dim);
+        letter-spacing: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+        gap: clamp(28px, 3vw, 40px) clamp(20px, 2.4vw, 32px);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .card a {
+        display: block;
+        text-decoration: none;
+      }
+      .card img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        object-position: top;
+        border: 1px solid var(--line);
+        transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .card a:hover img,
+      .card a:focus-visible img {
+        transform: translateY(-4px);
+      }
+      .card h3 {
+        margin: 14px 0 2px;
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+      }
+      .card .clou {
+        margin: 6px 0 0;
+      }
+      .card .meta {
+        margin: 8px 0 0;
+        font-size: 14px;
+        color: var(--dim);
+      }
+      .card .docs {
+        display: flex;
+        gap: 14px;
+        margin-top: 10px;
+        font-size: 14px;
+      }
+      footer.wrap {
+        padding-top: 24px;
+        padding-bottom: 48px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        color: var(--dim);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card img {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap">
+      <h1>Design directions</h1>
+      <p class="intro">
+        An idea collection for current and future projects. Ten unique visual worlds and two
+        well-made standards. Every direction ships the same files, so it can be lifted into any
+        repository.
+      </p>
+      <ul class="files">
+        <li>PRODUCT.md</li>
+        <li>DESIGN.md</li>
+        <li>IDEA.md</li>
+        <li>tokens.css</li>
+        <li>index.html prototype</li>
+      </ul>
+    </header>
+
+    <main>
+      <section class="wrap" aria-labelledby="unique">
+        <h2 id="unique">Unique worlds <span>10 directions</span></h2>
+        <ul class="grid">
+          <li class="card">
+            <a href="directions/memphis-showroom/"
+              ><img
+                src="screenshots/memphis-showroom.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Memphis Showroom</h3></a
+            >
+            <p class="clou">
+              Projects as pieces in a 1981 Milan showroom catalogue: the stack is the material, a
+              number the dimensions.
+            </p>
+            <p class="meta">Stylish 80s · tested on the portfolio</p>
+            <p class="docs">
+              <a href="directions/memphis-showroom/IDEA.md">Idea</a
+              ><a href="directions/memphis-showroom/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/solar-commons/"
+              ><img
+                src="screenshots/solar-commons.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Solar Commons</h3></a
+            >
+            <p class="clou">
+              A daylight solarpunk future. The vote split is a shape on an orrery of 17 goals.
+            </p>
+            <p class="meta">Futuristic · tested on SDG Tag Heroes</p>
+            <p class="docs">
+              <a href="directions/solar-commons/IDEA.md">Idea</a
+              ><a href="directions/solar-commons/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/skyline-arcade/"
+              ><img
+                src="screenshots/skyline-arcade.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Skyline Arcade</h3></a
+            >
+            <p class="clou">
+              A 1912 sky-city fairground at night. A tower that only shoots straight is a shooting
+              gallery.
+            </p>
+            <p class="meta">BioShock Infinite genre · tested on Towers vs. Monsters</p>
+            <p class="docs">
+              <a href="directions/skyline-arcade/IDEA.md">Idea</a
+              ><a href="directions/skyline-arcade/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/kunstkammer/"
+              ><img
+                src="screenshots/kunstkammer.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Kunstkammer</h3></a
+            >
+            <p class="clou">
+              An auction in an opera house the night before the premiere. Patterns are lots, each
+              with a riddle.
+            </p>
+            <p class="meta">Vermeer × Opera Fatal · tested on the patterns cheatsheet</p>
+            <p class="docs">
+              <a href="directions/kunstkammer/IDEA.md">Idea</a
+              ><a href="directions/kunstkammer/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/abfahrt/"
+              ><img src="screenshots/abfahrt.webp" alt="" width="960" height="600" loading="lazy" />
+              <h3>Abfahrt</h3></a
+            >
+            <p class="clou">
+              Pipeline runs as a departure board. DAGs are lines, tasks are stops, delays are
+              delays.
+            </p>
+            <p class="meta">New tool idea · pipeline monitoring</p>
+            <p class="docs">
+              <a href="directions/abfahrt/IDEA.md">Idea</a
+              ><a href="directions/abfahrt/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/hoehenkurven/"
+              ><img
+                src="screenshots/hoehenkurven.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Höhenkurven</h3></a
+            >
+            <p class="clou">
+              A density plot is a mountain: clusters are summits, missing data is a lake, outliers
+              are huts.
+            </p>
+            <p class="meta">Reusable · data maps and stories</p>
+            <p class="docs">
+              <a href="directions/hoehenkurven/IDEA.md">Idea</a
+              ><a href="directions/hoehenkurven/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/zuercher-konkrete/"
+              ><img
+                src="screenshots/zuercher-konkrete.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Zürcher Konkrete</h3></a
+            >
+            <p class="clou">
+              The cover is computed from the project. Name plus one number, a rule, a fixed colour
+              series.
+            </p>
+            <p class="meta">Reusable tool · covers for every new repo</p>
+            <p class="docs">
+              <a href="directions/zuercher-konkrete/IDEA.md">Idea</a
+              ><a href="directions/zuercher-konkrete/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/packungsbeilage/"
+              ><img
+                src="screenshots/packungsbeilage.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Packungsbeilage</h3></a
+            >
+            <p class="clou">
+              A model card is a package insert: side effects are mandatory, with frequencies.
+            </p>
+            <p class="meta">Reusable · model cards and data products</p>
+            <p class="docs">
+              <a href="directions/packungsbeilage/IDEA.md">Idea</a
+              ><a href="directions/packungsbeilage/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/herbarium/"
+              ><img
+                src="screenshots/herbarium.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Herbarium</h3></a
+            >
+            <p class="clou">
+              Every collection item gets a herbarium sheet: specimen, label, leg., det., dated
+              re-checks.
+            </p>
+            <p class="meta">Free study · collections and catalogues</p>
+            <p class="docs">
+              <a href="directions/herbarium/IDEA.md">Idea</a
+              ><a href="directions/herbarium/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/wellenbericht/"
+              ><img
+                src="screenshots/wellenbericht.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Wellenbericht</h3></a
+            >
+            <p class="clou">
+              The chart is the ocean: height is height, period is wavelength, spray leans with the
+              wind.
+            </p>
+            <p class="meta">Free study · surf forecast</p>
+            <p class="docs">
+              <a href="directions/wellenbericht/IDEA.md">Idea</a
+              ><a href="directions/wellenbericht/DESIGN.md">Design</a>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="wrap" aria-labelledby="standard">
+        <h2 id="standard">Standards <span>2 directions, done properly</span></h2>
+        <ul class="grid">
+          <li class="card">
+            <a href="directions/quiet-pro/"
+              ><img
+                src="screenshots/quiet-pro.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Quiet Pro</h3></a
+            >
+            <p class="clou">
+              The calm dark look of good developer tools. One accent, hairlines, real commands.
+            </p>
+            <p class="meta">Standard · repo landing pages, docs</p>
+            <p class="docs">
+              <a href="directions/quiet-pro/IDEA.md">Idea</a
+              ><a href="directions/quiet-pro/DESIGN.md">Design</a>
+            </p>
+          </li>
+          <li class="card">
+            <a href="directions/editorial/"
+              ><img
+                src="screenshots/editorial.webp"
+                alt=""
+                width="960"
+                height="600"
+                loading="lazy"
+              />
+              <h3>Editorial</h3></a
+            >
+            <p class="clou">
+              A good magazine page: one serif column, side notes, contents that stay put.
+            </p>
+            <p class="meta">Standard · write-ups, blog, CV</p>
+            <p class="docs">
+              <a href="directions/editorial/IDEA.md">Idea</a
+              ><a href="directions/editorial/DESIGN.md">Design</a>
+            </p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      Built with the <a href="https://github.com/pbakaus/impeccable">Impeccable</a> design language
+      as the quality bar. Fonts self-hosted, all under the SIL Open Font License.
+    </footer>
+  </body>
+</html>

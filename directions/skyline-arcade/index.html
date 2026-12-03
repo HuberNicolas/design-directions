@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skyline Arcade · Towers vs. Monsters</title>
+    <meta
+      name="description"
+      content="Design direction for Towers vs. Monsters: Remastered as a 1912 sky-city shooting gallery at night."
+    />
+    <meta name="theme-color" content="#0c1a22" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-play" viewBox="0 0 16 16">
+        <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <main>
+      <header class="booth stage">
+        <!-- Authored wrought-iron arch with whiplash curls -->
+        <svg class="ironwork" viewBox="0 0 980 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+            <path d="M20 118 C120 30 320 14 490 14 C660 14 860 30 960 118" />
+            <path d="M60 118 C150 52 330 36 490 36 C650 36 830 52 920 118" stroke-width="1.5" />
+            <path d="M490 14 V2" />
+            <circle cx="490" cy="2" r="2" fill="currentColor" />
+            <path d="M470 36 C450 60 420 58 418 40 C416 26 436 24 440 36" />
+            <path d="M510 36 C530 60 560 58 562 40 C564 26 544 24 540 36" />
+            <path d="M300 30 C270 70 230 70 226 50 C222 34 246 30 252 44" />
+            <path d="M680 30 C710 70 750 70 754 50 C758 34 734 30 728 44" />
+            <path d="M140 72 C130 96 104 98 100 84" />
+            <path d="M840 72 C850 96 876 98 880 84" />
+          </g>
+        </svg>
+
+        <div class="marquee">
+          <p class="label">Step right up · Every evening</p>
+          <h1>Towers vs. Monsters</h1>
+          <p class="rule-line">Every tower shoots in one straight line</p>
+        </div>
+
+        <a class="cta" href="https://hubernicolas.github.io/tower-defense-remastered/">
+          <svg aria-hidden="true"><use href="#i-play" /></svg>
+          Play in the browser
+        </a>
+      </header>
+
+      <section class="section stage" aria-labelledby="tix">
+        <h2 class="section-title" id="tix">Choose your midway</h2>
+        <ul class="tickets">
+          <li>
+            <a class="ticket" href="https://hubernicolas.github.io/tower-defense-remastered/">
+              <div class="top">
+                <h3>Classic</h3>
+                <span class="label">Since 2021</span>
+              </div>
+              <svg viewBox="0 0 160 70" aria-hidden="true">
+                <path
+                  d="M0 15 H120 V35 H30 V55 H160"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="7"
+                  stroke-linejoin="round"
+                  opacity="0.85"
+                />
+              </svg>
+              <p>The original lab map. Long straight lanes for the patient marksman.</p>
+            </a>
+          </li>
+          <li>
+            <a class="ticket" href="https://hubernicolas.github.io/tower-defense-remastered/">
+              <div class="top">
+                <h3>Serpentine</h3>
+                <span class="label">New</span>
+              </div>
+              <svg viewBox="0 0 160 70" aria-hidden="true">
+                <path
+                  d="M0 10 H30 V60 H60 V10 H90 V60 H120 V10 H160"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="7"
+                  stroke-linejoin="round"
+                  opacity="0.85"
+                />
+              </svg>
+              <p>Short turns everywhere. Water towers, which fire four ways, earn their price.</p>
+            </a>
+          </li>
+          <li>
+            <a class="ticket" href="https://hubernicolas.github.io/tower-defense-remastered/">
+              <div class="top">
+                <h3>Canyon</h3>
+                <span class="label">New</span>
+              </div>
+              <svg viewBox="0 0 160 70" aria-hidden="true">
+                <path
+                  d="M80 0 V25 H20 V45 H140 V70"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="7"
+                  stroke-linejoin="round"
+                  opacity="0.85"
+                />
+              </svg>
+              <p>One long crossing in the middle. Whoever owns that lane owns the evening.</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section stage" aria-labelledby="att">
+        <h2 class="section-title" id="att">The attractions</h2>
+        <ul class="rail">
+          <li class="placard">
+            <div class="head">
+              <kbd>1</kbd><span class="price">100 <small>gold</small></span>
+            </div>
+            <h3>Plant</h3>
+            <p>The house favourite. Steady, cheap, honest.</p>
+            <div class="stat" style="--v: 8%">Damage <b>25</b><i></i></div>
+            <div class="stat" style="--v: 3%">Shots per second <b>0.8</b><i></i></div>
+          </li>
+          <li class="placard">
+            <div class="head">
+              <kbd>2</kbd><span class="price">200 <small>gold</small></span>
+            </div>
+            <h3>Water</h3>
+            <p>Ignores the rule: fires in all four directions.</p>
+            <div class="stat" style="--v: 2%">Damage <b>5</b><i></i></div>
+            <div class="stat" style="--v: 13%">Shots per second <b>4.0</b><i></i></div>
+          </li>
+          <li class="placard">
+            <div class="head">
+              <kbd>3</kbd><span class="price">300 <small>gold</small></span>
+            </div>
+            <h3>Fire</h3>
+            <p>A hail of tiny shots, very fast.</p>
+            <div class="stat" style="--v: 1%">Damage <b>2</b><i></i></div>
+            <div class="stat" style="--v: 100%">Shots per second <b>30</b><i></i></div>
+          </li>
+          <li class="placard">
+            <div class="head">
+              <kbd>4</kbd><span class="price">400 <small>gold</small></span>
+            </div>
+            <h3>Psychic</h3>
+            <p>Slow projectiles that hit hard.</p>
+            <div class="stat" style="--v: 13%">Damage <b>40</b><i></i></div>
+            <div class="stat" style="--v: 5%">Shots per second <b>1.5</b><i></i></div>
+          </li>
+          <li class="placard">
+            <div class="head">
+              <kbd>5</kbd><span class="price">1’000 <small>gold</small></span>
+            </div>
+            <h3>Dragon</h3>
+            <p>The grand finale of the evening.</p>
+            <div class="stat" style="--v: 100%">Damage <b>300</b><i></i></div>
+            <div class="stat" style="--v: 3%">Shots per second <b>1.0</b><i></i></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section stage programme" aria-labelledby="prog">
+        <div class="board">
+          <h2 class="section-title" id="prog" style="margin-bottom: 16px">Tonight’s programme</h2>
+          <dl>
+            <dt>Your health</dt>
+            <dd>50</dd>
+            <dt>Starting gold</dt>
+            <dd>500</dd>
+            <dt>Interest per wave</dt>
+            <dd>10 %</dd>
+            <dt>Rounds</dt>
+            <dd>30</dd>
+            <dt>Boss waves</dt>
+            <dd>10 · 15 · 20 · 25 · 30</dd>
+          </dl>
+        </div>
+        <div class="howto">
+          <p class="label" style="color: var(--brass-light)">How the gallery works</p>
+          <p>
+            A tower fires in the direction it faces, all the way to the edge of the board. Put it at
+            the end of a long straight stretch, facing along it, and the monsters walk into the fire
+            for the whole lane.
+          </p>
+          <ul>
+            <li><kbd>R</kbd> turn the tower</li>
+            <li><kbd>U</kbd> upgrade, <kbd>S</kbd> sell (70 % back)</li>
+            <li><kbd>Space</kbd> start the wave, <kbd>F</kbd> faster</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer stage">
+      Design direction “Skyline Arcade”, a study. All numbers from <code>src/game/config.ts</code>.
+      <a href="../../">Back to all directions</a>
+    </footer>
+  </body>
+</html>

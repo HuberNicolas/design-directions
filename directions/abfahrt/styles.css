@@ -1,0 +1,330 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--hall);
+  color: var(--hall-ink);
+  font: 400 16px/1.5 var(--font-sign);
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 3px solid var(--note);
+  outline-offset: 2px;
+}
+a {
+  color: inherit;
+}
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(14px, 3vw, 32px);
+}
+
+/* Hall header */
+.hall-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(24px, 4vw, 48px) 0 18px;
+}
+.hall-head h1 {
+  margin: 0;
+  font-size: clamp(26px, 3.4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+.hall-head p {
+  margin: 6px 0 0;
+  color: var(--hall-dim);
+}
+.clock {
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Board */
+.board {
+  background: var(--board);
+  color: var(--text);
+  border-radius: var(--r-board);
+  overflow: hidden;
+  box-shadow: 0 18px 40px -24px rgba(15, 31, 71, 0.8);
+}
+.board table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: clamp(17px, 1.6vw, 24px);
+  font-weight: 600;
+}
+.board caption {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  border-bottom: 1px solid var(--board-line);
+}
+.board th {
+  padding: 10px 20px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+.board td {
+  padding: 14px 20px;
+  border-top: 1px solid var(--board-line);
+  white-space: nowrap;
+}
+.board tbody tr {
+  cursor: pointer;
+  animation: flip 0.5s var(--ease-out) both;
+  animation-delay: calc(var(--i) * 40ms);
+}
+.board tbody tr:nth-child(even) {
+  background: var(--board-row);
+}
+.board tbody tr:hover,
+.board tbody tr[aria-selected="true"] {
+  background: #1c3474;
+}
+.board tbody tr:focus-visible {
+  outline-offset: -3px;
+}
+@keyframes flip {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(-6px);
+  }
+  to {
+    clip-path: inset(0);
+    transform: none;
+  }
+}
+.board td.dest {
+  width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.dest small {
+  display: block;
+  font-size: 0.62em;
+  font-weight: 400;
+  color: var(--text-dim);
+}
+.badge {
+  display: inline-block;
+  min-width: 3.4em;
+  padding: 2px 8px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  font-size: 0.78em;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+.note {
+  color: var(--note);
+}
+.note--cancel {
+  color: var(--cancel);
+}
+.platform {
+  text-align: center;
+}
+
+/* Hall below */
+.hall {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(16px, 2.4vw, 32px);
+  padding: clamp(24px, 3vw, 40px) 0 56px;
+}
+.panel {
+  background: var(--hall-surface);
+  border: 1px solid var(--hall-line);
+  border-radius: var(--r-board);
+  padding: clamp(18px, 2.4vw, 28px);
+}
+.panel h2 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 800;
+}
+.panel .sub {
+  margin: 0 0 22px;
+  color: var(--hall-dim);
+}
+
+.route {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.route li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 64px 64px 28px 1fr;
+  align-items: start;
+  gap: 0 12px;
+  padding-bottom: 22px;
+}
+.route li::before {
+  content: "";
+  position: absolute;
+  left: calc(64px + 64px + 24px + 13px);
+  top: 18px;
+  bottom: -4px;
+  width: 4px;
+  background: var(--seg, var(--hall-ink));
+}
+.route li:last-child::before {
+  display: none;
+}
+.route .plan {
+  color: var(--hall-dim);
+}
+.route .act {
+  font-weight: 700;
+}
+.route .act.late {
+  color: #8a5a00;
+}
+.route .act.fail {
+  color: #b42318;
+}
+.route .dot {
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0 6px;
+  border-radius: 50%;
+  background: var(--hall-surface);
+  border: 4px solid var(--hall-ink);
+}
+.route .stop strong {
+  display: block;
+  font-weight: 700;
+}
+.route .stop span {
+  color: var(--hall-dim);
+  font-size: 15px;
+}
+.route .stop code {
+  font-family: var(--font-log);
+  font-size: 13px;
+}
+
+.notice {
+  display: grid;
+  gap: 6px;
+  padding: 14px 0;
+  border-top: 1px solid var(--hall-line);
+}
+.notice .tag {
+  justify-self: start;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: #fde4e1;
+  color: #8f1d12;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.notice .tag--info {
+  background: #e3e9fb;
+  color: #1b3a8a;
+}
+.notice p {
+  margin: 0;
+}
+.legend {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 14px;
+  margin: 18px 0 0;
+  font-size: 15px;
+}
+.legend dt {
+  font-weight: 700;
+}
+.legend dd {
+  margin: 0;
+  color: var(--hall-dim);
+}
+.foot {
+  padding-top: 0;
+  padding-bottom: 40px;
+  color: var(--hall-dim);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .hall {
+    grid-template-columns: 1fr;
+  }
+  .board .platform,
+  .board th:nth-child(4) {
+    display: none;
+  }
+  .board td,
+  .board th {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .route li {
+    grid-template-columns: 52px 52px 28px 1fr;
+  }
+  .route li::before {
+    left: calc(52px + 52px + 24px + 13px);
+  }
+}
+@media (max-width: 560px) {
+  .board td:first-child + td,
+  .board th:nth-child(2) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board tbody tr {
+    animation: none;
+  }
+}
+
+/* Phones: the note column must always stay visible */
+.dest small {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 560px) {
+  .board table {
+    font-size: 16px;
+    table-layout: fixed;
+  }
+  .board td:first-child,
+  .board th:first-child {
+    width: 4.6em;
+  }
+  .board th:last-child {
+    width: 6.8em;
+  }
+  .dest {
+    overflow-wrap: anywhere;
+  }
+  .board td:last-child {
+    white-space: normal;
+    font-size: 0.85em;
+    hyphens: auto;
+  }
+}

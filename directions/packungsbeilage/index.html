@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Packungsbeilage · Modellinformation</title>
+    <meta
+      name="description"
+      content="Designrichtung: ML-Model-Cards als Schweizer Packungsbeilage."
+    />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="table">
+      <aside class="box" aria-label="Packung">
+        <div class="band"></div>
+        <div class="front">
+          <p class="kind">Modell · nur zur internen Anwendung</p>
+          <h1>Sortimat</h1>
+          <span class="version">Version 2.3</span>
+          <span class="mark" aria-hidden="true"></span>
+          <dl>
+            <dt>Wirkstoff</dt>
+            <dd>Gradient Boosting</dd>
+            <dt>Wirkstärke</dt>
+            <dd>Makro-F1 0.91</dd>
+            <dt>Darreichung</dt>
+            <dd>Batch, täglich 05:00</dd>
+          </dl>
+          <div class="pack"><span>Trainiert mit</span><strong>1.2 Mio. Zeilen</strong></div>
+        </div>
+      </aside>
+
+      <article class="leaflet" aria-labelledby="pi">
+        <header>
+          <h2 id="pi">Modellinformation</h2>
+          <p>
+            Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie die Ausgaben von Sortimat
+            verwenden. Synthetisches Beispiel.
+          </p>
+        </header>
+
+        <div class="cols">
+          <section>
+            <h3>1. Was ist Sortimat und wann wird es angewendet?</h3>
+            <p>
+              Sortimat ordnet neue Produkte im Katalog automatisch einer von 240 Kategorien zu,
+              anhand von Titel, Beschreibung und Lieferantendaten.
+            </p>
+            <p>
+              Es wird angewendet, um neue Produkte vorzusortieren, bevor ein Mensch sie freigibt.
+            </p>
+          </section>
+
+          <section>
+            <h3>2. Wann darf Sortimat nicht angewendet werden?</h3>
+            <ul>
+              <li>Für Preisentscheide oder Lagerplanung.</li>
+              <li>Für Produktgruppen, die im Training fehlten (z. B. Frischwaren).</li>
+              <li>Ohne menschliche Freigabe bei einer Sicherheit unter 0.6.</li>
+            </ul>
+            <p class="caution">Sortimat ersetzt keine Prüfung durch Fachpersonen.</p>
+          </section>
+
+          <section>
+            <h3>3. Wie verwenden Sie Sortimat?</h3>
+            <p>
+              Dosierung: höchstens 50’000 Produkte pro Lauf. Eingabe als Tabelle
+              <code>staging.new_products</code> mit den Spalten <code>title</code>,
+              <code>description</code>, <code>supplier_id</code>.
+            </p>
+            <p>
+              Wenn Sie eine grössere Menge verarbeitet haben: Ergebnisse stichprobenweise prüfen.
+            </p>
+          </section>
+
+          <section>
+            <h3>4. Welche Nebenwirkungen kann Sortimat haben?</h3>
+            <table class="freq">
+              <thead>
+                <tr>
+                  <th scope="col">Häufigkeit</th>
+                  <th scope="col">Nebenwirkung</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Häufig (mehr als 1 von 10)</td>
+                  <td>Zubehör landet in der Kategorie des Hauptprodukts.</td>
+                </tr>
+                <tr>
+                  <td>Gelegentlich (1 von 100 bis 1 von 10)</td>
+                  <td>Produkte mit sehr kurzen Titeln werden zu «Diverses» sortiert.</td>
+                </tr>
+                <tr>
+                  <td>Selten (weniger als 1 von 100)</td>
+                  <td>
+                    Fremdsprachige Beschreibungen führen zu sicheren, aber falschen Zuordnungen.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <p>
+              Wenn Sie Nebenwirkungen bemerken, die hier nicht aufgeführt sind, informieren Sie das
+              Data-Team.
+            </p>
+          </section>
+
+          <section>
+            <h3>5. Was ist ferner zu beachten?</h3>
+            <p>
+              Haltbarkeit: 30 Tage ab Training. Danach nimmt die Wirkung ab, weil sich das Sortiment
+              ändert (Drift). Monatlich neu trainieren.
+            </p>
+            <p>Bei Raumtemperatur und unter Versionskontrolle aufbewahren.</p>
+          </section>
+
+          <section>
+            <h3>6. Was ist in Sortimat enthalten?</h3>
+            <p>
+              Trainingsdaten: freigegebene Katalogeinträge der letzten 18 Monate. Hilfsstoffe:
+              TF-IDF-Merkmale, Lieferanten-Kodierung. Enthält keine Kundendaten.
+            </p>
+          </section>
+        </div>
+
+        <footer>
+          Zulassungsinhaberin: Data-Team (fiktiv). Diese Packungsbeilage wurde im Dezember 2026 als
+          Designstudie erstellt. Alle Angaben sind erfunden.
+          <a href="../../">Zurück zu allen Richtungen</a>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>

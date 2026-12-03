@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Abfahrt · Pipeline-Tafel</title>
+    <meta
+      name="description"
+      content="Designrichtung: Pipeline-Läufe als Abfahrtstafel. DAGs sind Linien, Tabellen sind Ziele, Tasks sind Halte."
+    />
+    <meta name="theme-color" content="#0f1f47" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="board.js"></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hall-head">
+        <div>
+          <h1>Abfahrt</h1>
+          <p>Daten-Pipelines, heute – synthetische Demo-Daten</p>
+        </div>
+        <time class="clock" id="clock">06:52</time>
+      </header>
+
+      <section class="board" aria-label="Abfahrtstafel">
+        <table>
+          <caption>
+            Nächste und laufende Pipelines
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Abfahrt</th>
+              <th scope="col">Linie</th>
+              <th scope="col">Nach</th>
+              <th scope="col">Gleis</th>
+              <th scope="col">Hinweis</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+
+      <div class="hall">
+        <section class="panel" aria-labelledby="route-title">
+          <h2 id="route-title">Zuglauf</h2>
+          <p class="sub" id="route-sub">Eine Zeile auf der Tafel wählen.</p>
+          <ol class="route" id="route"></ol>
+        </section>
+
+        <aside class="panel" aria-labelledby="notices">
+          <h2 id="notices">Störungen</h2>
+          <p class="sub">Was den Betrieb heute beeinträchtigt.</p>
+          <div class="notice">
+            <span class="tag">Unterbruch</span>
+            <p>
+              <strong>CRM-API antwortet nicht.</strong> Linie CMP fällt aus. Nächster Versuch 08:00,
+              oder manuell neu starten.
+            </p>
+          </div>
+          <div class="notice">
+            <span class="tag tag--info">Ersatzverkehr</span>
+            <p>
+              <strong>Primäres Warehouse in Wartung.</strong> Linie DBT fährt über das
+              Ersatz-Warehouse, rund 2 Minuten langsamer.
+            </p>
+          </div>
+          <dl class="legend">
+            <dt>Linie</dt>
+            <dd>der DAG</dd>
+            <dt>Nach</dt>
+            <dd>die Tabelle, die er füllt</dd>
+            <dt>Gleis</dt>
+            <dd>der Worker-Pool</dd>
+            <dt>Halt</dt>
+            <dd>ein Task, mit Plan- und Ist-Zeit</dd>
+          </dl>
+        </aside>
+      </div>
+    </main>
+    <footer class="foot wrap">
+      Designrichtung «Abfahrt», eine Studie. Alle Läufe sind erfunden.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

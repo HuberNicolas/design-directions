@@ -1,0 +1,22 @@
+{
+  "name": "design-directions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design directions for Nicolas Huber's projects: Memphis Showroom, Solar Commons, Skyline Arcade and Kunstkammer.",
+  "type": "module",
+  "scripts": {
+    "dev": "serve . --listen 4321",
+    "lint": "npm run lint:html && npm run format:check",
+    "lint:html": "html-validate \"index.html\" \"directions/**/index.html\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0",
+    "prettier": "^3.3.0",
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,106 @@
+<div align="center">
+
+# Design Directions
+
+**An idea collection of visual worlds for current and future projects**
+
+![HTML](https://img.shields.io/badge/HTML-static-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-tokens-1572B6?logo=css3&logoColor=white)
+![Dependencies](https://img.shields.io/badge/Runtime_dependencies-none-brightgreen)
+![Impeccable](https://img.shields.io/badge/Design_language-Impeccable-111111)
+
+[Directions](#directions) · [What each direction contains](#what-each-direction-contains) · [Standard kit](#standard-kit) · [Run locally](#run-locally)
+
+</div>
+
+Ten unique design worlds and two well-made standards (roughly 80 / 20). Each one is a reusable
+system, not a mood board: product brief, design system, the reasoning behind it, CSS tokens and a
+working prototype with real or clearly labelled synthetic content. Some are tested against one of
+my repositories to see whether the world carries real content; others are free studies.
+
+The quality bar is [Impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus: its
+`PRODUCT.md` / `DESIGN.md` formats, its craft floor (contrast, spacing, type, motion, states) and
+its anti-patterns (no gradient text, no glassmorphism by default, no eyebrows, no identical card
+grids, no glyph icons, no fake textures).
+
+## Directions
+
+### Unique worlds
+
+|                                                                   | Direction                                             | The clou                                                                                                     | Good for                                             |
+| ----------------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| <img src="screenshots/memphis-showroom.webp" width="160" alt="">  | [**Memphis Showroom**](directions/memphis-showroom/)  | Projects as pieces in a 1981 Milan showroom catalogue: the stack is the material, one number the dimensions. | Portfolios, launch pages, talk slides                |
+| <img src="screenshots/solar-commons.webp" width="160" alt="">     | [**Solar Commons**](directions/solar-commons/)        | Daylight solarpunk. The vote split is a shape on an orrery of 17 goals.                                      | Collaborative and labeling apps, research dashboards |
+| <img src="screenshots/skyline-arcade.webp" width="160" alt="">    | [**Skyline Arcade**](directions/skyline-arcade/)      | A 1912 sky-city fairground at night; a tower that only shoots straight is a shooting gallery.                | Browser games, event pages                           |
+| <img src="screenshots/kunstkammer.webp" width="160" alt="">       | [**Kunstkammer**](directions/kunstkammer/)            | An auction in an opera house the night before the premiere: lots, rooms, riddles.                            | Learning material, collections, German long-form     |
+| <img src="screenshots/abfahrt.webp" width="160" alt="">           | [**Abfahrt**](directions/abfahrt/)                    | Pipeline runs as a departure board: DAGs are lines, tasks are stops, delays are delays.                      | Pipeline and job monitoring, status pages            |
+| <img src="screenshots/hoehenkurven.webp" width="160" alt="">      | [**Höhenkurven**](directions/hoehenkurven/)           | A density plot is a mountain: clusters are summits, missing data is a lake.                                  | Projections, data stories                            |
+| <img src="screenshots/zuercher-konkrete.webp" width="160" alt=""> | [**Zürcher Konkrete**](directions/zuercher-konkrete/) | The cover is computed from the project: name + one number + a rule. Includes a generator.                    | README banners, social previews, slides              |
+| <img src="screenshots/packungsbeilage.webp" width="160" alt="">   | [**Packungsbeilage**](directions/packungsbeilage/)    | A model card is a Swiss package insert; side effects are mandatory, with frequencies.                        | Model cards, data product docs                       |
+| <img src="screenshots/herbarium.webp" width="160" alt="">         | [**Herbarium**](directions/herbarium/)                | Every collection item gets a herbarium sheet: specimen, label, leg., det., dated re-checks.                  | Data catalogues, archives                            |
+| <img src="screenshots/wellenbericht.webp" width="160" alt="">     | [**Wellenbericht**](directions/wellenbericht/)        | The chart is the ocean: height is height, period is wavelength.                                              | Surf and weather forecasts, any go/no-go forecast    |
+
+### Standards
+
+|                                                           | Direction                              | Why                                               | Good for                       |
+| --------------------------------------------------------- | -------------------------------------- | ------------------------------------------------- | ------------------------------ |
+| <img src="screenshots/quiet-pro.webp" width="160" alt=""> | [**Quiet Pro**](directions/quiet-pro/) | The calm dark developer-tool look, done properly. | Repository landing pages, docs |
+| <img src="screenshots/editorial.webp" width="160" alt=""> | [**Editorial**](directions/editorial/) | A good magazine page with side notes.             | Write-ups, blog posts, CV      |
+
+More seeds that did not make it yet are in [`docs/backlog.md`](docs/backlog.md).
+
+## What each direction contains
+
+```
+directions/<name>/
+├── PRODUCT.md   who it is for and what it must do (Impeccable product schema)
+├── DESIGN.md    the design system: tokens in frontmatter, rules in prose (Impeccable format)
+├── IDEA.md      the clou, what it is good for, what was considered and dropped, risks, next steps
+├── tokens.css   the frontmatter tokens as CSS custom properties
+├── styles.css   the prototype's styles, built only on the tokens
+├── index.html   the working prototype
+└── *.js         small, dependency-free behaviour where the idea needs it
+```
+
+To use a direction in a project: copy `PRODUCT.md` and `DESIGN.md` to the project root (Impeccable
+reads them from there), adapt `PRODUCT.md` to the project, and start from `tokens.css`.
+
+## Standard kit
+
+The 20 % that is the same everywhere, so the unique 80 % can focus on the idea:
+
+- **Tokens first.** Every colour, font, radius and easing is a CSS custom property in `tokens.css`.
+- **Self-hosted fonts.** Latin WOFF2 subsets in [`assets/fonts`](assets/fonts), all OFL-1.1, no
+  third-party font CDN (keeps visitor IPs private, GDPR / revDSG friendly).
+- **Accessibility.** Semantic HTML, visible `:focus-visible` styles, colour never the only signal,
+  text alternatives for drawings, body contrast ≥ 4.5:1.
+- **Motion.** At most one authored motion moment per page, always disabled under
+  `prefers-reduced-motion`.
+- **Responsive.** Checked at 1440 px and 390 px without horizontal overflow.
+- **Themes where the scene needs them.** Dark mode via `prefers-color-scheme` where the use scene
+  calls for it (Solar Commons, Editorial); single-theme worlds stay single-theme on purpose.
+- **Honest content.** Real content from the repositories, or synthetic content labelled as such.
+  No invented metrics, testimonials or brands. No copyrighted game assets, characters or logos.
+
+## Run locally
+
+No build step. Any static server works:
+
+```bash
+npm install      # dev tools only: serve, html-validate, prettier
+npm run dev      # http://localhost:4321
+npm run lint     # HTML validation + formatting check
+```
+
+Opening the files with `file://` breaks the self-hosted fonts (browsers block font loading from
+`file://`), so use a server.
+
+## Deployment
+
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) lints every push and pull request and
+deploys `main` to GitHub Pages. Enable Pages with "GitHub Actions" as the source in the repository
+settings.
+
+## License
+
+Not chosen yet. The fonts keep their own licence (SIL OFL 1.1).

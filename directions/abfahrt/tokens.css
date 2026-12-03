@@ -1,0 +1,21 @@
+/* Abfahrt: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  --board: #0f1f47;
+  --board-row: #132654;
+  --board-line: rgba(255, 255, 255, 0.12);
+  --text: #f4f6ff;
+  --text-dim: #aab4d6;
+  --note: #ffd23c;
+  --cancel: #ff7a6b;
+  --hall: #e9ebf0;
+  --hall-surface: #f6f7f9;
+  --hall-ink: #121a2e;
+  --hall-dim: #4e5770;
+  --hall-line: rgba(18, 26, 46, 0.14);
+
+  --font-sign: "Overpass", system-ui, sans-serif;
+  --font-log: "Geist Mono", ui-monospace, monospace;
+
+  --r-board: 10px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

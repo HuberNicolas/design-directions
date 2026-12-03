@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zürcher Konkrete · Cover nach Regel</title>
+    <meta
+      name="description"
+      content="Designrichtung: Projekt-Cover, nach Regel aus Name und einer Zahl generiert, nach der Zürcher Schule der Konkreten."
+    />
+    <meta name="theme-color" content="#f7f6f2" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="head wrap grid">
+        <h1>Jedes Projekt hat eine Zahl. Das Cover folgt ihr.</h1>
+        <p>
+          Nach der Zürcher Schule der Konkreten: keine Geschmacksentscheide, nur Regeln. Name und
+          eine definierende Zahl ergeben ein Plakat, immer dasselbe.
+        </p>
+        <ul class="rules">
+          <li><b>Raster</b>n Felder, Farbe entlang der Diagonale</li>
+          <li><b>Reihe</b>n Balken, Breiten wachsen 1, 2, 3 …</li>
+          <li><b>Kreis</b>n Ringe, Farben in Reihenfolge</li>
+        </ul>
+      </header>
+
+      <section class="wall-section wrap" aria-labelledby="wall-t">
+        <h2 id="wall-t">Die Wand: echte Projekte, echte Zahlen</h2>
+        <div id="wall"></div>
+      </section>
+
+      <section class="bench" aria-labelledby="bench-t">
+        <div class="wrap grid">
+          <form id="bench">
+            <h2 id="bench-t">Werkbank</h2>
+            <p class="hint">
+              Für das nächste Repository: Name und Zahl eingeben, SVG herunterladen.
+            </p>
+            <div class="field">
+              <label for="name">Projektname</label>
+              <input id="name" name="name" type="text" value="Neues Projekt" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="number">Definierende Zahl (1–64)</label>
+              <input id="number" name="number" type="number" min="1" max="64" value="12" />
+            </div>
+            <div class="field">
+              <label for="unit">Einheit (optional)</label>
+              <input id="unit" name="unit" type="text" value="Modelle" autocomplete="off" />
+            </div>
+            <fieldset class="field">
+              <legend>Regel</legend>
+              <div class="segmented">
+                <label><input type="radio" name="rule" value="raster" checked />Raster</label>
+                <label><input type="radio" name="rule" value="reihe" />Reihe</label>
+                <label><input type="radio" name="rule" value="kreis" />Kreis</label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="variant">Variante</label>
+              <input id="variant" name="variant" type="number" min="0" max="5" value="0" />
+              <p class="hint">Verschiebt nur den Start der Farbreihe.</p>
+            </div>
+            <button class="sr-only" type="submit">Cover erzeugen</button>
+            <a class="button" id="download" href="#bench">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  d="M8 2v9M4 7l4 4 4-4M2 14h12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              SVG herunterladen
+            </a>
+          </form>
+          <div class="live" id="live" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot wrap">
+      Designrichtung «Zürcher Konkrete», eine Studie nach der Methode, nicht nach Werken.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

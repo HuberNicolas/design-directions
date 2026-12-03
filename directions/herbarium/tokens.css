@@ -1,0 +1,16 @@
+/* Herbarium: design tokens. */
+:root {
+  --cabinet: #e7e1d2;
+  --sheet: #fbf8ef;
+  --ink: #2b2a26;
+  --ink-dim: #6b6455;
+  --rule: rgba(43, 42, 38, 0.2);
+  --specimen: #5f7f4a;
+  --specimen-light: #a9bf8f;
+  --tape: #efe3c2;
+  --stamp: #5b3f8c;
+
+  --font-label: "Crimson Pro", Georgia, serif;
+  --font-binomial: "Source Sans 3", system-ui, sans-serif;
+  --font-acc: "Geist Mono", ui-monospace, monospace;
+}

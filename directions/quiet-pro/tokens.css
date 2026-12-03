@@ -1,0 +1,19 @@
+/* Quiet Pro (standard): design tokens. */
+:root {
+  color-scheme: dark;
+  --ground: #0b0c0e;
+  --raised: #131418;
+  --text: #ededef;
+  --text-dim: #a1a3ab;
+  --text-faint: #808289;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --accent: #7ee0b5;
+  --on-accent: #06140e;
+
+  --font: "Geist", system-ui, sans-serif;
+  --font-code: "Geist Mono", ui-monospace, monospace;
+  --r-control: 8px;
+  --r-panel: 14px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

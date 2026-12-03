@@ -1,0 +1,14 @@
+/* Packungsbeilage: design tokens. */
+:root {
+  --paper: #ffffff;
+  --table: #eceae4;
+  --ink: #151515;
+  --ink-dim: #55524c;
+  --rule: #151515;
+  --fold: rgba(21, 21, 21, 0.18);
+  --box-band: #1f5fa8;
+  --box-accent: #e2382b;
+
+  --font-head: "Inter Tight", system-ui, sans-serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+}
