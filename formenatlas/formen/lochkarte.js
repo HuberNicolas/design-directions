@@ -24,7 +24,7 @@ function code(ch) {
   return [];
 }
 
-export function draw({ text = "FORMENATLAS TAFEL 11 LOCHKARTE 80 SPALTEN HOLLERITH 1928" } = {}) {
+export function draw({ text = "FORMENATLAS LOCHKARTE 80 SPALTEN HOLLERITH 1928" } = {}) {
   const x0 = 10;
   const y0 = 11;
   const W = 380;

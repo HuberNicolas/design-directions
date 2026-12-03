@@ -9,7 +9,8 @@
     "lint": "npm run lint:html && npm run format:check",
     "lint:html": "html-validate \"index.html\" \"directions/**/*.html\" \"formenatlas/*.html\"",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "build:katalog": "node formenatlas/build-katalog.mjs && prettier --write formenatlas/katalog.html"
   },
   "devDependencies": {
     "html-validate": "^9.0.0",

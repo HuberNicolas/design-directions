@@ -93,25 +93,34 @@ h1 {
   color: var(--ink-soft);
 }
 
-.index ol {
+.toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 1.75rem 2rem;
+}
+.toc-group h3 {
+  font: 600 0.8rem/1 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0 0 0.5rem;
+}
+.toc-group ol {
   list-style: none;
   margin: 0;
   padding: 0;
-  columns: 3 14rem;
-  column-gap: 2rem;
 }
-.index li {
-  break-inside: avoid;
+.toc-group li {
   border-top: 1px solid var(--rule);
 }
-.index a {
+.toc-group a {
   display: flex;
   gap: 0.75rem;
-  padding: 0.4rem 0;
+  padding: 0.35rem 0;
   color: var(--ink);
   text-decoration: none;
 }
-.index a:hover {
+.toc-group a:hover {
   color: var(--accent);
 }
 .toc-num {
@@ -268,5 +277,69 @@ figcaption {
   }
   .btn {
     transition: none;
+  }
+}
+
+/* Katalog */
+.katalog main > p {
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}
+.katalog main > p:first-child {
+  margin-top: 2.5rem;
+}
+.katalog .group-title {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 1rem;
+}
+.entry-preview {
+  display: block;
+  align-self: start;
+  border: 1px solid var(--rule);
+  background: var(--paper-deep);
+  padding: 0.5rem;
+}
+.entry-preview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.entry-preview:hover {
+  border-color: var(--accent);
+}
+.entry h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font: 600 clamp(1.5rem, 2.6vw, 2rem) / 1.1 var(--serif);
+  margin: 0 0 0.75rem;
+}
+.entry ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 42rem;
+}
+.entry li {
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--rule);
+}
+.entry code {
+  font: 0.9em var(--mono);
+}
+@media (max-width: 48rem) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .entry-preview {
+    max-width: 22rem;
   }
 }
