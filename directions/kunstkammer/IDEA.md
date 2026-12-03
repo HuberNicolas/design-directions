@@ -29,6 +29,13 @@ did not feel like those games. Version 2 is built from the games' interface gram
 | In-game library              | A parchment panel unfolding inside the screen                    |
 | Date and purse (Vermeer)     | Status line: 13 March 1918, time advancing, money in francs      |
 
+## Old style, modern execution
+
+`index.html` is the modern execution: the same painted rooms, hotspots, book and inventory, set
+like a contemporary narrative game (edge-to-edge scene, hairline gold, a sans for the interface,
+a sliding book sheet, a pointer label, a soft parallax). `classic.html` keeps the full 90s
+cabinet with bevelled brass for comparison.
+
 ## Good for
 
 - Learning material and quizzes that should be played, not read

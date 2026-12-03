@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kunstkammer · Die Nacht vor der Premiere</title>
+    <meta
+      name="description"
+      content="Designrichtung im Stil der deutschen CD-ROM-Spiele der 90er: eine Auktion im Opernhaus, neun Design Patterns als neun Lose."
+    />
+    <meta name="theme-color" content="#120b08" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="classic.css" />
+    <script type="module" src="game.js"></script>
+  </head>
+  <body>
+    <div class="desk">
+      <header class="title-plate">
+        <span class="ornament" aria-hidden="true"></span>
+        <h1>Kunstkammer <em>Die Nacht vor der Premiere</em></h1>
+        <span class="ornament flip" aria-hidden="true"></span>
+      </header>
+
+      <main class="cabinet">
+        <!-- Status bar: date, time, money, collection -->
+        <div class="status" role="status" aria-live="off">
+          <span class="stat"><b>Mittwoch, 13. März 1918</b></span>
+          <span class="stat">Uhrzeit <b id="clock" class="num">20:40</b></span>
+          <span class="stat">Vermögen <b id="money" class="num">6’000 Fr.</b></span>
+          <span class="stat">Sammlung <b id="count" class="num">0 / 9</b></span>
+        </div>
+
+        <div class="stage">
+          <section class="viewport" aria-labelledby="room-name">
+            <div class="room-head">
+              <h2 id="room-name">Das Foyer</h2>
+              <span id="room-group">Erzeugungsmuster</span>
+            </div>
+            <div class="screen">
+              <svg id="scene" viewBox="0 0 800 600" role="group" aria-label="Szene"></svg>
+              <div class="library" id="library" hidden tabindex="-1" aria-labelledby="lib-t">
+                <div class="library-in">
+                  <h2 id="lib-t">Bibliothek</h2>
+                  <p>Was man über die neun Muster wissen muss, bevor man bietet.</p>
+                  <ol id="library-list"></ol>
+                  <button type="button" class="plate" id="library-close">
+                    Bibliothek schliessen
+                  </button>
+                </div>
+              </div>
+            </div>
+            <p class="hint" id="hint" aria-live="polite"></p>
+          </section>
+
+          <aside class="book-wrap" aria-label="Auktionsbuch">
+            <div class="book" id="book" tabindex="-1" aria-live="polite"></div>
+            <p class="announce" id="announce" aria-live="assertive"></p>
+          </aside>
+        </div>
+
+        <nav class="console" aria-label="Räume und Werkzeuge">
+          <div class="rooms">
+            <button type="button" class="plate room-btn" data-room="foyer">
+              <svg class="lock" viewBox="0 0 16 16" aria-hidden="true" hidden>
+                <path
+                  d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                /></svg
+              >Foyer
+            </button>
+            <button type="button" class="plate room-btn" data-room="galerie">
+              <svg class="lock" viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                /></svg
+              >Auktionssaal
+            </button>
+            <button type="button" class="plate room-btn" data-room="buehne">
+              <svg class="lock" viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                /></svg
+              >Bühne
+            </button>
+          </div>
+          <ol class="inventory" id="inventory" title="Ihre Sammlung"></ol>
+          <div class="tools">
+            <button
+              type="button"
+              class="plate round"
+              id="btn-hints"
+              aria-pressed="false"
+              title="Gegenstände zeigen (H)"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2" />
+                <path
+                  d="M15 15l5 5"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span class="sr-only">Gegenstände zeigen</span>
+            </button>
+            <button
+              type="button"
+              class="plate round"
+              id="btn-library"
+              aria-expanded="false"
+              title="Bibliothek"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span class="sr-only">Bibliothek</span>
+            </button>
+          </div>
+        </nav>
+      </main>
+
+      <footer class="colophon">
+        Designstudie «Kunstkammer», angelehnt an die Stimmung deutscher CD-ROM-Spiele der 90er. Alle
+        Szenen selbst gezeichnet, Inhalte aus
+        <a href="https://github.com/HuberNicolas/design-patterns-cheatsheet"
+          >design-patterns-cheatsheet</a
+        >. <a href="index.html">Zur modernen Fassung</a> ·
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </div>
+  </body>
+</html>

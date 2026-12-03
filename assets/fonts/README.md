@@ -19,6 +19,9 @@ Every family is licensed under the [SIL Open Font License 1.1](https://openfontl
 | Overpass (variable) | `@fontsource-variable/overpass` | Abfahrt |
 | Source Sans 3 (variable) | `@fontsource-variable/source-sans-3` | Höhenkurven |
 | Inter Tight (variable) | `@fontsource-variable/inter-tight` | Konkrete Kunst |
+| Abril Fatface | `@fontsource/abril-fatface` | Aurelia |
+| Alfa Slab One | `@fontsource/alfa-slab-one` | Aurelia |
+| Libre Caslon Text | `@fontsource/libre-caslon-text` | Aurelia |
 
 To refresh a file: `npm i @fontsource-variable/<family>` in a scratch folder and copy
 `files/<family>-latin-*.woff2` here. Keep the `@font-face` rules in `../fonts.css` in sync.

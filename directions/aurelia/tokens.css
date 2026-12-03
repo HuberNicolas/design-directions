@@ -1,0 +1,30 @@
+/* Aurelia: design tokens. Mirrors the frontmatter of DESIGN.md. */
+:root {
+  --sky-high: #6fa6c9;
+  --sky-low: #bcd9e6;
+  --horizon: #f6e1b5;
+  --cloud: #fff7e8;
+  --cloud-shade: #d6e2ea;
+
+  --ivory: #f4ead2;
+  --ivory-deep: #e9d9b2;
+  --navy: #1f2f4a;
+  --navy-deep: #152238;
+  --gold: #d4a24c;
+  --gold-light: #f1d18a;
+  --gold-dark: #8f6a26;
+  --crimson: #a8322b;
+  --teal: #336961;
+  --sepia: #4a3220;
+  --sepia-dim: #6e5640;
+
+  --font-display: "Abril Fatface", "Didot", Georgia, serif;
+  --font-slab: "Alfa Slab One", Rockwell, serif;
+  --font-body: "Libre Caslon Text", Georgia, serif;
+
+  --container: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section: clamp(72px, 10vw, 128px);
+  --hang: 0 2px 3px rgba(74, 50, 32, 0.18), 0 24px 40px -22px rgba(74, 50, 32, 0.45);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

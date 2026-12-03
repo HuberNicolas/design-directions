@@ -1,0 +1,668 @@
+/* Kunstkammer, modern execution: the 90s CD-ROM world, set like a contemporary narrative game.
+   Edge-to-edge scene, hairline gold instead of bevelled brass, a serif for names, a sans for UI. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:root {
+  --ui: "Inter Tight", system-ui, sans-serif;
+  --bg: #0f0b09;
+  --panel: #17110d;
+  --hair: rgba(243, 210, 122, 0.22);
+  --hair-strong: rgba(243, 210, 122, 0.5);
+  --text: #efe4cc;
+  --text-dim: #b9a98a;
+  --ambient: #3a1f14;
+}
+body[data-room="galerie"] {
+  --ambient: #123234;
+}
+body[data-room="buehne"] {
+  --ambient: #3a1018;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(70% 60% at 50% 45%, var(--ambient), transparent 75%), var(--bg);
+  color: var(--text);
+  font: 400 15px/1.5 var(--ui);
+  transition: background-color 0.8s;
+}
+::selection {
+  background: var(--gilt);
+  color: var(--sepia);
+}
+:focus-visible {
+  outline: 2px solid var(--gilt-light);
+  outline-offset: 3px;
+}
+a {
+  color: inherit;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  min-height: 100vh;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(12px, 2.4vw, 32px);
+}
+
+/* Top line: mark, room, status, all on hairlines */
+.topline {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0 14px;
+  border-bottom: 1px solid var(--hair);
+}
+.mark {
+  margin: 0;
+  font: 600 15px/1 var(--font-title);
+  letter-spacing: 0.24em;
+  color: var(--gilt-light);
+}
+.room-title {
+  text-align: center;
+}
+.room-title h1 {
+  margin: 0;
+  font: italic 500 clamp(24px, 2.4vw, 34px) / 1 var(--font-display);
+  color: var(--text);
+}
+.room-title span {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.status {
+  display: flex;
+  justify-content: flex-end;
+  gap: 22px;
+  margin: 0;
+}
+.status div {
+  display: grid;
+  gap: 2px;
+  text-align: right;
+}
+.status dt {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.status dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gilt-light);
+}
+
+/* Stage: the scene edge to edge, the book as a sheet over it */
+.stage {
+  position: relative;
+  overflow-x: clip;
+  display: grid;
+  place-items: center;
+  padding: clamp(14px, 2vw, 26px) 0;
+}
+.screen {
+  position: relative;
+  width: min(100%, calc((100vh - 220px) * 4 / 3));
+  min-width: min(100%, 560px);
+}
+.frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #000;
+  box-shadow:
+    0 0 0 1px var(--hair),
+    0 40px 80px -40px #000;
+}
+.frame::after {
+  /* soft vignette, the only "lens" effect */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 60%, rgba(10, 6, 4, 0.55));
+  pointer-events: none;
+}
+#scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: translate(var(--px, 0), var(--py, 0)) scale(1.04);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.frame.enter #scene {
+  animation: enter 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+}
+#scene .sign {
+  font: 600 15px var(--font-title);
+  letter-spacing: 0.2em;
+  fill: var(--gilt-light);
+}
+#scene .lot {
+  font: 600 13px var(--font-title);
+  letter-spacing: 0.1em;
+  fill: var(--sepia);
+}
+
+/* Hotspots: invisible until hover or focus, then a thin gilt outline */
+.hot {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 2;
+  cursor: pointer;
+  transition:
+    stroke 0.25s,
+    fill 0.25s;
+}
+.hot:hover,
+.hot:focus-visible {
+  stroke: var(--gilt-light);
+  fill: rgba(243, 210, 122, 0.1);
+  outline: none;
+}
+.show-hot .hot {
+  stroke: rgba(243, 210, 122, 0.8);
+  stroke-dasharray: 6 6;
+}
+.hot.owned {
+  stroke: rgba(120, 200, 150, 0.85);
+  stroke-dasharray: none;
+}
+
+/* Hint: a caption at the bottom, a label at the pointer over hotspots */
+.hint {
+  position: absolute;
+  z-index: 2;
+  left: 16px;
+  bottom: 14px;
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(15, 11, 9, 0.72);
+  color: var(--text);
+  font-size: 13px;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.hint.floating {
+  left: var(--x);
+  top: var(--y);
+  bottom: auto;
+  translate: -50% -100%;
+  background: var(--parchment);
+  color: var(--sepia);
+  font: italic 500 16px var(--font-display);
+  box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.6);
+}
+
+/* Library inside the scene */
+.library {
+  position: absolute;
+  inset: 5%;
+  z-index: 3;
+  overflow: auto;
+  border-radius: 12px;
+  background: var(--parchment);
+  color: var(--sepia);
+  box-shadow: 0 30px 60px -20px #000;
+  animation: rise 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.library-in {
+  padding: clamp(18px, 3vw, 36px);
+}
+.library h2 {
+  margin: 0 0 12px;
+  font: italic 500 34px var(--font-display);
+}
+.library ol {
+  display: grid;
+  gap: 18px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.library h3 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sepia-dim);
+}
+.library dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 18px;
+  margin: 0;
+  font: 400 17px/1.45 var(--font-body);
+}
+.library dt {
+  font-weight: 700;
+}
+.library dd {
+  margin: 0;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* The auction book as a sheet */
+.sheet {
+  position: absolute;
+  z-index: 4;
+  top: clamp(14px, 2vw, 26px);
+  right: 0;
+  bottom: clamp(14px, 2vw, 26px);
+  width: min(400px, 92%);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  border-radius: 14px;
+  background: var(--parchment);
+  color: var(--sepia);
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.85);
+  transform: translateX(calc(100% + 40px));
+  opacity: 0;
+  transition:
+    transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s;
+  pointer-events: none;
+}
+.sheet.open {
+  transform: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+.sheet-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(59, 36, 20, 0.25);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--sepia);
+  cursor: pointer;
+}
+.sheet-close svg {
+  width: 14px;
+  height: 14px;
+}
+.book {
+  padding: 28px 26px 18px;
+  overflow: auto;
+}
+.book:focus {
+  outline: none;
+}
+.lot-no {
+  margin: 0;
+  font: 500 11px var(--ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sepia-dim);
+}
+.book h2 {
+  margin: 6px 0 12px;
+  padding-right: 30px;
+  font: italic 500 32px/1.05 var(--font-display);
+}
+.book .look {
+  margin: 0 0 16px;
+  font: 400 17px/1.55 var(--font-body);
+}
+.book .q {
+  margin: 0 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(59, 36, 20, 0.18);
+  font: italic 600 18px/1.4 var(--font-body);
+}
+.bids {
+  display: grid;
+  gap: 8px;
+}
+.plate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 46px;
+  padding: 0 16px;
+  border: 1px solid rgba(59, 36, 20, 0.3);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--sepia);
+  font: 600 15px var(--ui);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+.plate::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  rotate: 45deg;
+  opacity: 0.5;
+}
+.plate:hover {
+  background: rgba(217, 164, 65, 0.16);
+  border-color: var(--gilt-dark);
+}
+.plate:disabled {
+  cursor: not-allowed;
+}
+.plate.wrong {
+  border-color: rgba(156, 31, 46, 0.4);
+  color: var(--seal);
+  text-decoration: line-through;
+}
+.fee {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--sepia-dim);
+}
+.won {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 14px;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(59, 36, 20, 0.18);
+}
+.seal {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #c73a4b, var(--seal) 60%, #6a0f1b);
+  color: #f8dcd0;
+  font: 600 9px/1.1 var(--font-title);
+  letter-spacing: 0.06em;
+  text-align: center;
+  rotate: -10deg;
+  animation: stamp 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes stamp {
+  from {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+.won p {
+  margin: 0 0 6px;
+  font: 400 16px/1.5 var(--font-body);
+}
+.won-title {
+  font: italic 600 20px/1.2 var(--font-display) !important;
+  color: var(--ok);
+}
+.won .repo {
+  font-size: 14px !important;
+  color: var(--sepia-dim);
+}
+.won a {
+  color: var(--seal);
+}
+.finale {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 10px;
+  background: rgba(47, 122, 75, 0.1);
+  text-align: center;
+}
+.finale h3 {
+  margin: 0 0 4px;
+  font: italic 600 24px var(--font-display);
+}
+.finale p {
+  margin: 0;
+}
+.announce {
+  min-height: 1.4em;
+  margin: 0;
+  padding: 10px 26px 16px;
+  border-top: 1px solid rgba(59, 36, 20, 0.12);
+  font-size: 13px;
+  color: var(--sepia-dim);
+}
+.announce:empty {
+  display: none;
+}
+
+/* Dock */
+.dock {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+  margin: 0 auto;
+  padding: 10px 14px;
+  width: min(100%, 1180px);
+  border: 1px solid var(--hair);
+  border-radius: 999px;
+  background: rgba(23, 17, 13, 0.9);
+}
+.rooms {
+  display: flex;
+  gap: 2px;
+}
+.room-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-dim);
+  font: 500 14px var(--ui);
+  cursor: pointer;
+}
+.room-btn:hover:not(:disabled) {
+  color: var(--text);
+}
+.room-btn[aria-current="true"] {
+  background: rgba(243, 210, 122, 0.14);
+  color: var(--gilt-light);
+}
+.room-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.lock {
+  width: 13px;
+  height: 13px;
+}
+.lock[hidden] {
+  display: none;
+}
+.inventory {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.slot {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px dashed rgba(239, 228, 204, 0.32);
+  color: transparent;
+  font-size: 0;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s;
+}
+.slot svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.slot.filled {
+  border: 1px solid var(--hair-strong);
+  background: rgba(243, 210, 122, 0.12);
+  color: var(--gilt-light);
+}
+.tools {
+  display: flex;
+  gap: 6px;
+}
+.tool {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.tool svg {
+  width: 19px;
+  height: 19px;
+}
+.tool[aria-pressed="true"],
+.tool[aria-expanded="true"] {
+  background: rgba(243, 210, 122, 0.16);
+  border-color: var(--hair-strong);
+  color: var(--gilt-light);
+}
+.line-btn {
+  height: 40px;
+  padding: 0 18px;
+  border: 1px solid rgba(59, 36, 20, 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sepia);
+  font: 600 14px var(--ui);
+  cursor: pointer;
+}
+.colophon {
+  padding: 18px 0 22px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--text-dim);
+}
+
+@media (max-width: 900px) {
+  .topline {
+    grid-template-columns: 1fr auto;
+  }
+  .room-title {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    text-align: left;
+  }
+  .status {
+    gap: 14px;
+  }
+  .status div:first-child {
+    display: none;
+  }
+  .screen {
+    width: 100%;
+    min-width: 0;
+  }
+  .sheet {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 14px;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .sheet-close {
+    display: none;
+  }
+  .stage {
+    display: block;
+  }
+  .dock {
+    grid-template-columns: 1fr auto;
+    border-radius: 18px;
+  }
+  .inventory {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 480px) {
+  .room-btn {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+  .slot {
+    width: 32px;
+    height: 32px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #scene,
+  .sheet,
+  .hot,
+  body {
+    transition: none;
+  }
+  #scene {
+    transform: scale(1.04);
+  }
+  .frame.enter #scene,
+  .library,
+  .seal {
+    animation: none;
+  }
+}

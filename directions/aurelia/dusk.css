@@ -1,0 +1,170 @@
+/* Aurelia, storm season: the same city at dusk. Loaded after styles.css.
+   Paper turns to charcoal, gold tarnishes, the fair inks darken; the objects stay the same. */
+:root {
+  --ivory: #1c1b20;
+  --ivory-deep: #26252b;
+  --navy: #141c2c;
+  --navy-deep: #0d1320;
+  --gold: #b88a3e;
+  --gold-light: #d9b56e;
+  --gold-dark: #6e5222;
+  --crimson: #8a2a24;
+  --teal: #2f5f59;
+  --sepia: #e4d8c2;
+  --sepia-dim: #b3a68f;
+  --hang: 0 2px 3px rgba(0, 0, 0, 0.4), 0 28px 44px -22px rgba(0, 0, 0, 0.8);
+}
+
+body {
+  background: var(--ivory);
+  color: var(--sepia);
+}
+
+/* Hero: light type over the storm sky */
+.crest,
+.topbar a,
+.hero h1 {
+  color: #f1e6cf;
+}
+.crest span {
+  box-shadow:
+    0 0 0 2px var(--gold),
+    0 0 0 4px #0d1320;
+}
+.hero h1 {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+.tag {
+  color: #e2d6bf;
+}
+.topbar ul a:hover {
+  color: var(--gold-light);
+}
+.btn.ghost {
+  background: rgba(13, 19, 32, 0.6);
+  color: #f1e6cf;
+  box-shadow: inset 0 0 0 2px #f1e6cf;
+}
+.bolt {
+  animation: flash 7s steps(1) infinite;
+}
+@keyframes flash {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  62% {
+    opacity: 1;
+  }
+  64% {
+    opacity: 0;
+  }
+  66% {
+    opacity: 0.8;
+  }
+  68% {
+    opacity: 0;
+  }
+}
+
+/* Paper sections */
+.map {
+  background: #2c2a30;
+}
+.map svg rect:first-child {
+  fill: #e4d8bc;
+}
+.map svg {
+  outline-color: var(--gold-dark);
+}
+.map figcaption,
+.intro,
+.line,
+.isles p {
+  color: var(--sepia-dim);
+}
+.isles h3 {
+  color: #f1e6cf;
+}
+.dot {
+  box-shadow:
+    0 0 0 3px var(--ivory),
+    0 0 0 4px var(--sepia-dim);
+}
+.sign {
+  background: #10131c;
+}
+.poster .band.small {
+  color: #f1e6cf;
+}
+.record {
+  background: linear-gradient(160deg, #3d2818, #24170e);
+}
+.ticket {
+  background: #e4d8bc;
+  color: #3a2a1a;
+  box-shadow:
+    inset 0 0 0 6px #e4d8bc,
+    inset 0 0 0 8px var(--crimson),
+    inset 0 0 0 12px #e4d8bc,
+    inset 0 0 0 13px var(--gold),
+    var(--hang);
+}
+.ticket .t-price {
+  color: #141c2c;
+}
+.ticket .stub {
+  color: #5a4632;
+  border-top-color: #7a6650;
+}
+.ticket .btn {
+  color: #e8cf94;
+}
+.footer {
+  background: #0d1320;
+}
+.skip {
+  background: #f1e6cf;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bolt {
+    animation: none;
+    opacity: 0.85;
+  }
+}
+
+/* Readability over the storm: a quiet scrim behind the hero copy */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    75deg,
+    rgba(10, 13, 22, 0.72) 0%,
+    rgba(10, 13, 22, 0.35) 40%,
+    transparent 65%
+  );
+  pointer-events: none;
+}
+.tag {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Posters: darker fields, ivory captions */
+.poster {
+  color: #f1e6cf;
+}
+.poster:nth-child(1) {
+  --field: #6e211d !important;
+}
+.poster:nth-child(2) {
+  --field: #234845 !important;
+}
+.poster:nth-child(3) {
+  --field: #141c2c !important;
+}
+.ribbon {
+  color: #f1e6cf;
+}

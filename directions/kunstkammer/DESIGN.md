@@ -123,3 +123,21 @@ Only the seal stamping in and the library unfolding; both off under `prefers-red
 **Don't** use screenshots, characters, names, logos or music from Opera Fatal or Vermeer.
 **Don't** turn it into a page with a game skin: the frame, status line, book and inventory are
 the interface.
+
+## Two executions of the same world
+
+The world, the scenes, the riddles and `game.js` are shared. Two style sheets set it differently:
+
+|          | Modern (`index.html`, `modern.css`, `modern.js`)                            | Classic (`classic.html`, `classic.css`)        |
+| -------- | --------------------------------------------------------------------------- | ---------------------------------------------- |
+| Frame    | Edge-to-edge scene, 14px radius, soft vignette, no cabinet                  | Carved mahogany cabinet with triple gilt bevel |
+| Controls | Hairline gold, pill dock, outline answer buttons                            | Bevelled brass plates                          |
+| Type     | Cormorant for names, Inter Tight for all UI, Crimson Pro for reading        | Cormorant SC everywhere engraved               |
+| Book     | Parchment sheet that slides in when something is examined                   | Fixed parchment column                         |
+| Hint     | Label at the pointer over a hotspot                                         | Text line under the scene                      |
+| Motion   | Room cross-fade, gentle parallax, seal stamp (all off under reduced motion) | Seal stamp, library unfold                     |
+| Ambient  | The page around the scene takes the room's colour                           | Fixed desk black                               |
+
+**The Old World, New Hands Rule.** Modern means execution, not world: no new eras, no glass,
+no neon. Everything that makes the 90s game recognisable stays (painted rooms, hidden hotspots,
+the auction book, the inventory, locked rooms); only the chrome becomes quiet and precise.

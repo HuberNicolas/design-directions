@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aurelia · The City Above the Clouds</title>
+    <meta
+      name="description"
+      content="Design study in the pure BioShock Infinite genre: an invented 1912 exposition city floating above the clouds."
+    />
+    <meta name="theme-color" content="#6fa6c9" />
+    <link
+      rel="preload"
+      href="../../assets/fonts/abril-fatface-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="sky.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="curl" viewBox="0 0 60 24">
+        <path
+          d="M58 12H22C14 12 8 8 8 4c0-3 4-4 6-1M22 12c-8 0-14 4-14 8 0 3 4 4 6 1"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="horn" viewBox="0 0 48 48">
+        <path
+          d="M6 30h10l6-6 20-14v28L22 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linejoin="round"
+        />
+        <circle cx="11" cy="36" r="5" fill="none" stroke="currentColor" stroke-width="2.4" />
+      </symbol>
+      <symbol id="bunting" viewBox="0 0 240 40" preserveAspectRatio="none">
+        <path d="M0 4 Q120 22 240 4" fill="none" stroke="#4a3220" stroke-width="1.6" />
+        <path d="M10 6l10 24 10-22z" fill="#a8322b" />
+        <path d="M40 10l10 24 10-21z" fill="#f4ead2" stroke="#d4a24c" />
+        <path d="M70 13l10 24 10-22z" fill="#3f7d75" />
+        <path d="M100 14l10 24 10-24z" fill="#a8322b" />
+        <path d="M130 14l10 24 10-24z" fill="#f4ead2" stroke="#d4a24c" />
+        <path d="M160 13l10 23 10-24z" fill="#3f7d75" />
+        <path d="M190 10l10 22 10-24z" fill="#a8322b" />
+        <path d="M218 7l10 22 8-24z" fill="#f4ead2" stroke="#d4a24c" />
+      </symbol>
+    </svg>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="hero">
+      <div class="sky" id="sky"></div>
+      <nav class="topbar" aria-label="Main">
+        <a class="crest" href="#main"><span aria-hidden="true">A</span>Aurelia</a>
+        <ul>
+          <li><a href="#districts">Districts</a></li>
+          <li><a href="#attractions">Attractions</a></li>
+          <li><a href="#recordings">Recordings</a></li>
+          <li><a href="#tickets" class="nav-cta">Tickets</a></li>
+        </ul>
+      </nav>
+      <div class="hero-copy">
+        <p class="ribbon"><span>Grand Aerial Exposition · 1912</span></p>
+        <h1>Aurelia</h1>
+        <p class="tag">
+          The city above the clouds. Six islands, two miles of sky-line and a view no one on the
+          ground has ever had.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#tickets">Book your passage</a>
+          <a class="btn ghost" href="#districts">Ride the sky-line</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <svg class="bunting" aria-hidden="true"><use href="#bunting" /></svg>
+
+      <section class="section wrap" id="districts" aria-labelledby="d-t">
+        <h2 class="sign" id="d-t">
+          <svg class="c l" aria-hidden="true"><use href="#curl" /></svg>The Districts<svg
+            class="c r"
+            aria-hidden="true"
+          >
+            <use href="#curl" />
+          </svg>
+        </h2>
+        <div class="districts">
+          <figure class="map">
+            <svg
+              viewBox="0 0 640 460"
+              role="img"
+              aria-label="Sky-line map: four lines connect the Promenade in the centre with the Observatory, the Garden Terraces, the Harbour of Winds and the Grand Hotel"
+            >
+              <rect width="640" height="460" fill="#f4ead2" />
+              <g fill="none" stroke-width="5" stroke-linecap="round">
+                <path d="M320 230 C260 160 200 120 130 100" stroke="#a8322b" />
+                <path d="M320 230 C390 150 450 110 520 90" stroke="#3f7d75" />
+                <path d="M320 230 C250 300 200 350 120 370" stroke="#1f2f4a" />
+                <path d="M320 230 C400 300 460 340 530 370" stroke="#d4a24c" />
+              </g>
+              <g fill="none" stroke="#f4ead2" stroke-width="1.5" stroke-dasharray="2 10">
+                <path d="M320 230 C260 160 200 120 130 100" />
+                <path d="M320 230 C390 150 450 110 520 90" />
+                <path d="M320 230 C250 300 200 350 120 370" />
+                <path d="M320 230 C400 300 460 340 530 370" />
+              </g>
+              <g class="isle">
+                <ellipse
+                  cx="320"
+                  cy="230"
+                  rx="62"
+                  ry="36"
+                  fill="#fbf3e0"
+                  stroke="#4a3220"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="130"
+                  cy="100"
+                  rx="52"
+                  ry="28"
+                  fill="#fbf3e0"
+                  stroke="#4a3220"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="520"
+                  cy="90"
+                  rx="52"
+                  ry="28"
+                  fill="#fbf3e0"
+                  stroke="#4a3220"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="120"
+                  cy="370"
+                  rx="56"
+                  ry="30"
+                  fill="#fbf3e0"
+                  stroke="#4a3220"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="530"
+                  cy="370"
+                  rx="56"
+                  ry="30"
+                  fill="#fbf3e0"
+                  stroke="#4a3220"
+                  stroke-width="2"
+                />
+              </g>
+              <g class="map-t">
+                <text x="320" y="226" text-anchor="middle">Promenade</text>
+                <text x="320" y="244" text-anchor="middle" class="s">All lines</text>
+                <text x="130" y="104" text-anchor="middle">Observatory</text>
+                <text x="520" y="94" text-anchor="middle">Gardens</text>
+                <text x="120" y="374" text-anchor="middle">Harbour</text>
+                <text x="530" y="374" text-anchor="middle">Grand Hotel</text>
+              </g>
+              <path
+                d="M600 30l0 30M590 44l10-14 10 14"
+                stroke="#4a3220"
+                stroke-width="2"
+                fill="none"
+              />
+              <text x="600" y="76" text-anchor="middle" class="map-n">N</text>
+            </svg>
+            <figcaption>
+              Gondolas leave the Promenade every four minutes. Hold on to your hat.
+            </figcaption>
+          </figure>
+          <ol class="isles">
+            <li>
+              <span class="dot" style="--c: #a8322b" aria-hidden="true"></span>
+              <div>
+                <h3>The Observatory</h3>
+                <p>
+                  The largest telescope in the sky, and on clear nights the ground itself, lit like
+                  a second heaven.
+                </p>
+                <span class="line">Crimson line · 6 minutes</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot" style="--c: #3f7d75" aria-hidden="true"></span>
+              <div>
+                <h3>The Garden Terraces</h3>
+                <p>
+                  Orange trees and fountains on seven terraces, watered by the clouds you walk
+                  through on the way.
+                </p>
+                <span class="line">Patina line · 5 minutes</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot" style="--c: #1f2f4a" aria-hidden="true"></span>
+              <div>
+                <h3>The Harbour of Winds</h3>
+                <p>
+                  Where the airships dock. Watch the crews rope in a vessel the size of a cathedral.
+                </p>
+                <span class="line">Navy line · 7 minutes</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot" style="--c: #d4a24c" aria-hidden="true"></span>
+              <div>
+                <h3>The Grand Hotel</h3>
+                <p>
+                  Two hundred rooms, each with a window on the clouds. Dinner is served at sunset,
+                  every day.
+                </p>
+                <span class="line">Gold line · 6 minutes</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <svg class="bunting" aria-hidden="true"><use href="#bunting" /></svg>
+
+      <section class="section wrap" id="attractions" aria-labelledby="a-t">
+        <h2 class="sign" id="a-t">
+          <svg class="c l" aria-hidden="true"><use href="#curl" /></svg>Attractions<svg
+            class="c r"
+            aria-hidden="true"
+          >
+            <use href="#curl" />
+          </svg>
+        </h2>
+        <div class="posters">
+          <article class="poster" style="--field: #a8322b">
+            <p class="band">See the world</p>
+            <div class="art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="80" fill="#f1d18a" opacity=".35" />
+                <ellipse cx="100" cy="96" rx="78" ry="22" fill="#e9d9b2" />
+                <path
+                  d="M34 92 Q100 70 166 92M26 100H174M34 108 Q100 126 166 108"
+                  fill="none"
+                  stroke="#a8936c"
+                  stroke-width="2"
+                />
+                <path d="M170 92l24-16v40l-24-16z" fill="#1f2f4a" />
+                <rect x="78" y="118" width="44" height="12" rx="3" fill="#4a3220" />
+                <path
+                  d="M20 160c20-8 40 8 60 0s40 8 60 0 40 8 60 0"
+                  fill="none"
+                  stroke="#fff7e8"
+                  stroke-width="4"
+                />
+              </svg>
+            </div>
+            <p class="band small">from the air</p>
+            <p class="cap">Airship tours around the islands, daily at ten and at four.</p>
+          </article>
+          <article class="poster" style="--field: #336961">
+            <p class="band">Ride the</p>
+            <div class="art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="80" fill="#f1d18a" opacity=".35" />
+                <path
+                  d="M10 70 C70 40 130 120 190 80"
+                  fill="none"
+                  stroke="#2b2015"
+                  stroke-width="4"
+                />
+                <path d="M96 82v22" stroke="#2b2015" stroke-width="3" />
+                <circle cx="96" cy="80" r="5" fill="#2b2015" />
+                <rect x="70" y="104" width="52" height="30" rx="5" fill="#a8322b" />
+                <rect x="66" y="100" width="60" height="6" fill="#f1d18a" />
+                <rect x="78" y="111" width="14" height="11" fill="#fbf1dc" />
+                <rect x="100" y="111" width="14" height="11" fill="#fbf1dc" />
+                <path
+                  d="M20 170c20-8 40 8 60 0s40 8 60 0 40 8 60 0"
+                  fill="none"
+                  stroke="#fff7e8"
+                  stroke-width="4"
+                />
+              </svg>
+            </div>
+            <p class="band small">sky-line</p>
+            <p class="cap">
+              Two miles of rail between the islands. Gondolas for two, four or twelve.
+            </p>
+          </article>
+          <article class="poster" style="--field: #1f2f4a">
+            <p class="band">Dine above</p>
+            <div class="art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="80" fill="#f1d18a" opacity=".35" />
+                <path
+                  d="M60 150h80M70 150V96h60v54"
+                  fill="#fbf1dc"
+                  stroke="#d4a24c"
+                  stroke-width="3"
+                />
+                <path d="M62 96 L100 62 L138 96Z" fill="#3f7d75" />
+                <path d="M86 150v-30a14 14 0 0 1 28 0v30" fill="#9cc0d3" />
+                <path d="M100 62v-18" stroke="#2b2015" stroke-width="2" />
+                <path d="M100 44l18 5-18 5z" fill="#a8322b" />
+                <path
+                  d="M30 168c14-6 28 6 42 0M128 168c14-6 28 6 42 0"
+                  fill="none"
+                  stroke="#fff7e8"
+                  stroke-width="4"
+                />
+              </svg>
+            </div>
+            <p class="band small">the clouds</p>
+            <p class="cap">
+              The Grand Hotel's terrace at sunset. Evening dress is not required, but advised.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <svg class="bunting" aria-hidden="true"><use href="#bunting" /></svg>
+
+      <section class="section wrap" id="recordings" aria-labelledby="r-t">
+        <h2 class="sign" id="r-t">
+          <svg class="c l" aria-hidden="true"><use href="#curl" /></svg>Voices of Aurelia<svg
+            class="c r"
+            aria-hidden="true"
+          >
+            <use href="#curl" />
+          </svg>
+        </h2>
+        <p class="intro">
+          Recordings left by the people who keep the city in the air. Found on phonograph cylinders
+          across the islands.
+        </p>
+        <div class="records">
+          <article class="record">
+            <svg class="horn" aria-hidden="true"><use href="#horn" /></svg>
+            <p class="rec-no">Recording 3 of 12</p>
+            <h3>The Gardener</h3>
+            <p class="rec-meta">Garden Terraces · 14 May 1912</p>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>
+                “The oranges came up sweeter than they ever did on the ground. Something about the
+                cold mornings. I tell the visitors it’s the altitude. I don’t know that it is.”
+              </p>
+            </details>
+          </article>
+          <article class="record">
+            <svg class="horn" aria-hidden="true"><use href="#horn" /></svg>
+            <p class="rec-no">Recording 7 of 12</p>
+            <h3>The Conductor</h3>
+            <p class="rec-meta">Crimson line · 2 June 1912</p>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>
+                “Four thousand rides this week and not a single hat lost. Well. One hat. It belonged
+                to the Mayor, and I am told it is still circling the Observatory.”
+              </p>
+            </details>
+          </article>
+          <article class="record">
+            <svg class="horn" aria-hidden="true"><use href="#horn" /></svg>
+            <p class="rec-no">Recording 11 of 12</p>
+            <h3>The Balloon Engineer</h3>
+            <p class="rec-meta">Harbour of Winds · 19 July 1912</p>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>
+                “People ask what holds the city up. I tell them: arithmetic, mostly. And forty-two
+                very large balloons that I check every morning before breakfast.”
+              </p>
+            </details>
+          </article>
+        </div>
+      </section>
+
+      <svg class="bunting" aria-hidden="true"><use href="#bunting" /></svg>
+
+      <section class="section wrap" id="tickets" aria-labelledby="t-t">
+        <h2 class="sign" id="t-t">
+          <svg class="c l" aria-hidden="true"><use href="#curl" /></svg>Admission<svg
+            class="c r"
+            aria-hidden="true"
+          >
+            <use href="#curl" />
+          </svg>
+        </h2>
+        <div class="tickets">
+          <article class="ticket">
+            <p class="t-class">Promenade</p>
+            <p class="t-price">25<span>¢</span></p>
+            <ul>
+              <li>The Promenade island</li>
+              <li>Band concerts at noon</li>
+              <li>One gondola ride</li>
+            </ul>
+            <a class="btn small" href="#tickets">Choose</a>
+            <p class="stub">No. 004117</p>
+          </article>
+          <article class="ticket featured">
+            <p class="ribbon mini"><span>Most chosen</span></p>
+            <p class="t-class">Sky-line Pass</p>
+            <p class="t-price">50<span>¢</span></p>
+            <ul>
+              <li>All six islands</li>
+              <li>Unlimited gondola rides</li>
+              <li>The Observatory at night</li>
+            </ul>
+            <a class="btn small" href="#tickets">Choose</a>
+            <p class="stub">No. 004118</p>
+          </article>
+          <article class="ticket">
+            <p class="t-class">Grand Tour</p>
+            <p class="t-price">$1<span>.50</span></p>
+            <ul>
+              <li>Everything in the Pass</li>
+              <li>An airship tour</li>
+              <li>Dinner at the Grand Hotel</li>
+            </ul>
+            <a class="btn small" href="#tickets">Choose</a>
+            <p class="stub">No. 004119</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p class="crest big"><span aria-hidden="true">A</span>Aurelia</p>
+        <p>
+          Design study in the pure BioShock Infinite genre. Aurelia, its districts, voices and
+          prices are invented; nothing is taken from the game.
+          <a href="dusk.html">The storm season</a> · <a href="../../">Back to all directions</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
