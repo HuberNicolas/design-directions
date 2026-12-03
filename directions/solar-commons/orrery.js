@@ -122,3 +122,27 @@ form.addEventListener("submit", (e) => {
     `Vote for goal ${chosen.value} recorded (demo only, nothing is sent).`;
 });
 sync();
+
+// Day shift / night shift
+const themeBtn = document.querySelector("#theme-btn");
+const themeLabel = document.querySelector("#theme-label");
+function syncTheme() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  themeBtn.setAttribute("aria-pressed", String(dark));
+  themeLabel.textContent = dark ? "Day shift" : "Night shift";
+  themeBtn.setAttribute(
+    "aria-label",
+    dark ? "Switch to day shift (light)" : "Switch to night shift (dark)",
+  );
+}
+themeBtn.addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try {
+    localStorage.setItem("sc-theme", next);
+  } catch {
+    /* no storage */
+  }
+  syncTheme();
+});
+syncTheme();

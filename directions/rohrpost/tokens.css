@@ -1,0 +1,20 @@
+/* Rohrpost: design tokens. */
+:root {
+  --wall: #e8e1d0;
+  --wall-dim: #d8cfb9;
+  --enamel: #2e5b4f;
+  --enamel-text: #f3ecd8;
+  --brass: #b8893a;
+  --brass-light: #e6c27a;
+  --brass-dark: #7a5520;
+  --urgent: #b03a2e;
+  --normal: #2f7a4b;
+  --slip: #fbf7ec;
+  --ink: #26241f;
+  --ink-dim: #5d574b;
+
+  --font-plate: "Overpass", system-ui, sans-serif;
+  --font-ui: "Source Sans 3", system-ui, sans-serif;
+  --font-slip: "Geist Mono", ui-monospace, monospace;
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

@@ -6,7 +6,7 @@
 
 ## Platform
 
-web (a static reference page for the Python repository; the repo itself has none yet)
+web (a small browser game that doubles as the reference page for the Python repository)
 
 ## Users
 
@@ -39,6 +39,7 @@ Plus a basics note: abstract classes vs. interfaces.
 
 ## Product Principles
 
-1. One sentence per pattern before any code.
-2. Every pattern links to its runnable file.
-3. Small, concrete, slightly playful examples.
+1. Every riddle teaches one pattern; the library shows all nine at once for people who just want to read.
+2. One sentence per pattern before any code.
+3. Every pattern links to its runnable file.
+4. Small, concrete, slightly playful examples.

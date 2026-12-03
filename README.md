@@ -13,7 +13,7 @@
 
 </div>
 
-Ten unique design worlds and two well-made standards (roughly 80 / 20). Each one is a reusable
+Thirteen unique design worlds and two well-made standards (roughly 85 / 15). Each one is a reusable
 system, not a mood board: product brief, design system, the reasoning behind it, CSS tokens and a
 working prototype with real or clearly labelled synthetic content. Some are tested against one of
 my repositories to see whether the world carries real content; others are free studies.
@@ -27,18 +27,21 @@ grids, no glyph icons, no fake textures).
 
 ### Unique worlds
 
-|                                                                   | Direction                                             | The clou                                                                                                     | Good for                                             |
-| ----------------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| <img src="screenshots/memphis-showroom.webp" width="160" alt="">  | [**Memphis Showroom**](directions/memphis-showroom/)  | Projects as pieces in a 1981 Milan showroom catalogue: the stack is the material, one number the dimensions. | Portfolios, launch pages, talk slides                |
-| <img src="screenshots/solar-commons.webp" width="160" alt="">     | [**Solar Commons**](directions/solar-commons/)        | Daylight solarpunk. The vote split is a shape on an orrery of 17 goals.                                      | Collaborative and labeling apps, research dashboards |
-| <img src="screenshots/skyline-arcade.webp" width="160" alt="">    | [**Skyline Arcade**](directions/skyline-arcade/)      | A 1912 sky-city fairground at night; a tower that only shoots straight is a shooting gallery.                | Browser games, event pages                           |
-| <img src="screenshots/kunstkammer.webp" width="160" alt="">       | [**Kunstkammer**](directions/kunstkammer/)            | An auction in an opera house the night before the premiere: lots, rooms, riddles.                            | Learning material, collections, German long-form     |
-| <img src="screenshots/abfahrt.webp" width="160" alt="">           | [**Abfahrt**](directions/abfahrt/)                    | Pipeline runs as a departure board: DAGs are lines, tasks are stops, delays are delays.                      | Pipeline and job monitoring, status pages            |
-| <img src="screenshots/hoehenkurven.webp" width="160" alt="">      | [**Höhenkurven**](directions/hoehenkurven/)           | A density plot is a mountain: clusters are summits, missing data is a lake.                                  | Projections, data stories                            |
-| <img src="screenshots/zuercher-konkrete.webp" width="160" alt=""> | [**Zürcher Konkrete**](directions/zuercher-konkrete/) | The cover is computed from the project: name + one number + a rule. Includes a generator.                    | README banners, social previews, slides              |
-| <img src="screenshots/packungsbeilage.webp" width="160" alt="">   | [**Packungsbeilage**](directions/packungsbeilage/)    | A model card is a Swiss package insert; side effects are mandatory, with frequencies.                        | Model cards, data product docs                       |
-| <img src="screenshots/herbarium.webp" width="160" alt="">         | [**Herbarium**](directions/herbarium/)                | Every collection item gets a herbarium sheet: specimen, label, leg., det., dated re-checks.                  | Data catalogues, archives                            |
-| <img src="screenshots/wellenbericht.webp" width="160" alt="">     | [**Wellenbericht**](directions/wellenbericht/)        | The chart is the ocean: height is height, period is wavelength.                                              | Surf and weather forecasts, any go/no-go forecast    |
+|                                                                   | Direction                                             | The clou                                                                                                                                  | Good for                                             |
+| ----------------------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| <img src="screenshots/memphis-showroom.webp" width="160" alt="">  | [**Memphis Showroom**](directions/memphis-showroom/)  | The whole portfolio, room for room, moved into a 1981 Milan showroom; the squiggle under the name straightens itself out. Light and dark. | Portfolios, launch pages, talk slides                |
+| <img src="screenshots/solar-commons.webp" width="160" alt="">     | [**Solar Commons**](directions/solar-commons/)        | Solarpunk with a designed day and night shift. The vote split is a shape on an orrery of 17 goals.                                        | Collaborative and labeling apps, research dashboards |
+| <img src="screenshots/skyline-arcade.webp" width="160" alt="">    | [**Skyline Arcade**](directions/skyline-arcade/)      | A 1912 sky-city fairground at night; a tower that only shoots straight is a shooting gallery.                                             | Browser games, event pages                           |
+| <img src="screenshots/kunstkammer.webp" width="160" alt="">       | [**Kunstkammer**](directions/kunstkammer/)            | A playable 90s CD-ROM game screen in an opera house: hotspots, an auction book, an inventory; nine patterns are nine lots.                | Learning material, quizzes, onboarding               |
+| <img src="screenshots/abfahrt.webp" width="160" alt="">           | [**Abfahrt**](directions/abfahrt/)                    | Pipeline runs as a departure board: DAGs are lines, tasks are stops, delays are delays.                                                   | Pipeline and job monitoring, status pages            |
+| <img src="screenshots/hoehenkurven.webp" width="160" alt="">      | [**Höhenkurven**](directions/hoehenkurven/)           | A density plot is a mountain: clusters are summits, missing data is a lake.                                                               | Projections, data stories                            |
+| <img src="screenshots/zuercher-konkrete.webp" width="160" alt=""> | [**Zürcher Konkrete**](directions/zuercher-konkrete/) | The cover is computed from the project: name + one number + a rule. Includes a generator.                                                 | README banners, social previews, slides              |
+| <img src="screenshots/packungsbeilage.webp" width="160" alt="">   | [**Packungsbeilage**](directions/packungsbeilage/)    | A model card is a Swiss package insert; side effects are mandatory, with frequencies.                                                     | Model cards, data product docs                       |
+| <img src="screenshots/herbarium.webp" width="160" alt="">         | [**Herbarium**](directions/herbarium/)                | Every collection item gets a herbarium sheet: specimen, label, leg., det., dated re-checks.                                               | Data catalogues, archives                            |
+| <img src="screenshots/wellenbericht.webp" width="160" alt="">     | [**Wellenbericht**](directions/wellenbericht/)        | The chart is the ocean: height is height, period is wavelength.                                                                           | Surf and weather forecasts, any go/no-go forecast    |
+| <img src="screenshots/webstuhl.webp" width="160" alt="">          | [**Webstuhl**](directions/webstuhl/)                  | A weaving draft is a Boolean matrix product; click the threading and the cloth rewrites itself.                                           | Generative pattern tools, teaching matrices          |
+| <img src="screenshots/briefmarkenalbum.webp" width="160" alt="">  | [**Briefmarkenalbum**](directions/briefmarkenalbum/)  | Every collection item can be a stamp: perforated, postmarked, gaps for what is missing.                                                   | Photo galleries, badges, collections                 |
+| <img src="screenshots/rohrpost.webp" width="160" alt="">          | [**Rohrpost**](directions/rohrpost/)                  | Async messages with weight and travel time: capsules, stations, receipts.                                                                 | Notification centres, handoff queues                 |
 
 ### Standards
 
@@ -77,8 +80,9 @@ The 20 % that is the same everywhere, so the unique 80 % can focus on the idea:
 - **Motion.** At most one authored motion moment per page, always disabled under
   `prefers-reduced-motion`.
 - **Responsive.** Checked at 1440 px and 390 px without horizontal overflow.
-- **Themes where the scene needs them.** Dark mode via `prefers-color-scheme` where the use scene
-  calls for it (Solar Commons, Editorial); single-theme worlds stay single-theme on purpose.
+- **Themes where the scene needs them.** Designed light and dark themes with a switch, the system
+  setting as default and the choice stored (Memphis Showroom, Solar Commons), or
+  `prefers-color-scheme` alone (Editorial). Single-theme worlds stay single-theme on purpose.
 - **Honest content.** Real content from the repositories, or synthetic content labelled as such.
   No invented metrics, testimonials or brands. No copyrighted game assets, characters or logos.
 

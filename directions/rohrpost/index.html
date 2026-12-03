@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rohrpost · Zentrale</title>
+    <meta
+      name="description"
+      content="Freie Designstudie: ein Nachrichtencenter als Rohrpost-Zentrale, mit Kapseln, Stationen und Quittungen."
+    />
+    <meta name="theme-color" content="#e8e1d0" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="tubes.js"></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <h1 class="sign">Rohrpost-Zentrale</h1>
+        <p>
+          Nachricht auf den Zettel, Station wählen, ab in die Kapsel. Jede Zustellung kommt als
+          Quittung zurück.
+        </p>
+      </header>
+
+      <div class="room">
+        <figure class="network">
+          <svg
+            id="net"
+            viewBox="0 0 760 520"
+            role="img"
+            aria-label="Rohrnetz: die Zentrale in der Mitte, verbunden mit Kasse, Lager, Archiv und Direktion"
+          ></svg>
+          <figcaption class="hint" id="hint" aria-live="polite">
+            Bereit. Wählen Sie rechts eine Station.
+          </figcaption>
+        </figure>
+
+        <form class="dispatch" id="dispatch" novalidate>
+          <h2>Versandzettel</h2>
+          <div class="field">
+            <label for="to">An Station</label>
+            <select id="to" name="to">
+              <option value="direktion">Direktion</option>
+              <option value="archiv">Archiv</option>
+              <option value="kasse">Kasse</option>
+              <option value="lager">Lager</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="subject">Betreff</label>
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              value="Zahlen März, Zusammenfassung"
+              autocomplete="off"
+            />
+          </div>
+          <div class="field">
+            <label for="body">Nachricht</label>
+            <textarea id="body" name="body">
+Umsatz leicht über Vorjahr, Details folgen morgen.</textarea>
+          </div>
+          <label class="check"
+            ><input type="checkbox" name="urgent" checked />
+            <span class="band" aria-hidden="true"></span> Dringend (rotes Band)</label
+          >
+          <button class="send" type="submit">
+            <svg viewBox="0 0 26 14" aria-hidden="true">
+              <rect
+                x="1"
+                y="1"
+                width="24"
+                height="12"
+                rx="6"
+                fill="#e6c27a"
+                stroke="#7a5520"
+                stroke-width="1.5"
+              />
+              <rect x="10" y="1" width="6" height="12" fill="#b03a2e" />
+            </svg>
+            Kapsel absenden
+          </button>
+        </form>
+      </div>
+
+      <div class="basket-head">
+        <h2>Eingangskorb</h2>
+        <span><span id="count">0</span> Zettel</span>
+      </div>
+      <ol id="basket" aria-live="polite"></ol>
+
+      <footer class="foot">
+        Freie Designstudie «Rohrpost». Stationen und Nachrichten sind erfunden.
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

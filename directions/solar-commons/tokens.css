@@ -14,6 +14,8 @@
   --sun: #f2b632;
   --sun-tint: rgba(242, 182, 50, 0.18);
   --track: rgba(15, 38, 33, 0.08);
+  --surface-2: #f1efe6;
+  --sky: none;
 
   --font-wide: "Michroma", "Geist", sans-serif;
   --font-ui: "Geist", system-ui, -apple-system, sans-serif;
@@ -44,19 +46,20 @@
   --sdg-17: #19486a;
 }
 
-/* Night shift */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ground: #0b1714;
-    --surface: #11211d;
-    --ink: #e8efe9;
-    --ink-dim: #a9bab2;
-    --ink-faint: #82958c;
-    --line: rgba(232, 239, 233, 0.12);
-    --line-strong: rgba(232, 239, 233, 0.3);
-    --chlorophyll: #4fd69a;
-    --on-chlorophyll: #062016;
-    --sun-tint: rgba(242, 182, 50, 0.16);
-    --track: rgba(232, 239, 233, 0.08);
-  }
+/* Night shift: an observatory at night. Deep forest ground, panels one step lighter,
+   chlorophyll turns luminous mint, SDG colours stay but low segments get an outline. */
+:root[data-theme="dark"] {
+  --ground: #08120f;
+  --surface: #0f1c18;
+  --surface-2: #142520;
+  --ink: #e6efe9;
+  --ink-dim: #a9bab2;
+  --ink-faint: #8a9c94;
+  --line: rgba(230, 239, 233, 0.1);
+  --line-strong: rgba(230, 239, 233, 0.28);
+  --chlorophyll: #4fd69a;
+  --on-chlorophyll: #04170f;
+  --sun-tint: rgba(245, 192, 74, 0.14);
+  --track: rgba(230, 239, 233, 0.08);
+  --sky: radial-gradient(circle at 50% 45%, #13302a 0%, #0b1a16 62%, transparent 63%);
 }

@@ -2,47 +2,56 @@
 name: Memphis Showroom
 target: HuberNicolas/portfolio
 mode: experience
-description: Makes messy data behave. Every project is a named piece in a 1981 Milan showroom catalogue, built from primitive shapes and laminate, its tech stack listed as materials.
+description: Makes messy data behave. The same portfolio, the same rooms and the same copy, moved from a 1910 poster wall into a 1981 Milan showroom. Projects are pieces, the route map is laminate and enamel, and the squiggle under the name straightens itself out.
 colors:
-  ground: "#f6f1e7"
+  laminate: "#f6f1e7"
   ink: "#141414"
-  ink-dim: "#45413a"
-  rule: "#141414"
+  text-dim: "#45413a"
+  link: "#c22e1d"
   pink: "#f4a6c0"
   mint: "#7fd1b9"
   yellow: "#ffcf3a"
   cobalt: "#2346d1"
-  red: "#e5402f"
+  red: "#ef5a48"
   lilac: "#b9a6f0"
-  white: "#ffffff"
+  tram-magenta: "#d6007b"
+  tram-black: "#141414"
+  tram-green: "#11994a"
+  tram-blue: "#2346d1"
+  night-ground: "#17161b"
+  night-text: "#f6f1e7"
+  night-dim: "#c9c2b4"
+  night-link: "#ffcf3a"
+  night-shadow: "#45414d"
 typography:
   display:
     fontFamily: "'Unbounded', 'Arial Black', sans-serif"
-    fontSize: "clamp(48px, 8vw, 112px)"
+    fontSize: "clamp(48px, 6vw, 88px)"
     fontWeight: 800
     lineHeight: 0.92
-    letterSpacing: "-0.03em"
-  headline:
+    letterSpacing: "-0.035em"
+  sign:
     fontFamily: "'Unbounded', sans-serif"
-    fontSize: "clamp(28px, 3.6vw, 44px)"
-    fontWeight: 700
-    lineHeight: 1.05
-  piece-name:
+    fontSize: "clamp(26px, 3.2vw, 42px)"
+    fontWeight: 800
+  piece-title:
     fontFamily: "'Unbounded', sans-serif"
-    fontSize: "clamp(22px, 2.2vw, 30px)"
+    fontSize: "clamp(22px, 2vw, 30px)"
     fontWeight: 700
-    lineHeight: 1.1
+  claim:
+    fontFamily: "'Unbounded', sans-serif"
+    fontSize: "clamp(18px, 1.5vw, 21px)"
+    fontWeight: 800
   label:
     fontFamily: "'Unbounded', sans-serif"
-    fontSize: "13px"
+    fontSize: "12px–13px"
     fontWeight: 600
     letterSpacing: "0.08em"
     textTransform: uppercase
   body:
     fontFamily: "'Figtree', system-ui, sans-serif"
     fontSize: "18px"
-    fontWeight: 400
-    lineHeight: 1.55
+    lineHeight: 1.6
 rounded:
   none: "0"
   pill: "999px"
@@ -50,106 +59,105 @@ rounded:
 spacing:
   outline: "3px"
   flat-shadow: "8px"
-  gutter: "clamp(16px, 4vw, 48px)"
-  section: "clamp(72px, 10vw, 136px)"
-  container: "1280px"
+  gutter: "clamp(16px, 4vw, 44px)"
+  section: "clamp(80px, 11vw, 144px)"
+  container: "1240px"
 components:
-  piece-stage:
-    backgroundColor: "one of {colors.pink|mint|yellow|lilac|cobalt}"
-    border: "3px solid {colors.ink}"
-  catalogue-entry:
-    textColor: "{colors.ink}"
-    typography: "{typography.body}"
-  button:
-    backgroundColor: "{colors.yellow}"
-    textColor: "{colors.ink}"
-    border: "3px solid {colors.ink}"
-    shadow: "6px 6px 0 {colors.ink}"
+  piece:
+    replaces: "RemedyPoster.vue"
+    anatomy: "stage colour + 3px outline + flat shadow, inner rule, title, sticker disc, picture window with one primitive on its corner, claim, description, actions, kind, stop tag"
+  sign:
+    replaces: "enamel section title"
+    anatomy: "cobalt slab, white Unbounded, flat shadow, yellow disc on the corner"
+  route-map:
+    anatomy: "same network data, 12px tram-colour lines in a 20px ink casing, laminate woods and lake, square interchanges, yellow project stops"
+  price-tag:
+    replaces: "training tonic ad"
+  journey:
+    anatomy: "cobalt route with alternating disc, square and diamond stops"
 ---
 
 # Design System: Memphis Showroom
 
 ## Overview
 
-**Creative North Star: "The 1981 Showroom Catalogue"**
+**Creative North Star: "Same House, New Showroom"**
 
-The portfolio is the catalogue for a small Milan showroom. Each project is a named
-piece of postmodern furniture: a sculpture built from a handful of primitive shapes (disc,
-slab, cone, column) on a laminate plinth. Beside it sits a catalogue entry that reads like
-one: the name, the designer and year, a single sentence of claim, **Materials** (the real
-tech stack), **Dimensions** (one real number) and two plain actions.
+This is the portfolio, not a different site. Every room of `nicolas-huber.dev` is still there,
+in the same order and with the same copy from `content.js`: the sticky masthead with the house
+formula, the project wall, the route map of Zürich with the handbills and the paper, Now with
+its little advertisement, the journey, the person with the three photos, and the closing call.
+What changes is the world. The 1910 wonder-remedy poster becomes a 1981 Milan showroom piece:
+flat colour fields, thick black outlines, laminate patterns and one geometric primitive per
+object.
 
-This is the stylish 80s, not the neon one: Memphis Milano and its print culture, flat
-colour fields, thick black outlines, laminate patterns, wit through form. It replaces the
-current 1910 remedy-poster world in full; the product truth stays (copy, projects, numbers,
-EN/DE parity, Swiss spelling).
+The motto gets its own moment: under the name, a pink squiggle (messy data) straightens into a
+calm line (data that behaves) once after load. The formula ribbon draws the same idea: a squiggle
+for raw data, a striped column for the pipeline, a yellow disc for the model.
 
-**Key characteristics**
-
-- Objects carry the colour; the page stays warm laminate-white with black ink.
-- Thick 3px outlines and a flat 8px black shadow: a shape, not a light source.
-- One wide geometric display face, one friendly grotesk for every sentence.
-- Asymmetric catalogue spreads, never a uniform card grid.
+Two theme names come from the shop door: **Opening hours** (light, default) and **After hours**
+(dark), toggled in the nav next to EN/DE.
 
 ## Colors
 
-- **Laminate White** (ground): the page.
-- **Ink** (ink): text, outlines, flat shadows. **Ink Dim** for secondary text only.
-- **Six object colours**, used on stages, plinths and shapes: pink, mint, yellow, cobalt,
-  red, lilac. Text on pink, mint, yellow and lilac is ink; text on cobalt is white. Red
-  carries no text below 24px (contrast 3.6:1 with ink).
+- **Laminate** ground and **ink** text in Opening hours; **night ground** and **night text** in
+  After hours. Links are vermilion by day and yellow by night.
+- **Six object colours** for stages, stickers, signs and shapes: pink, mint, yellow, cobalt, red,
+  lilac. They stay the same in both themes (the portfolio's _Printed Field Rule_, kept).
+- **Tram colours** stay on the route map only (the portfolio's _Four Lines Rule_, kept).
 
-**The Objects Wear Colour Rule.** Page chrome (nav, body text, footer) is ink on laminate.
-Colour appears only on pieces, stages, buttons and the hero sculpture.
+**The Objects Wear Colour Rule.** Page chrome is ink on laminate (or the inverse at night). Colour
+lives on pieces, signs, the plan, the tag, the photo mounts and the closing placard.
 
-**The Laminate Rule.** Patterns (squiggle, confetti, zebra) are laminate samples: they
-cover plinths and shapes, never the page background or text areas.
+**The Field Mapping Rule.** Poster fields translate one to one: cobalt → cobalt, viridian → mint,
+paper → white, sky → pink, navy → ink, vermilion → yellow. Text on cobalt and ink is white; on
+every other field it is ink.
 
 ## Typography
 
-- **Unbounded** 600–800: names, headings, labels. Uppercase only for labels (13px, +0.08em).
-- **Figtree** 400/600: all reading text, 60–68ch measure.
-
-**The Facts Stay Plain Rule.** Role, employer, dates, degrees, email: always Figtree text,
-selectable, never set inside a shape.
+- **Unbounded** for names, signs, claims and labels (labels uppercase, +0.08em).
+- **Figtree** for every sentence. Facts (role, employer, dates, degrees, email) are always plain
+  Figtree text, the portfolio's _Facts In Grotesk Rule_, kept.
 
 ## Layout
 
-One 1280px container. The hero is a two-column spread (name left, sculpture right). The
-catalogue is a 12-column grid where each spread picks a different split (7/5, 5/7, 4/4/4)
-so neighbouring pieces never share a silhouette. Below 860px everything stacks: stage
-first, entry second.
+Exactly the portfolio's layout: 1240px container; masthead sticky beside a two-column dense wall
+(wide pieces span both, small pieces inset); asymmetric Now (0.8 : 1.4) and Person grids; the
+route map scrolls sideways below 820px; photos snap-scroll on phones; the nav route strip hides
+below 1080px.
 
 ## Elevation & Depth
 
-Flat. Depth is a solid 8px ink offset on objects and buttons (6px on buttons). This world
-is genuinely graphic, so the craft-floor default against hard offset shadows is overridden
-here on purpose. No blur shadows, no glows, no gradients.
+Flat. Depth is a solid offset shadow: 8px ink by day, a lifted grey at night so it stays visible.
+This world is genuinely graphic, so Impeccable's default refusal of hard offset shadows is
+overridden here on purpose and nowhere else in the collection.
 
 ## Shapes
 
-Discs, squares, quarter circles, cones (`clip-path`), columns with striped laminate,
-squiggles as authored SVG paths. Corners are square (0) except discs and pills.
+Discs, squares, diamonds, cones (`clip-path`), quarter circles, striped columns, squiggles.
+Corners are square except discs and pills. No tilt: Memphis is flat and frontal, so the
+portfolio's paste-up tilt is dropped.
 
 ## Components
 
-- **Piece** (signature): stage (coloured field with outline) holding a sculpture of 3–5
-  primitives, plus a catalogue entry. Hover: the sculpture's top shape shifts 6px; reduced
-  motion: nothing moves.
-- **Catalogue entry**: name, `designer · year · kind` label, claim, a two-row definition
-  list (Materials, Dimensions), actions.
-- **Button**: yellow field, ink outline, flat shadow; press moves it into its shadow.
-- **Nav**: wordmark disc + name, text links with a 3px underline in the hover colour.
+- **Piece** (signature): see frontmatter. Layouts: _arch_ and _bleed_ (picture first), _plate_
+  and wide _bleed_ (picture left, text right), _medallion_ (round window). Hover lifts it into a
+  longer shadow.
+- **Sign**: every section title.
+- **Route map**: one-time line draw when it scrolls into view.
+- **Price tag**: the training tonic, as a yellow swing tag.
+- **Journey**: newest stop filled yellow.
+- **Closing placard**: cobalt, a pink disc on the corner, the email in yellow.
+
+## Motion
+
+Two moments only, both off under `prefers-reduced-motion`: the squiggle straightening on load and
+the route map drawing once. Hover lifts are state feedback, not choreography.
 
 ## Do's and Don'ts
 
-**Do** list the real stack as Materials and one true number as Dimensions.
-**Do** give every piece its own composition and stage colour.
-**Do** keep EN/DE parity and Swiss spelling in all copy.
-
-**Don't** use neon, chrome, sunset grids, palm trees or VHS noise (that is synthwave, not
-this world).
-**Don't** copy specific Memphis products, their names or the Bacterio pattern; patterns here
-are authored.
-**Don't** tilt text blocks or interface controls.
-**Don't** put a metric hero or stats strip on the page.
+**Do** keep `content.js` as the single source of copy, with EN/DE parity and Swiss spelling.
+**Do** keep the Zürich tram colours on the plan only.
+**Don't** use neon, chrome, sunset grids or VHS noise (that is synthwave, not this world).
+**Don't** copy Memphis products, their names or the Bacterio pattern; laminates are authored.
+**Don't** bring the alchemy back beyond the footer nod.

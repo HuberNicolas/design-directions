@@ -1,32 +1,58 @@
-/* Memphis Showroom: design tokens. Mirrors the frontmatter of DESIGN.md. */
+/* Memphis Showroom: design tokens. Mirrors the frontmatter of DESIGN.md.
+   Two themes, named like a shop: "Opening hours" (light, default) and "After hours" (dark).
+   Printed objects (pieces, plan, placards) keep their colours in both themes. */
 :root {
-  --ground: #f6f1e7;
+  /* Object inks: fixed in both themes */
   --ink: #141414;
-  --ink-dim: #45413a;
   --white: #ffffff;
-
+  --laminate: #f6f1e7;
   --pink: #f4a6c0;
   --mint: #7fd1b9;
   --yellow: #ffcf3a;
   --cobalt: #2346d1;
-  --red: #e5402f;
+  --red: #ef5a48;
   --lilac: #b9a6f0;
+
+  /* Route map lines: colours of the Zürich trams on each corridor (owner's decision) */
+  --tram-magenta: #d6007b;
+  --tram-black: #141414;
+  --tram-green: #11994a;
+  --tram-blue: #2346d1;
+
+  /* Page (theme dependent) */
+  --ground: #f6f1e7;
+  --text: #141414;
+  --text-dim: #45413a;
+  --rule: #141414;
+  --hair: rgba(20, 20, 20, 0.16);
+  --shadow: #141414;
+  --link: #c22e1d;
+  --nav-ground: rgba(246, 241, 231, 0.92);
 
   --font-display: "Unbounded", "Arial Black", sans-serif;
   --font-body: "Figtree", system-ui, -apple-system, sans-serif;
 
   --outline: 3px;
   --flat: 8px;
-  --flat-button: 6px;
-
-  --gutter: clamp(16px, 4vw, 48px);
-  --section: clamp(72px, 10vw, 136px);
-  --container: 1280px;
-
+  --gutter: clamp(16px, 4vw, 44px);
+  --section: clamp(80px, 11vw, 144px);
+  --container: 1240px;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Authored laminate samples (SVG, no raster, no noise) */
   --lam-squiggle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M4 14c6-8 10 8 16 0s10 8 16 0' fill='none' stroke='%23141414' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 38c6-8 10 8 16 0s10 8 16 0' fill='none' stroke='%23141414' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
   --lam-confetti: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Crect x='6' y='8' width='9' height='4' transform='rotate(25 10 10)' fill='%23141414'/%3E%3Ccircle cx='40' cy='14' r='3' fill='%23141414'/%3E%3Cpath d='M30 36l6 8h-12z' fill='%23141414'/%3E%3Crect x='46' y='40' width='8' height='4' transform='rotate(-35 50 42)' fill='%23141414'/%3E%3Ccircle cx='12' cy='48' r='2.5' fill='%23141414'/%3E%3C/svg%3E");
   --lam-zebra: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M0 6h24v5H0z' fill='%23141414'/%3E%3Cpath d='M0 18h24v2H0z' fill='%23141414'/%3E%3C/svg%3E");
+}
+
+/* After hours */
+:root[data-theme="dark"] {
+  --ground: #17161b;
+  --text: #f6f1e7;
+  --text-dim: #c9c2b4;
+  --rule: #f6f1e7;
+  --hair: rgba(246, 241, 231, 0.18);
+  --shadow: #45414d;
+  --link: #ffcf3a;
+  --nav-ground: rgba(23, 22, 27, 0.92);
 }

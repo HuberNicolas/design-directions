@@ -1,110 +1,125 @@
 ---
 name: Kunstkammer
 target: HuberNicolas/design-patterns-cheatsheet
-mode: read
-description: An auction catalogue on the night before the premiere. Nine patterns are nine lots in three rooms of an opera house, each painted as a small diagram in Vermeer's window light.
+mode: experience
+description: A 1990s German CD-ROM game screen. A carved mahogany cabinet holds a brightly painted 4:3 scene with hidden hotspots, a parchment auction book, a status line with date and money, brass room plates and an inventory bar. Nine design patterns are nine lots in an opera house, won by answering riddles.
 colors:
-  night: "#17110d"
-  umber: "#2a1e16"
-  velvet: "#4a1a20"
-  gold: "#c8a45a"
-  gold-light: "#e6cf96"
-  cream: "#efe6d2"
-  cream-dim: "#bfb39a"
-  pearl: "#ece6d6"
-  ultramarine: "#2b4a9b"
-  lead-tin: "#e1bf55"
-  madder: "#a33a2c"
-  shadow-ink: "#3b2f25"
+  desk: "#120b08"
+  mahogany: "#4a2317"
+  mahogany-deep: "#2a120b"
+  gilt: "#d9a441"
+  gilt-light: "#f3d27a"
+  gilt-dark: "#8a5f1f"
+  parchment: "#f3e4c0"
+  parchment-deep: "#e6cf9c"
+  sepia: "#3b2414"
+  sepia-dim: "#6b4a2e"
+  seal: "#9c1f2e"
+  velvet: "#a3182b"
+  cream-wall: "#f1dcae"
+  teal-wall: "#1f5257"
+  night-sky: "#1b2a4a"
+  candle: "#ffd36b"
 typography:
+  title:
+    fontFamily: "'Cormorant SC', serif"
+    fontWeight: 600
+    letterSpacing: "0.06em–0.1em"
+    use: "title plate, room names, brass plates, lot numbers"
   display:
-    fontFamily: "'Cormorant', Georgia, serif"
-    fontStyle: italic
-    fontSize: "clamp(56px, 9vw, 128px)"
-    fontWeight: 500
-    lineHeight: 0.9
-  lot-title:
     fontFamily: "'Cormorant', serif"
     fontStyle: italic
-    fontSize: "clamp(28px, 3vw, 40px)"
-    fontWeight: 600
-  smallcaps:
-    fontFamily: "'Cormorant SC', serif"
-    fontSize: "16px"
-    fontWeight: 600
-    letterSpacing: "0.12em"
+    fontSize: "clamp(26px, 2.4vw, 32px)"
+    use: "object names in the book, status and hint lines"
   body:
-    fontFamily: "'Crimson Pro', Georgia, serif"
-    fontSize: "20px"
-    lineHeight: 1.55
+    fontFamily: "'Crimson Pro', serif"
+    fontSize: "19px"
+    lineHeight: 1.5
+    use: "everything you read in the book"
 rounded:
-  none: "0"
-spacing:
-  frame: "14px gilded moulding"
-  section: "clamp(80px, 11vw, 150px)"
-  measure: "62ch"
+  plate: "0"
+  tool: "50%"
 components:
-  frame:
-    border: "gilded moulding: gold gradient + inner dark rebate"
-  painting:
-    backgroundColor: "{colors.pearl}"
-    light: "window light from the upper left"
-  lot-entry:
-    textColor: "{colors.cream}"
-  riddle:
-    element: "<details>"
+  cabinet:
+    anatomy: "mahogany gradient, triple gilt inset line, long drop shadow"
+  status-line:
+    fields: "date, time (advances with every action), money, collection count"
+  screen:
+    ratio: "4:3, 800×600 scene coordinates"
+    hotspots: "invisible until hover/focus, dashed gilt outline; H key or magnifier shows all; won lots get a green outline"
+  book:
+    anatomy: "parchment with light from the left, lot number and estimate, object name, description, riddle, three brass answer plates, red wax seal on a win"
+  console:
+    anatomy: "brass room plates with locks, 9 inventory slots with line icons, magnifier and library buttons"
+  library:
+    anatomy: "parchment panel unfolding inside the screen, the reference for all nine patterns"
 ---
 
 # Design System: Kunstkammer
 
 ## Overview
 
-**Creative North Star: "Lot 1, the Night before the Premiere"**
+**Creative North Star: "Insert Disc 1"**
 
-Two German 90s CD-ROMs meet: _Vermeer_ (inherit a collection, win it back at auction) and
-_Opera Fatal_ (a night in an opera house, rooms open as you solve music riddles). The cheatsheet
-becomes the catalogue of a private auction held in an opera house: three rooms (Foyer, Galerie,
-Bühne) for the three groups of patterns, three lots per room. Each lot is a framed painting, a
-diagram of the pattern painted in Vermeer's palette and his light from the left, and a catalogue
-entry with intent, the example from the repository and a riddle.
+The page is a game, not a page about a game. It looks like a German edutainment CD-ROM from the
+mid-90s running in its own window: a carved mahogany cabinet with gilt bevels, a brass title
+plate, and inside it a brightly lit, painterly scene of an opera house, the night before the
+premiere. Two games set the mood, without borrowing anything from them:
+
+- **From Opera Fatal:** first-person rooms of an opera house, objects you click, numbered
+  questions, answers written into a book, rooms that open as you answer, an in-game library.
+- **From Vermeer:** a collection to win back lot by lot at auction, a date and a purse in the
+  status line, 1910s German manners.
+
+The three groups of patterns are three rooms (Foyer, Auktionssaal, Bühne). Every pattern hides in
+an object that _is_ the pattern: the only chandelier in the house (Singleton), the ticket booth
+that prints the right ticket (Factory), the conductor whose baton every musician watches
+(Observer), the music stand you page through (Iterator), masks swapped every night (Strategy).
 
 ## Colors
 
-- **Night** and **Umber**: the house after dark; a warm window-light gradient from the upper left
-  falls across the page (the Vermeer signature, as light, not texture).
-- **Gold** for frames, rules and small caps; **Cream** for text.
-- **Painting palette** (inside frames only): pearl ground, ultramarine, lead-tin yellow, madder.
+- **Cabinet:** desk black, mahogany, three golds (light, base, dark) for bevels and plates.
+- **Book:** parchment and sepia, a single red for the wax seal and links.
+- **Scenes:** bright and warm (cream walls, velvet red, teal gallery walls, candle light, a
+  stormy night blue in the windows). Scenes are allowed gradients: they are painted light.
 
-**The Paint Stays in the Frame Rule.** Ultramarine, lead-tin and madder appear only inside paintings
-(and the single madder "Zuschlag" stamp). The page itself is night, gold and cream.
+**The Light Stays in the Picture Rule.** Gradients model light inside the scene and on brass and
+parchment. Nothing glows outside the frame; no texture, grain or fake wear anywhere.
 
 ## Typography
 
-- **Cormorant** italic for titles and lot names (display max ~8rem).
-- **Cormorant SC** for room names, lot numbers, labels.
-- **Crimson Pro** 20px for reading, 62ch.
+Cormorant SC for everything engraved (title plate, room names, buttons), Cormorant italic for
+names and narration, Crimson Pro for reading. German with Swiss spelling (ss).
 
 ## Layout
 
-A single reading column (max 1100px) with a centred playbill header and a floor plan as table of
-contents. Each room: one large lot (frame 1.2fr, entry 1fr), then two smaller lots side by side.
-Mobile: frames on top, entries below.
+Cabinet max 1280px. Status line on top; stage below in two columns (screen 1.75fr, book 1fr);
+console at the bottom (rooms, inventory, tools). Below 1000px the book moves under the screen;
+below 560px the inventory wraps to five slots.
 
 ## Elevation & Depth
 
-Frames hang: gilded moulding (gradient border plus inset dark rebate) and a long soft shadow down
-and to the right, as if lit from the window on the left. Nothing else casts shadows.
+90s bevels on purpose: light top-left and dark bottom-right inset edges on plates and slots
+(`--bevel-up`, `--bevel-down`). Pressed plates swap the bevel. The cabinet casts one long shadow.
 
-## Components
+## Interaction
 
-- **Frame + painting** (signature): SVG diagram on pearl, a soft light gradient from the upper left.
-- **Lot entry**: `Los 3` in small caps, italic title, intent, "Im Repository", a code link.
-- **Riddle** (`<details>`): the Opera Fatal moment; the answer opens in place, no modal.
-- **Floor plan nav**: three rooms drawn as a plan, the current room filled in gold.
+- Hover or focus a hotspot: the hint line names it ("Der Kronleuchter untersuchen").
+- Click: the book shows the lot, its estimate, a description and the riddle with three answers.
+- Right answer: the price is paid, a wax seal lands, the pattern joins the inventory, and the
+  book shows intent, the example from the repository and a link to the file.
+- Wrong answer: 100 Fr. fee, the plate is struck through.
+- Winning one lot in a room opens the next room. Time advances with every action.
+- Keyboard: Tab through hotspots, Enter to examine, H shows all hotspots, Esc closes the library.
+
+## Motion
+
+Only the seal stamping in and the library unfolding; both off under `prefers-reduced-motion`.
 
 ## Do's and Don'ts
 
-**Do** use the real examples from the repository (house, radio, plugs, coffee, Twitch).
-**Do** keep German copy with Swiss spelling (ss).
-**Don't** reproduce real paintings or game screenshots; paintings are authored diagrams.
-**Don't** add paper grain, craquelure or fake varnish.
+**Do** keep every pattern's intent and example identical to the repository.
+**Do** keep hotspots keyboard-reachable and named.
+**Don't** use screenshots, characters, names, logos or music from Opera Fatal or Vermeer.
+**Don't** turn it into a page with a game skin: the frame, status line, book and inventory are
+the interface.

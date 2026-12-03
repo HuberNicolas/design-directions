@@ -1,0 +1,15 @@
+/* Webstuhl: design tokens. */
+:root {
+  --paper: #f4f1e8;
+  --grid: #c9cdd8;
+  --grid-strong: #8e95a8;
+  --ink: #1d2140;
+  --ink-dim: #555a72;
+  --indigo: #22306e;
+  --madder: #b2392b;
+  --cell: 16px;
+
+  --font: "Source Sans 3", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

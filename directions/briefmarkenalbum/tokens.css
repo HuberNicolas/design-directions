@@ -1,0 +1,19 @@
+/* Briefmarkenalbum: design tokens. */
+:root {
+  color-scheme: dark;
+  --page: #1c1d22;
+  --strip: rgba(255, 255, 255, 0.07);
+  --strip-edge: rgba(255, 255, 255, 0.18);
+  --card: #f6f0e1;
+  --ink: #23201b;
+  --ink-dim: #5e574b;
+  --text: #ece6d8;
+  --text-dim: #a9a397;
+  --postmark: rgba(20, 20, 24, 0.72);
+
+  --font-album: "Cormorant SC", Georgia, serif;
+  --font-title: "Cormorant", Georgia, serif;
+  --font-body: "Crimson Pro", Georgia, serif;
+  --font-cat: "Geist Mono", ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

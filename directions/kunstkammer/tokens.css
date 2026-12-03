@@ -1,28 +1,44 @@
-/* Kunstkammer: design tokens. Mirrors the frontmatter of DESIGN.md. */
+/* Kunstkammer: design tokens. Mirrors the frontmatter of DESIGN.md.
+   A 1990s CD-ROM game interface: carved mahogany frame, gilded bevels, parchment, brass plates,
+   and brightly lit, painterly scenes inside the frame. */
 :root {
   color-scheme: dark;
 
-  --night: #17110d;
-  --umber: #2a1e16;
-  --velvet: #4a1a20;
-  --gold: #c8a45a;
-  --gold-light: #e6cf96;
-  --cream: #efe6d2;
-  --cream-dim: #bfb39a;
+  /* The desk the game runs on */
+  --desk: #120b08;
+  --desk-2: #1d120c;
 
-  /* Painting palette: only inside frames */
-  --pearl: #ece6d6;
-  --ultramarine: #2b4a9b;
-  --lead-tin: #e1bf55;
-  --madder: #a33a2c;
-  --shadow-ink: #3b2f25;
+  /* Frame */
+  --mahogany: #4a2317;
+  --mahogany-deep: #2a120b;
+  --gilt: #d9a441;
+  --gilt-light: #f3d27a;
+  --gilt-dark: #8a5f1f;
 
+  /* Parchment book */
+  --parchment: #f3e4c0;
+  --parchment-deep: #e6cf9c;
+  --sepia: #3b2414;
+  --sepia-dim: #6b4a2e;
+  --seal: #9c1f2e;
+
+  /* Scene palette (bright, painterly) */
+  --velvet: #a3182b;
+  --velvet-deep: #6e0f1d;
+  --cream-wall: #f1dcae;
+  --teal-wall: #1f5257;
+  --night-sky: #1b2a4a;
+  --candle: #ffd36b;
+
+  /* Status */
+  --ok: #2f7a4b;
+  --wrong: #a3182b;
+
+  --font-title: "Cormorant SC", "Cormorant", Georgia, serif;
   --font-display: "Cormorant", Georgia, serif;
-  --font-sc: "Cormorant SC", "Cormorant", serif;
   --font-body: "Crimson Pro", Georgia, serif;
 
-  --section: clamp(80px, 11vw, 150px);
-  --measure: 62ch;
-  --hang: 18px 30px 50px -20px rgba(0, 0, 0, 0.75);
+  --bevel-up: inset 1px 1px 0 rgba(255, 240, 200, 0.7), inset -1px -1px 0 rgba(60, 30, 5, 0.7);
+  --bevel-down: inset -1px -1px 0 rgba(255, 240, 200, 0.5), inset 1px 1px 0 rgba(60, 30, 5, 0.8);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }

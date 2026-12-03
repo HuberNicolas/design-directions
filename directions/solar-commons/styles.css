@@ -107,10 +107,8 @@ textarea {
   height: 14px;
   color: #a46d00;
 }
-@media (prefers-color-scheme: dark) {
-  .reward svg {
-    color: var(--sun);
-  }
+:root[data-theme="dark"] .reward svg {
+  color: var(--sun);
 }
 .avatar {
   display: grid;
@@ -261,6 +259,8 @@ mark {
   margin: -8px auto -12px;
 }
 .orrery svg {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
   height: auto;
@@ -276,6 +276,7 @@ mark {
   opacity: 0.35;
 }
 .orrery-center {
+  z-index: 2;
   position: absolute;
   inset: 0;
   display: grid;
@@ -483,5 +484,92 @@ mark {
   .cast,
   .cand {
     transition: none;
+  }
+}
+
+/* Theme switch */
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-dim);
+  font: 500 13px/1 var(--font-ui);
+  cursor: pointer;
+}
+.theme-btn:hover {
+  color: var(--ink);
+  border-color: var(--ink-faint);
+}
+.theme-btn svg {
+  width: 15px;
+  height: 15px;
+}
+.theme-btn .moon,
+:root[data-theme="dark"] .theme-btn .sun {
+  display: none;
+}
+:root[data-theme="dark"] .theme-btn .moon {
+  display: block;
+}
+
+/* Night-shift details: the orrery sits in a small night sky, the scenario pill and the
+   primary button carry the luminous chlorophyll, low SDG segments get an outline. */
+.orrery::before {
+  content: "";
+  position: absolute;
+  inset: 17%;
+  border-radius: 50%;
+  background: var(--sky);
+  pointer-events: none;
+}
+:root[data-theme="dark"] .orrery .seg path:first-child {
+  stroke: var(--line-strong);
+  stroke-width: 0.6;
+}
+:root[data-theme="dark"] .scenario {
+  border-color: color-mix(in oklab, var(--chlorophyll) 55%, transparent);
+}
+:root[data-theme="dark"] .scenario .split {
+  background: color-mix(in oklab, var(--chlorophyll) 18%, transparent);
+  color: var(--chlorophyll);
+}
+:root[data-theme="dark"] .panel {
+  background: linear-gradient(180deg, var(--surface-2), var(--surface) 120px);
+}
+:root[data-theme="dark"] .bar {
+  background: var(--ground);
+}
+:root[data-theme="dark"] .note textarea {
+  background: var(--ground);
+}
+:root[data-theme="dark"] .cast {
+  box-shadow: 0 8px 22px -12px var(--chlorophyll);
+}
+@media (max-width: 860px) {
+  .theme-btn span {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .bar {
+    gap: 10px;
+    padding: 0 12px;
+  }
+  .wordmark span,
+  .wordmark {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .wallet {
+    gap: 6px;
+  }
+  .avatar {
+    display: none;
   }
 }

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Webstuhl · Musterbuch</title>
+    <meta
+      name="description"
+      content="Freie Designstudie: eine Webpatrone, die rechnet. Einzug, Anschnürung und Trittfolge ergeben das Gewebe."
+    />
+    <meta name="theme-color" content="#f4f1e8" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="loom.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="head">
+        <div>
+          <h1>Webstuhl</h1>
+          <p>
+            Eine Patrone für vier Schäfte. Quadrate im Einzug, in der Anschnürung oder in der
+            Trittfolge anklicken: Das Gewebe in der Mitte rechnet sich neu.
+          </p>
+        </div>
+        <span class="sheet-no">Musterbuch · Blatt 1804</span>
+      </header>
+
+      <div class="work">
+        <section class="draft" aria-label="Patrone">
+          <div class="part-wrap">
+            <p class="label">Einzug</p>
+            <div class="part" id="threading"></div>
+          </div>
+          <div class="part-wrap">
+            <p class="label">Anschnürung</p>
+            <div class="part" id="tieup"></div>
+          </div>
+          <div class="part-wrap">
+            <div
+              class="part"
+              id="drawdown"
+              role="img"
+              aria-label="Bindungsbild, aus der Patrone berechnet"
+            ></div>
+            <span class="cap">Bindungsbild, berechnet</span>
+          </div>
+          <div class="part-wrap">
+            <div class="part" id="treadling"></div>
+            <span class="cap">Trittfolge</span>
+          </div>
+        </section>
+
+        <aside class="side">
+          <figure class="sample">
+            <span class="pin" aria-hidden="true"></span>
+            <canvas
+              id="swatch"
+              width="288"
+              height="288"
+              role="img"
+              aria-label="Stoffmuster in den gewählten Garnfarben"
+            ></canvas>
+            <figcaption id="formula"></figcaption>
+          </figure>
+
+          <div>
+            <p class="label">Klassische Bindungen</p>
+            <div class="presets" id="presets"></div>
+          </div>
+          <div>
+            <p class="label">Kette</p>
+            <div class="yarns" id="yarns-warp"></div>
+          </div>
+          <div>
+            <p class="label">Schuss</p>
+            <div class="yarns" id="yarns-weft"></div>
+          </div>
+          <p class="explain">
+            Das Bindungsbild ist ein Matrixprodukt: <code>Trittfolge × Anschnürung × Einzug</code>,
+            in Boole'scher Algebra. Die Lochkarten des Jacquard-Webstuhls von 1804 gehören zu den
+            Vorfahren des Computers.
+          </p>
+        </aside>
+      </div>
+
+      <footer class="foot">
+        Freie Designstudie «Webstuhl». <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

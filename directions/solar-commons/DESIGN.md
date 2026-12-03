@@ -13,8 +13,9 @@ colors:
   line-strong: "rgba(15, 38, 33, 0.32)"
   chlorophyll: "#137a4f"
   sun: "#f2b632"
-  night-ground: "#0b1714"
-  night-surface: "#11211d"
+  night-ground: "#08120f"
+  night-surface: "#0f1c18"
+  night-surface-2: "#142520"
   night-ink: "#e8efe9"
   night-chlorophyll: "#4fd69a"
   sdg-01: "#E5243B"
@@ -88,8 +89,15 @@ planets; each vote thickens its goal's segment, the model's prediction runs as a
 The scenario (Confirm, Tiebreaker, Investigate, Explore) is read straight off the ring: one fat
 segment, two equal ones, many thin ones, or none.
 
-It replaces the current dark, glowy, pixel-font look. Light is the default because the real scene
-is a researcher at a desk in the day; a **Night shift** theme follows `prefers-color-scheme`.
+It replaces the current dark, glowy, pixel-font look. Two themes, both designed, not inverted:
+
+- **Day shift** (light): paper daylight, forest ink. The default when the system is light.
+- **Night shift** (dark): an observatory at night. Deep forest ground, panels one step lighter
+  with a soft top light, chlorophyll turns luminous mint, the orrery sits in a small round night
+  sky, and SDG segments without votes get a hairline outline so the ring still reads.
+
+A switch in the top bar toggles them; the choice is stored, and the system setting decides the
+first visit. The theme is applied before first paint (no flash).
 
 ## Colors
 
