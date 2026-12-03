@@ -1,0 +1,16 @@
+/* Bildfahrplan: design tokens. */
+:root {
+  --paper: #fbfaf6;
+  --ink: #1d2125;
+  --dim: #5a6168;
+  --grid: #e3e1d8;
+  --grid-hour: #bdb9ab;
+  --single: #efe7cf;
+  --ic: #1f4e9c;
+  --regio: #2c7a52;
+  --freight: #1d2125;
+  --conflict: #d0342c;
+
+  --font: "Source Sans 3", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+}

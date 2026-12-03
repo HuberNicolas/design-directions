@@ -1,0 +1,17 @@
+/* Setzkasten: design tokens. */
+:root {
+  --bench: #2b2420;
+  --beech: #d9b98a;
+  --beech-dark: #b08a5a;
+  --compartment: #c49a66;
+  --lead: #5f6468;
+  --lead-light: #9aa0a5;
+  --proof-paper: #f7f2e6;
+  --proof-ink: #1b1a1a;
+  --vermilion: #c43d2a;
+
+  --font-sort: "Libre Caslon Text", Georgia, serif;
+  --font-ui: "Source Sans 3", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

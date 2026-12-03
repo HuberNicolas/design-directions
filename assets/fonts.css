@@ -201,3 +201,21 @@
   font-style: normal;
   font-display: swap;
 }
+
+/* Korrekturrand */
+@font-face {
+  font-family: "Caveat";
+  src: url("fonts/caveat-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Annalen */
+@font-face {
+  font-family: "Marcellus";
+  src: url("fonts/marcellus-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

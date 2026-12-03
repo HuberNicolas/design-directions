@@ -13,7 +13,7 @@
 
 </div>
 
-Fourteen unique design worlds and two well-made standards (roughly 85 / 15). Each one is a reusable
+Twenty-one unique design worlds and two well-made standards. Each one is a reusable
 system, not a mood board: product brief, design system, the reasoning behind it, CSS tokens and a
 working prototype with real or clearly labelled synthetic content. Some are tested against one of
 my repositories to see whether the world carries real content; others are free studies.
@@ -43,6 +43,13 @@ grids, no glyph icons, no fake textures).
 | <img src="screenshots/webstuhl.webp" width="160" alt="">          | [**Webstuhl**](directions/webstuhl/)                  | A weaving draft is a Boolean matrix product; click the threading and the cloth rewrites itself.                                                                      | Generative pattern tools, teaching matrices          |
 | <img src="screenshots/briefmarkenalbum.webp" width="160" alt="">  | [**Briefmarkenalbum**](directions/briefmarkenalbum/)  | Every collection item can be a stamp: perforated, postmarked, gaps for what is missing.                                                                              | Photo galleries, badges, collections                 |
 | <img src="screenshots/rohrpost.webp" width="160" alt="">          | [**Rohrpost**](directions/rohrpost/)                  | Async messages with weight and travel time: capsules, stations, receipts.                                                                                            | Notification centres, handoff queues                 |
+| <img src="screenshots/lawinenbulletin.webp" width="160" alt="">   | [**Lawinenbulletin**](directions/lawinenbulletin/)    | Platform risk as an avalanche bulletin: European danger scale, aspect-and-elevation rose, problems like wind slab = config drift.                                    | On-call handovers, risk briefings                    |
+| <img src="screenshots/setzkasten.webp" width="160" alt="">        | [**Setzkasten**](directions/setzkasten/)              | A character picker as a letterpress case; compartment size follows German letter frequency, a composing stick and a proof.                                           | Character and icon pickers, command palettes         |
+| <img src="screenshots/bildfahrplan.webp" width="160" alt="">      | [**Bildfahrplan**](directions/bildfahrplan/)          | A graphical timetable: time against distance, trains as lines, conflicts on single track marked automatically; shift a train to fix it.                              | Scheduling with shared capacity                      |
+| <img src="screenshots/kassenbon.webp" width="160" alt="">         | [**Kassenbon**](directions/kassenbon/)                | A month of cloud costs as a thermal receipt: itemised, discount and VAT lines, highlighted lines with margin notes.                                                  | Cost reports, invoices                               |
+| <img src="screenshots/modell-quartett.webp" width="160" alt="">   | [**Modell-Quartett**](directions/modell-quartett/)    | ML models as 80s quartet cards; pick the stat where yours wins (higher or lower), the opponent's card flips.                                                         | Comparisons, workshops                               |
+| <img src="screenshots/korrekturrand.webp" width="160" alt="">     | [**Korrekturrand**](directions/korrekturrand/)        | Code review as a teacher's correction in a squared notebook: wavy lines, circles, margin letters, a Swiss grade, the revision in blue.                               | Code review, teaching, feedback                      |
+| <img src="screenshots/annalen.webp" width="160" alt="">           | [**Annalen**](directions/annalen/)                    | Ancient Egyptian annals (Palermo Stone): year compartments divided by palm ribs, hierarchical scale, a nilometer for each year's key number.                         | Histories, annual reports, long changelogs           |
 
 ### Standards
 

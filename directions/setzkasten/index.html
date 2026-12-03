@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Setzkasten · Zeichen nach Häufigkeit</title>
+    <meta
+      name="description"
+      content="Designrichtung: ein Zeichen-Picker als Bleisatz-Setzkasten, die Fächer nach Buchstabenhäufigkeit bemessen."
+    />
+    <meta name="theme-color" content="#2b2420" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="case.js"></script>
+  </head>
+  <body>
+    <main class="bench">
+      <header class="head">
+        <h1>Setzkasten</h1>
+        <p>
+          Je häufiger ein Buchstabe im Deutschen, desto grösser sein Fach. Anklicken oder tippen:
+          Die Lettern stehen spiegelverkehrt im Winkelhaken, der Abzug druckt sie lesbar.
+        </p>
+      </header>
+
+      <section class="case" id="case" aria-label="Setzkasten"></section>
+
+      <section class="stick-wrap" aria-labelledby="stick-l">
+        <p class="label"><span id="stick-l">Winkelhaken</span><span id="count"></span></p>
+        <div class="stick" id="stick" aria-hidden="true"></div>
+        <div class="tools">
+          <button type="button" id="back">Letzte Letter zurück</button>
+          <button type="button" id="clear">Winkelhaken leeren</button>
+        </div>
+      </section>
+
+      <section class="proof" aria-labelledby="proof-l">
+        <span class="mark" id="proof-l">Abzug</span>
+        <p id="proof-text" aria-live="polite"></p>
+        <button type="button" class="copy" id="copy">Abzug kopieren</button>
+      </section>
+
+      <footer class="foot">
+        Designrichtung «Setzkasten». Häufigkeiten gerundet nach gängigen Zählungen deutscher Texte.
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+/* Kassenbon: design tokens. */
+:root {
+  --counter: #2a2d33;
+  --counter-light: #3a3e46;
+  --paper: #fbfbf8;
+  --ink: #26262a;
+  --ink-dim: #6a6a70;
+  --marker: #ffe066;
+  --note: #e9eef7;
+  --note-ink: #23324d;
+
+  --font-receipt: "Geist Mono", ui-monospace, monospace;
+  --font-ui: "Source Sans 3", system-ui, sans-serif;
+}

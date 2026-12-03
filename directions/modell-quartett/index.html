@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modell-Quartett · Wer sticht?</title>
+    <meta
+      name="description"
+      content="Designrichtung: ML-Modelle als Quartett-Karten. Wähle den Wert, bei dem deine Karte gewinnt."
+    />
+    <meta name="theme-color" content="#f1e7d0" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="game.js"></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <div>
+          <h1>Modell-Quartett</h1>
+          <p>
+            Nicht «welches Modell ist das beste?», sondern «das beste worin?». Bei der Latenz
+            gewinnt der tiefere Wert, bei der Genauigkeit der höhere.
+          </p>
+        </div>
+        <p id="score" aria-live="polite"></p>
+      </header>
+
+      <div class="table">
+        <section class="slot" aria-labelledby="mine-l">
+          <p id="mine-l">Deine Karte</p>
+          <div class="card" id="mine"></div>
+        </section>
+        <span class="vs" aria-hidden="true">gegen</span>
+        <section class="slot" aria-labelledby="theirs-l">
+          <p id="theirs-l">Gegner</p>
+          <div class="flip" id="theirs">
+            <div class="flip-in">
+              <div class="backside" aria-hidden="true"><span>Modell-Quartett</span></div>
+              <div class="face"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <p class="result" id="result" aria-live="polite"></p>
+      <button type="button" class="next" id="next" hidden>Nächste Runde</button>
+
+      <footer class="foot">
+        Designrichtung «Modell-Quartett». Alle Werte sind Grössenordnungen zur Illustration, keine
+        Benchmarks.
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

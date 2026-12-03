@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lawinenbulletin · Plattform-Betrieb</title>
+    <meta
+      name="description"
+      content="Designrichtung: Betriebsrisiken als Lawinenbulletin, mit Gefahrenstufe, Expositionsrose und Lawinenproblemen."
+    />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="sheet">
+      <header>
+        <h1>Gefahrenbulletin · Plattform-Betrieb</h1>
+        <p>Ausgegeben Do, 3.12., 08:00 · gültig bis Fr, 08:00</p>
+      </header>
+      <div class="body">
+        <section class="col" aria-labelledby="lvl">
+          <div class="level">
+            <div class="badge" role="img" aria-label="Gefahrenstufe 3">3</div>
+            <div>
+              <h2 id="lvl">Erheblich</h2>
+              <p>
+                Auslösung schon bei geringer Zusatzbelastung möglich, vor allem an Steilhängen der
+                Datenbank-Schicht.
+              </p>
+            </div>
+          </div>
+          <ol class="scale">
+            <li style="--c: var(--l1)">1 gering</li>
+            <li style="--c: var(--l2)">2 mässig</li>
+            <li style="--c: var(--l3)" aria-current="true">3 erheblich</li>
+            <li style="--c: var(--l4)">4 gross</li>
+            <li style="--c: #111">5 sehr gross</li>
+          </ol>
+
+          <h3>Lawinenprobleme</h3>
+          <ul class="problems">
+            <li>
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <rect width="44" height="44" fill="#eef2f6" />
+                <path d="M6 34 22 12l16 22z" fill="none" stroke="#14202b" stroke-width="2" />
+                <path
+                  d="M14 20h4M26 16h4M20 8h4"
+                  stroke="#1d4f91"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div>
+                <b>Neuschnee: Lastspitze</b
+                ><span>Kampagnenstart um 10 Uhr, erwartet dreifacher Verkehr auf der API.</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <rect width="44" height="44" fill="#eef2f6" />
+                <path d="M6 34 22 12l16 22z" fill="none" stroke="#14202b" stroke-width="2" />
+                <path
+                  d="M8 14c6-3 10 3 16 0M12 22c6-3 10 3 16 0"
+                  fill="none"
+                  stroke="#1d4f91"
+                  stroke-width="2"
+                />
+              </svg>
+              <div>
+                <b>Triebschnee: Konfigurationsdrift</b
+                ><span
+                  >Drei Services weichen vom Soll-Stand ab, verfrachtet seit dem Release vom
+                  Montag.</span
+                >
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <rect width="44" height="44" fill="#eef2f6" />
+                <path d="M6 34 22 12l16 22z" fill="none" stroke="#14202b" stroke-width="2" />
+                <path d="M10 30h24M13 26h18" stroke="#8a5a2b" stroke-width="2.5" />
+              </svg>
+              <div>
+                <b>Altschnee: technische Schulden</b
+                ><span
+                  >Schwache Schicht unter der Zahlungsstrecke, seit Monaten bekannt, schwer zu
+                  erkennen.</span
+                >
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="col" aria-labelledby="rose-t">
+          <h3 id="rose-t" style="margin-top: 0">Gefahrenstellen</h3>
+          <div class="rose">
+            <svg
+              viewBox="-150 -150 300 300"
+              role="img"
+              aria-label="Expositionsrose: erhöhte Gefahr in den Sektoren Nordwest bis Ost, ganz innen in der Datenbank-Schicht überall"
+            >
+              <!-- three rings: edge (outer), API (middle), database (inner) -->
+              <g stroke="#fff" stroke-width="2">
+                <path d="M0 0L0 -130A130 130 0 0 1 91.9 -91.9Z" fill="#ff9900" />
+                <path d="M0 0L91.9 -91.9A130 130 0 0 1 130 0Z" fill="#ff9900" />
+                <path d="M0 0L130 0A130 130 0 0 1 91.9 91.9Z" fill="#d8dee4" />
+                <path d="M0 0L91.9 91.9A130 130 0 0 1 0 130Z" fill="#d8dee4" />
+                <path d="M0 0L0 130A130 130 0 0 1 -91.9 91.9Z" fill="#d8dee4" />
+                <path d="M0 0L-91.9 91.9A130 130 0 0 1 -130 0Z" fill="#d8dee4" />
+                <path d="M0 0L-130 0A130 130 0 0 1 -91.9 -91.9Z" fill="#d8dee4" />
+                <path d="M0 0L-91.9 -91.9A130 130 0 0 1 0 -130Z" fill="#ff9900" />
+                <circle r="86" fill="none" stroke-width="3" />
+                <circle r="44" fill="none" stroke-width="3" />
+              </g>
+              <circle r="86" fill="none" stroke="#14202b" stroke-dasharray="3 4" opacity=".4" />
+              <circle r="44" fill="#ff9900" stroke="#fff" stroke-width="3" />
+              <text y="-136" text-anchor="middle">N</text>
+              <text x="140" y="4" text-anchor="middle">O</text>
+              <text y="148" text-anchor="middle">S</text>
+              <text x="-140" y="4" text-anchor="middle">W</text>
+            </svg>
+            <dl class="legend">
+              <dt>Sektoren (Exposition)</dt>
+              <dd>Regionen: NW = Amsterdam, N = Zürich, NO = Frankfurt, und so weiter.</dd>
+              <dt>Ringe (Höhenlage)</dt>
+              <dd>Aussen Edge, Mitte API, innen Datenbank. Innen ist es steiler.</dd>
+              <dt>Orange</dt>
+              <dd>Erhöhte Gefahr. Die ganze innere Schicht ist betroffen.</dd>
+            </dl>
+          </div>
+          <div class="advice">
+            <p>
+              <b>Verhaltenshinweis.</b> Keine Schema-Migrationen vor 14 Uhr. Deployments einzeln und
+              mit Abstand, wie man Steilhänge einzeln quert.
+            </p>
+          </div>
+        </section>
+      </div>
+      <footer>
+        Designrichtung «Lawinenbulletin». Die europäische Gefahrenskala lesen in der Schweiz alle,
+        die im Winter in die Berge gehen; hier beschreibt sie das Risiko einer Plattform. Alle
+        Angaben erfunden. <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

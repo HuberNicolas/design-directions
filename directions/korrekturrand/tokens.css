@@ -1,0 +1,16 @@
+/* Korrekturrand: design tokens. */
+:root {
+  --desk: #d9d4c7;
+  --paper: #fdfdf8;
+  --grid: #cfdbe8;
+  --margin-line: #e05a5a;
+  --ink: #20242a;
+  --red: #c8231e;
+  --blue: #1f4fa8;
+  --dim: #5b6068;
+  --sq: 16px;
+
+  --font-code: "Geist Mono", ui-monospace, monospace;
+  --font-pen: "Caveat", "Segoe Print", cursive;
+  --font-ui: "Source Sans 3", system-ui, sans-serif;
+}

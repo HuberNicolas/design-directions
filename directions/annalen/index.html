@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Annalen · Projekt Delta</title>
+    <meta
+      name="description"
+      content="Designrichtung nach altägyptischen Annalen: Jahresfächer, Palmrippen, hierarchische Grösse und ein Nilometer als Kennzahl."
+    />
+    <meta name="theme-color" content="#e8dabd" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="annals.js"></script>
+  </head>
+  <body>
+    <main class="stone">
+      <header class="head">
+        <h1 class="cartouche">
+          <svg viewBox="0 0 60 60" aria-hidden="true">
+            <path
+              d="M8 22c6-5 10 5 16 0s10 5 16 0 10 5 14 0M8 34c6-5 10 5 16 0s10 5 16 0 10 5 14 0"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+          </svg>
+          DELTA
+        </h1>
+        <p>
+          Die Annalen eines erfundenen Open-Source-Projekts, 2019 bis 2026. Jedes Jahr in einem
+          Fach, das wichtigste Ereignis am grössten, am Fuss der Nilometer mit der Zahl der
+          Mitwirkenden.
+        </p>
+      </header>
+
+      <section class="register" aria-labelledby="r1">
+        <h2 id="r1">Erstes Register · Die Gründung</h2>
+        <div class="band" id="reg1"></div>
+      </section>
+      <section class="register" aria-labelledby="r2">
+        <h2 id="r2">Zweites Register · Das Wachstum</h2>
+        <div class="band" id="reg2"></div>
+      </section>
+
+      <ul class="key">
+        <li><i style="--c: var(--ochre-yellow)"></i>Ocker: Meilenstein</li>
+        <li><i style="--c: var(--malachite)"></i>Malachit: Wachstum</li>
+        <li><i style="--c: var(--ochre-red)"></i>Rotocker: Rückschlag</li>
+        <li>
+          <i style="--c: var(--blue)"></i>Ägyptischblau: die Flut, gemessen am Nilometer (Skala 0
+          bis 200)
+        </li>
+      </ul>
+    </main>
+    <p class="colophon">
+      Designrichtung «Annalen», nach dem Aufbau des Palermosteins. Projekt, Ereignisse und Zahlen
+      sind erfunden; die Bildzeichen sind selbst gezeichnet und keine Hieroglyphen.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </p>
+  </body>
+</html>

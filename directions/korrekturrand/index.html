@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Korrekturrand · Hausaufgabe Mittelwert</title>
+    <meta
+      name="description"
+      content="Designrichtung: Code-Review als Lehrerkorrektur im karierten Heft, mit roter Tinte und Schweizer Note."
+    />
+    <meta name="theme-color" content="#d9d4c7" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="notes.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="holes" aria-hidden="true"><span></span><span></span></div>
+      <header class="head">
+        <h1>Hausaufgabe 7</h1>
+        <p>Lea M., 3. Dezember</p>
+      </header>
+      <p class="task">
+        Schreibe eine Funktion, die den Mittelwert einer Liste von Zahlen berechnet.
+      </p>
+
+      <div class="work">
+        <pre
+          class="code"
+        ><code><span class="ln" id="l1">def mittelwert(<span class="circled">werte</span>):</span><span class="ln" id="l2">    summe = 0<svg class="tick" viewBox="0 0 26 22" aria-hidden="true"><path d="M2 12 9 19 24 2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ln" id="l3">    for i in <span class="circled">range(len(werte))</span>:</span><span class="ln" id="l4">        summe = summe + werte[i]</span><span class="ln" id="l5">    return summe <span class="wavy">/ len(werte)</span></span></code></pre>
+
+        <ol class="notes">
+          <li data-line="l1">
+            <span class="cat" role="img" aria-label="Grammatik">Gr</span
+            ><span>Guter Name! Aber welcher Typ? <code>list[float]</code></span>
+          </li>
+          <li data-line="l2">
+            <span class="cat" role="img" aria-label="Gut"
+              ><svg viewBox="0 0 26 22" width="16" height="14" aria-hidden="true">
+                <path
+                  d="M2 12 9 19 24 2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg></span
+            ><span>Startwert sauber gesetzt.</span>
+          </li>
+          <li data-line="l3">
+            <span class="cat" role="img" aria-label="Ausdruck">A</span
+            ><span>Direkt über <i>werte</i> laufen, oder gleich <i>sum()</i>.</span>
+          </li>
+          <li data-line="l5">
+            <span class="cat" role="img" aria-label="Fehler">F</span
+            ><span>Leere Liste? → Division durch 0!</span>
+          </li>
+        </ol>
+      </div>
+
+      <section class="grade" aria-label="Note">
+        <span class="mark">4,5</span>
+        <p>
+          Funktioniert und ist lesbar. Denk an den Randfall, dann gibt es die 5,5.<br />— Hr. B.
+        </p>
+        <ol class="scale">
+          <li>1</li>
+          <li>2</li>
+          <li>3</li>
+          <li>4 genügend</li>
+          <li class="at">4,5</li>
+          <li>5</li>
+          <li>6</li>
+        </ol>
+      </section>
+
+      <ul class="legend">
+        <li><b>F</b>Fehler, ein Bug</li>
+        <li><b>A</b>Ausdruck, lesbarer schreiben</li>
+        <li><b>Gr</b>Grammatik, Typen und Stilregeln</li>
+        <li><b>R</b>Rechtschreibung, Benennung</li>
+        <li>
+          <b
+            ><svg viewBox="0 0 26 22" width="16" height="14" aria-hidden="true">
+              <path
+                d="M2 12 9 19 24 2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg></b
+          >gut, so lassen
+        </li>
+      </ul>
+
+      <details class="revise">
+        <summary>Überarbeitete Fassung zeigen</summary>
+        <pre><code>def mittelwert(werte: list[float]) -&gt; float:
+    if not werte:
+        raise ValueError("Mittelwert einer leeren Liste ist nicht definiert")
+    return sum(werte) / len(werte)</code></pre>
+      </details>
+    </main>
+    <footer class="foot">
+      Designrichtung «Korrekturrand». Hausaufgabe, Namen und Korrekturen sind erfunden. Schweizer
+      Notenskala: 6 ist die beste Note, 4 ist genügend.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

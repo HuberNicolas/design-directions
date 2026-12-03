@@ -1,0 +1,16 @@
+/* Annalen: design tokens. Egyptian pigments on limestone. */
+:root {
+  --limestone: #e8dabd;
+  --gypsum: #f5eedf;
+  --ink: #1f1b16;
+  --ink-dim: #5d5140;
+  --rule: #6b5a3e;
+  --blue: #1f5aa6;
+  --malachite: #2e7d64;
+  --ochre-red: #a8432b;
+  --ochre-yellow: #c98f2e;
+
+  --font-carved: "Marcellus", Georgia, serif;
+  --font-text: "Source Sans 3", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+}

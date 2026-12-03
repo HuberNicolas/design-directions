@@ -1,0 +1,15 @@
+/* Lawinenbulletin: design tokens. The five colours are those of the European avalanche danger scale. */
+:root {
+  --paper: #f7f8fa;
+  --ink: #14202b;
+  --dim: #4d5b68;
+  --line: #d5dbe1;
+  --l1: #ccff66;
+  --l2: #ffff00;
+  --l3: #ff9900;
+  --l4: #ff0000;
+  --blue: #1d4f91;
+}
+:root {
+  --font: "Source Sans 3", system-ui, sans-serif;
+}

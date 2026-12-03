@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bildfahrplan · Linie Hafen–Endstation</title>
+    <meta
+      name="description"
+      content="Designrichtung: Planung als grafischer Fahrplan. Züge als Linien, Konflikte als Kreuzungen."
+    />
+    <meta name="theme-color" content="#fbfaf6" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="graph.js"></script>
+  </head>
+  <body>
+    <main class="sheet">
+      <header class="head">
+        <div>
+          <h1>Bildfahrplan</h1>
+          <p>
+            Eine erfundene eingleisige Linie mit zwei Kreuzungsbahnhöfen, Morgen 06:00 bis 09:00.
+          </p>
+        </div>
+        <p>Plan vom Donnerstag, 3. Dezember</p>
+      </header>
+
+      <div class="layout">
+        <figure class="graph-wrap" style="margin: 0">
+          <svg id="graph" viewBox="0 0 1000 460" role="img" aria-labelledby="summary"></svg>
+          <figcaption class="summary" id="summary"></figcaption>
+        </figure>
+
+        <aside class="side">
+          <h2>Züge verschieben</h2>
+          <ol id="trains"></ol>
+          <h2>Konflikte</h2>
+          <ul id="conflicts" aria-live="polite"></ul>
+        </aside>
+      </div>
+
+      <footer class="foot">
+        Designrichtung «Bildfahrplan». Die grafische Darstellung von Zeit gegen Weg ist seit dem 19.
+        Jahrhundert ein Werkzeug der Bahnplanung; Linie, Bahnhöfe und Züge sind erfunden.
+        <a href="../../">Zurück zu allen Richtungen</a>
+      </footer>
+    </main>
+  </body>
+</html>

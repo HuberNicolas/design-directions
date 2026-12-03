@@ -1,0 +1,18 @@
+/* Modell-Quartett: design tokens. */
+:root {
+  --table: #f1e7d0;
+  --ink: #1f1d1a;
+  --dim: #5d574c;
+  --card: #ffffff;
+  --a: #d23b2f;
+  --b: #2456b8;
+  --c: #1f8a4c;
+  --win: #17703d;
+  --lose: #b6372c;
+  --back: #1f2a44;
+
+  --font-title: "Unbounded", sans-serif;
+  --font-card: "Inter Tight", system-ui, sans-serif;
+  --font-num: "Geist Mono", ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
