@@ -94,11 +94,8 @@ kbd {
     opacity: 1;
   }
 }
-.marquee .label {
-  color: var(--brass-light);
-}
 .marquee h1 {
-  margin: 14px 0 10px;
+  margin: 0 0 10px;
   font: 400 clamp(44px, 8vw, 116px) / 0.95 var(--font-marquee);
   color: var(--cream);
   text-wrap: balance;

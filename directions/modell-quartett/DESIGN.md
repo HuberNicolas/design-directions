@@ -27,7 +27,7 @@ typography:
     fontSize: "15px"
 components:
   card:
-    anatomy: "rounded card 300×440, colour band with code (A1…C2), emblem on a tinted disc, name, five stat rows as buttons, footer with series name"
+    anatomy: "rounded card 300×440, colour band with code (A1…C2), emblem in a framed picture window across the card width, where a car quartet has its photo, name, five stat rows as buttons, footer with series name"
   stat-row:
     anatomy: "label, direction arrow (higher or lower wins), value; hover and focus highlight; chosen row stays marked on both cards"
   card-back:
