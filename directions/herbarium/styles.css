@@ -238,3 +238,15 @@ a {
     gap: 24px;
   }
 }
+
+/* Selection in the light leaf green */
+::selection {
+  background: var(--specimen-light);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

@@ -248,3 +248,9 @@ fieldset.field {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

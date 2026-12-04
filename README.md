@@ -32,7 +32,7 @@ grids, no glyph icons, no fake textures).
 | <img src="screenshots/memphis-showroom.webp" width="160" alt="">  | [**Memphis Showroom**](directions/memphis-showroom/)  | The whole portfolio, room for room, moved into a 1981 Milan showroom; the squiggle under the name straightens itself out. Light and dark.                            | Portfolios, launch pages, talk slides                |
 | <img src="screenshots/solar-commons.webp" width="160" alt="">     | [**Solar Commons**](directions/solar-commons/)        | Solarpunk with a designed day and night shift. The vote split is a shape on an orrery of 17 goals.                                                                   | Collaborative and labeling apps, research dashboards |
 | <img src="screenshots/skyline-arcade.webp" width="160" alt="">    | [**Skyline Arcade**](directions/skyline-arcade/)      | A 1912 sky-city fairground at night; a tower that only shoots straight is a shooting gallery.                                                                        | Browser games, event pages                           |
-| <img src="screenshots/aurelia.webp" width="160" alt="">           | [**Aurelia**](directions/aurelia/)                    | Pure BioShock Infinite genre: a 1912 city above the clouds, at noon and in the [storm season](directions/aurelia/dusk.html). Nothing taken from the game.            | Travel, expo and event sites, story worlds           |
+| <img src="screenshots/aurelia.webp" width="160" alt="">           | [**Aurelia**](directions/aurelia/)                    | In the genre of BioShock Infinite: a 1912 city above the clouds, at noon and in the [storm season](directions/aurelia/dusk.html). Nothing taken from the game.       | Travel, expo and event sites, story worlds           |
 | <img src="screenshots/kunstkammer.webp" width="160" alt="">       | [**Kunstkammer**](directions/kunstkammer/)            | A playable 90s CD-ROM world in an opera house, in a modern execution ([classic version](directions/kunstkammer/classic.html) included); nine patterns are nine lots. | Learning material, quizzes, onboarding               |
 | <img src="screenshots/abfahrt.webp" width="160" alt="">           | [**Abfahrt**](directions/abfahrt/)                    | Pipeline runs as a departure board: DAGs are lines, tasks are stops, delays are delays.                                                                              | Pipeline and job monitoring, status pages            |
 | <img src="screenshots/hoehenkurven.webp" width="160" alt="">      | [**Höhenkurven**](directions/hoehenkurven/)           | A density plot is a mountain: clusters are summits, missing data is a lake.                                                                                          | Projections, data stories                            |
@@ -96,6 +96,10 @@ The 20 % that is the same everywhere, so the unique 80 % can focus on the idea:
   are not: they are sentence case and carry their weight through size and weight, not tracking.
 - **Grounds from the material.** A page's background is the surface the world really sits on
   (basalt, a steel cabinet, map paper, school-desk linoleum), not a warm off-white by default.
+- **The small things from the world too.** A favicon drawn from the world's own object (a stamp,
+  a capsule, a danger triangle), a text selection in one of its colours, a `theme-color`,
+  balanced headings, and a print stylesheet where the artefact is paper meant to be printed
+  (Lawinenbulletin, Kassenbon, Packungsbeilage).
 - **Accessibility.** Semantic HTML, visible `:focus-visible` styles, colour never the only signal,
   text alternatives for drawings, body contrast ≥ 4.5:1.
 - **Motion.** At most one authored motion moment per page, always disabled under

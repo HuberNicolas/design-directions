@@ -328,3 +328,15 @@ a {
     hyphens: auto;
   }
 }
+
+/* Selection in the yellow of a service note */
+::selection {
+  background: var(--note);
+  color: var(--board);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

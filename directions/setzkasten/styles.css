@@ -257,3 +257,15 @@ a {
     transition: none;
   }
 }
+
+/* Selection in the vermilion of the proof */
+::selection {
+  background: var(--vermilion);
+  color: var(--proof-paper);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

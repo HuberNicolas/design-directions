@@ -278,3 +278,14 @@ a {
 .notes code {
   font: 500 13px var(--font-code);
 }
+
+/* Selection in the teacher’s red, thinned */
+::selection {
+  background: color-mix(in oklab, var(--red) 22%, transparent);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

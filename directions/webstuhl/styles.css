@@ -255,3 +255,15 @@ a {
     animation: none;
   }
 }
+
+/* Selection in madder yarn */
+::selection {
+  background: var(--madder);
+  color: var(--paper);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

@@ -212,3 +212,15 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* Selection in the single-track tint */
+::selection {
+  background: var(--single);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

@@ -210,3 +210,15 @@ a {
     border-bottom: 1px solid var(--rule);
   }
 }
+
+/* Selection in ochre, the milestone colour */
+::selection {
+  background: var(--ochre-yellow);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

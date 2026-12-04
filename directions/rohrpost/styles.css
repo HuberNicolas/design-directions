@@ -278,3 +278,15 @@ a {
     animation: none;
   }
 }
+
+/* Selection in polished brass */
+::selection {
+  background: var(--brass-light);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

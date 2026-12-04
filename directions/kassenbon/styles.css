@@ -245,3 +245,15 @@ a {
 .line.hl .qty {
   grid-column: 2;
 }
+
+/* Selection in the highlighter */
+::selection {
+  background: var(--marker);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

@@ -208,3 +208,15 @@ code {
   background: var(--table);
   padding: 0 4px;
 }
+
+/* Selection in the box band */
+::selection {
+  background: var(--box-band);
+  color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

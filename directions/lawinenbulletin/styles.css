@@ -177,3 +177,72 @@ footer a {
     border-top: 1px solid var(--line);
   }
 }
+
+/* Selection in the bulletin blue */
+::selection {
+  background: var(--blue);
+  color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+/* Print: one A4 page, as a bulletin is pinned up at the trailhead */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  body {
+    background: #fff;
+    font-size: 11pt;
+  }
+  .sheet {
+    max-width: none;
+    margin: 0;
+    box-shadow: none;
+  }
+  header,
+  .badge,
+  .scale li,
+  .rose,
+  .advice {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .body {
+    grid-template-columns: 1fr 1.2fr;
+  }
+  .col {
+    padding: 16px 18px;
+  }
+  .level {
+    grid-template-columns: 88px 1fr;
+    gap: 14px;
+  }
+  .badge {
+    width: 88px;
+    padding-bottom: 12px;
+    font-size: 34px;
+  }
+  .level h2 {
+    font-size: 28px;
+  }
+  .col + .col {
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+  .rose {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .rose svg {
+    width: 240px;
+  }
+  footer a {
+    display: none;
+  }
+}

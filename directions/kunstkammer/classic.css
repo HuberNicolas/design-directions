@@ -541,3 +541,9 @@ a {
     transition: none;
   }
 }
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

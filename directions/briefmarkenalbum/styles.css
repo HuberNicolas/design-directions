@@ -243,3 +243,14 @@ a {
     transition: none;
   }
 }
+
+/* Selection in a glassine strip */
+::selection {
+  background: rgba(236, 230, 216, 0.38);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

@@ -1132,3 +1132,9 @@ img {
     height: 28px;
   }
 }
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

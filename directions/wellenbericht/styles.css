@@ -244,3 +244,15 @@ a {
     animation: none;
   }
 }
+
+/* Selection in shallow water */
+::selection {
+  background: var(--shallow);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
