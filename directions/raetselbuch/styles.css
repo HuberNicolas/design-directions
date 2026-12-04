@@ -374,7 +374,7 @@ h3 {
   color: var(--ink-dim);
 }
 .entries .done .s {
-  padding: 0 8px;
+  padding: 2px 9px 3px;
   border: 1.5px solid var(--seal);
   border-radius: 4px;
   color: var(--seal);
