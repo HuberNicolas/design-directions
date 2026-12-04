@@ -470,7 +470,7 @@ const HOTSPOTS = {
 
 // ---------- Rendering ----------
 const $ = (s) => document.querySelector(s);
-const fmtMoney = (n) => n.toLocaleString("de-CH").replace(/,/g, "’") + " Fr.";
+const fmtMoney = (n) => n.toLocaleString("de-CH").replace(/[,'’]/g, "’") + " Fr.";
 const fmtTime = (m) =>
   `${String(Math.floor(m / 60) % 24).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 const unlocked = (room) =>

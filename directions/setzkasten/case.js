@@ -42,7 +42,7 @@ caseEl.innerHTML =
   FREQ.map(
     ([ch, f]) => `
   <button type="button" class="box ${size(f)}" data-ch="${ch}" aria-label="${ch}, ${f.toString().replace(".", ",")} Prozent">
-    <span class="sort">${ch}</span><span class="freq">${f < 0.1 ? "<0,1" : f.toString().replace(".", ",")}%</span>
+    <span class="sort">${ch}</span><span class="freq">${f < 0.1 ? "<0,1" : f.toFixed(1).replace(".", ",")} %</span>
   </button>`,
   ).join("") +
   `

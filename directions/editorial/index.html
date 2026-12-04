@@ -45,23 +45,22 @@
         <h2 id="too-good">Too good to be true</h2>
         <p>
           Medical prediction from a handful of risk factors is hard. When a simple model on tabular
-          data seems to solve it, the honest first question is not “which model is best?” but “what
-          is the model seeing that it should not?”.
+          data seems to solve it, the first question to ask is what the model can see that it should
+          not.
           <span class="note-ref">1</span>
           <span class="side"
-            ><b>1</b> A rule of thumb worth keeping: suspicion should grow with the score, not
-            shrink.</span
+            ><b>1</b> A rule of thumb worth keeping: the higher the score, the closer you
+            look.</span
           >
         </p>
 
         <h2 id="leak">Where the leak was</h2>
         <p>
           The answer was target leakage: information that is only known once the diagnosis exists
-          had found its way into the features. The model was not predicting heart disease; it was
-          reading the answer off a column.
+          had found its way into the features. The model was reading the answer off a column.
         </p>
         <blockquote>
-          <p>The model was not predicting the disease. It was reading the answer.</p>
+          <p>It was reading the answer off a column.</p>
         </blockquote>
 
         <figure class="wide">

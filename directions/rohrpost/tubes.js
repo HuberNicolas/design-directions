@@ -23,7 +23,11 @@ const $ = (s) => document.querySelector(s);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let busy = false;
 
-const now = () => new Date().toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
+const now = (minutesAgo = 0) =>
+  new Date(Date.now() - minutesAgo * 60000).toLocaleTimeString("de-CH", {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
 
 function el(name, attrs) {
   const n = document.createElementNS(NS, name);
@@ -144,15 +148,16 @@ function travel(station, urgent, back = false) {
   });
 }
 
-function slip({ from, to, subject, body, urgent, receipt }) {
+function slip({ from, to, subject, body, urgent, receipt, ago = 0 }) {
+  const time = now(ago);
   const li = document.createElement("li");
   li.className = `slip${urgent ? " urgent" : ""}${receipt ? " receipt" : ""}`;
   li.innerHTML = `
-    <div class="slip-head"><span>Von: ${from}</span><span>An: ${to}</span><span>${now()}</span></div>
+    <div class="slip-head"><span>Von: ${from}</span><span>An: ${to}</span><span>${time}</span></div>
     ${urgent ? '<span class="tag">Dringend</span>' : ""}
     <p class="subject">${subject}</p>
     ${body ? `<p class="body">${body}</p>` : ""}
-    <span class="stamp">Eingegangen<br/>${now()}</span>`;
+    <span class="stamp">Eingegangen<br/>${time}</span>`;
   const basket = $("#basket");
   basket.prepend(li);
   $("#count").textContent = basket.children.length;
@@ -196,18 +201,21 @@ $("#dispatch").addEventListener("submit", async (e) => {
 
 // Incoming slips at start (invented)
 slip({
+  ago: 58,
   from: "Lager",
   to: "Zentrale",
   subject: "Lieferung Nr. 1187 vollständig",
   body: "Alle 40 Kisten gezählt, zwei mit Druckstellen. Liegen bereit zur Abholung.",
 });
 slip({
+  ago: 37,
   from: "Archiv",
   to: "Zentrale",
   subject: "Akte Huber & Co. gefunden",
   body: "War unter H statt unter C abgelegt. Kommt mit der nächsten Kapsel.",
 });
 slip({
+  ago: 12,
   from: "Direktion",
   to: "Zentrale",
   subject: "Bitte bis 16 Uhr: Zahlen März",
