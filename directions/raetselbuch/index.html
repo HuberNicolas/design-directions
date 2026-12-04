@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rätselbuch · Die neun Laternen von Valbrume</title>
+    <meta
+      name="description"
+      content="Designrichtung im Genre der Rätsel-Abenteuer: eine gemalte Kleinstadt oben, die Rätselkarte unten, daneben das Rätselbuch. Ein spielbares Rätsel."
+    />
+    <meta name="theme-color" content="#2a1912" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="raetsel.js"></script>
+  </head>
+  <body>
+    <main class="case">
+      <div class="panes">
+        <section class="scene" aria-labelledby="scene-title">
+          <h1 id="scene-title" class="place">Valbrume, Marktplatz</h1>
+          <svg class="town" viewBox="0 0 560 330" role="img" aria-labelledby="town-desc">
+            <desc id="town-desc">
+              Eine Kleinstadt am Hang in der Abenddämmerung: schmale Häuser in Ocker, Rosa und
+              Petrol, ein Uhrturm, davor eine Steinbrücke über den Fluss mit drei Laternen.
+            </desc>
+            <defs>
+              <linearGradient id="rb-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#6f9fa3" />
+                <stop offset="0.75" stop-color="#e9c9a0" />
+                <stop offset="1" stop-color="#f1cfa0" />
+              </linearGradient>
+              <radialGradient id="rb-glow">
+                <stop offset="0" stop-color="#ffdf8a" stop-opacity="0.9" />
+                <stop offset="1" stop-color="#ffdf8a" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="560" height="330" fill="url(#rb-sky)" />
+            <circle cx="452" cy="70" r="26" fill="#f8e7bd" opacity="0.8" />
+            <path
+              d="M0 190C60 160 110 172 170 150S290 120 360 140 470 128 560 150V330H0Z"
+              fill="#9db39d"
+              opacity="0.7"
+            />
+            <g stroke="#33241a" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M40 330C70 240 150 210 250 200S430 190 520 230L560 330Z" fill="#7f9a68" />
+              <!-- Back row, paler with distance -->
+              <g fill="#c9b08a" opacity="0.9">
+                <path d="M190 150h30v-34l-15-16-15 16Z" />
+                <path d="M296 140h28v-30l-14-14-14 14Z" />
+                <path d="M410 176h30v-30l-15-14-15 14Z" />
+                <path d="M60 232h30v-30l-15-14-15 14Z" />
+              </g>
+              <!-- Houses up the hill -->
+              <path d="M96 222h44v-52l-22-24-22 24Z" fill="#d9a15b" />
+              <path d="M92 172l26-30 26 30Z" fill="#7a3b2c" />
+              <path d="M138 214h40v-70l-20-22-20 22Z" fill="#c97b63" />
+              <path d="M134 146l24-28 24 28Z" fill="#5a4a6a" />
+              <rect x="164" y="110" width="8" height="18" fill="#7a3b2c" />
+              <path d="M176 208h46v-48l-23-20-23 20Z" fill="#e8d3a8" />
+              <path d="M172 162l27-26 27 26Z" fill="#7a3b2c" />
+              <!-- Clock tower -->
+              <path d="M226 206h40V96h-40Z" fill="#cdb48a" />
+              <path d="M222 98l24-54 24 54Z" fill="#3f7374" />
+              <circle cx="246" cy="122" r="12" fill="#f6ead0" />
+              <path d="M246 122v-8M246 122l6 3" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M266 206h42v-60l-21-20-21 20Z" fill="#3f7374" />
+              <path d="M262 148l25-24 25 24Z" fill="#7a3b2c" />
+              <path d="M306 212h38v-46l-19-18-19 18Z" fill="#d9a15b" />
+              <path d="M302 168l23-22 23 22Z" fill="#5a4a6a" />
+              <path d="M344 218h46v-54l-23-22-23 22Z" fill="#c97b63" />
+              <path d="M340 166l27-26 27 26Z" fill="#7a3b2c" />
+              <rect x="376" y="130" width="8" height="16" fill="#7a3b2c" />
+              <path d="M392 224h40v-40l-20-18-20 18Z" fill="#e8d3a8" />
+              <path d="M388 186l24-22 24 22Z" fill="#3f7374" />
+              <!-- Trees -->
+              <circle cx="80" cy="232" r="18" fill="#5f7d4e" />
+              <circle cx="448" cy="226" r="20" fill="#5f7d4e" />
+              <circle cx="470" cy="240" r="14" fill="#6d8b58" />
+              <!-- River and bridge -->
+              <path d="M0 292C120 280 220 300 330 288S500 296 560 286V330H0Z" fill="#5b8f9b" />
+              <path
+                d="M60 266H500V284H452C440 258 404 258 392 284H330C318 258 282 258 270 284H208C196 258 160 258 148 284H60Z"
+                fill="#a8957c"
+              />
+              <path d="M56 258H504V268H56Z" fill="#8c7a63" />
+            </g>
+            <g fill="#ffd27a">
+              <rect x="106" y="186" width="7" height="10" />
+              <rect x="124" y="186" width="7" height="10" />
+              <rect x="150" y="160" width="7" height="10" />
+              <rect x="190" y="176" width="7" height="10" />
+              <rect x="280" y="160" width="7" height="10" />
+              <rect x="294" y="180" width="7" height="10" />
+              <rect x="356" y="180" width="7" height="10" />
+              <rect x="372" y="180" width="7" height="10" />
+              <rect x="406" y="196" width="7" height="9" />
+            </g>
+            <g fill="#3a2a20" opacity="0.85">
+              <rect x="320" y="182" width="7" height="10" />
+              <rect x="206" y="176" width="7" height="10" />
+            </g>
+            <!-- Lanterns on the bridge: one lit, two dark -->
+            <g stroke="#33241a" stroke-width="1.4">
+              <circle cx="140" cy="236" r="16" fill="url(#rb-glow)" stroke="none" />
+              <path d="M140 258v-22M280 258v-22M420 258v-22" />
+              <rect x="134" y="226" width="12" height="12" fill="#ffcf5a" />
+              <rect x="274" y="226" width="12" height="12" fill="#4a4036" />
+              <rect x="414" y="226" width="12" height="12" fill="#4a4036" />
+            </g>
+          </svg>
+          <button class="glint" type="button" data-coin="0" style="--x: 30%; --y: 34%">
+            <span class="sr-only">Am Kamin glänzt etwas</span>
+          </button>
+          <button class="glint" type="button" data-coin="1" style="--x: 44%; --y: 37%">
+            <span class="sr-only">Am Zifferblatt glänzt etwas</span>
+          </button>
+          <button class="glint" type="button" data-coin="2" style="--x: 61%; --y: 85%">
+            <span class="sr-only">Unter dem Brückenbogen glänzt etwas</span>
+          </button>
+
+          <div class="talk" aria-live="polite">
+            <p class="speaker">Die Uhrmacherin</p>
+            <p id="line">
+              Seit Montag spielen die Laternen auf dem Marktplatz verrückt. Wer eine anzündet,
+              schaltet die Nachbarn mit.
+            </p>
+            <button type="button" id="next" class="link-btn">Weiter</button>
+          </div>
+        </section>
+
+        <section class="puzzle" aria-labelledby="pz-title">
+          <header class="pz-head">
+            <p class="pz-num">Rätsel 017</p>
+            <h2 id="pz-title">Die neun Laternen</h2>
+            <p class="pz-value"><span id="value">30</span><small>Punkte</small></p>
+          </header>
+          <div class="pz-body">
+            <p class="pz-text">
+              Jede Laterne schaltet beim Antippen sich selbst und ihre direkten Nachbarn um, oben,
+              unten, links und rechts. Bringen Sie alle neun zum Leuchten.
+            </p>
+            <div class="board" id="board" role="group" aria-label="Neun Laternen, drei mal drei">
+              <!-- filled by raetsel.js -->
+            </div>
+            <p class="moves" aria-live="polite">Züge: <span id="moves">0</span></p>
+          </div>
+          <footer class="pz-foot">
+            <button type="button" class="btn" id="hint">Hinweis 1 öffnen</button>
+            <button type="button" class="btn quiet" id="reset">Neu beginnen</button>
+            <p class="coins">
+              Hinweismünzen <b id="coins">0</b>
+              <span class="coin-note" id="coin-note">Drei sind oben im Bild versteckt.</span>
+            </p>
+          </footer>
+          <ol class="hints" id="hints" aria-live="polite"></ol>
+          <p class="stamp" id="stamp" hidden>Gelöst</p>
+        </section>
+      </div>
+
+      <aside class="book" aria-labelledby="book-title">
+        <h2 id="book-title">Rätselbuch</h2>
+        <p class="tally">
+          <span><b id="solved">3</b> von 7 gelöst</span>
+          <span><b id="points">80</b> Punkte</span>
+        </p>
+        <ol class="entries" id="entries">
+          <li class="done">
+            <span class="n">012</span><span class="t">Die Uhr ohne Zeiger</span
+            ><span class="v">20</span><span class="s">gelöst</span>
+          </li>
+          <li class="done">
+            <span class="n">013</span><span class="t">Der Fährmann und die Ziegen</span
+            ><span class="v">25</span><span class="s">gelöst</span>
+          </li>
+          <li class="done">
+            <span class="n">014</span><span class="t">Drei Türen, zwei Lügner</span
+            ><span class="v">35</span><span class="s">gelöst</span>
+          </li>
+          <li class="missed">
+            <span class="n">015</span><span class="t">Die schiefe Waage</span
+            ><span class="v">40</span><span class="s">verpasst</span>
+          </li>
+          <li class="open">
+            <span class="n">016</span><span class="t">Das Erbe der Weberin</span
+            ><span class="v">30</span><span class="s">offen</span>
+          </li>
+          <li class="current" id="entry-017" aria-current="step">
+            <span class="n">017</span><span class="t">Die neun Laternen</span
+            ><span class="v">30</span><span class="s">jetzt</span>
+          </li>
+          <li class="locked">
+            <span class="n">018</span><span class="t">Noch nicht gefunden</span
+            ><span class="v">?</span><span class="s"></span>
+          </li>
+        </ol>
+        <p class="book-note">
+          Verpasste Rätsel kehren in der Rätselkammer zurück. Wer eins löst, bekommt den vollen
+          Wert, egal wie viele Hinweise es brauchte.
+        </p>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      Designrichtung «Rätselbuch», eine Studie im Genre der Rätsel-Abenteuer wie Professor Layton.
+      Stadt, Figuren und Rätsel sind erfunden; nichts stammt aus den Spielen.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

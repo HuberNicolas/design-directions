@@ -1,0 +1,28 @@
+:root {
+  /* The leather cover of the case book */
+  --leather: #3a241b;
+  --leather-deep: #2a1912;
+  --stitch: #c9a46a;
+  /* The painted town */
+  --sky-top: #6f9fa3;
+  --sky-low: #f1cfa0;
+  --ochre: #d9a15b;
+  --rose: #c97b63;
+  --teal: #3f7374;
+  --roof: #7a3b2c;
+  /* The puzzle card */
+  --card: #f3e7cb;
+  --card-deep: #e6d3a8;
+  --ink: #33241a;
+  --ink-dim: #6a5442;
+  --seal: #9c3326;
+  --coin: #d8a933;
+  --lamp: #ffcf5a;
+  --lamp-off: #4a4036;
+
+  --font-title: "IM Fell English", "Iowan Old Style", Georgia, serif;
+  --font-text: "Gelasio", Georgia, serif;
+
+  --r-frame: 10px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

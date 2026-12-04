@@ -1,0 +1,24 @@
+:root {
+  /* The aether, deep and blue, never black */
+  --aether: #121a3a;
+  --aether-deep: #0b1024;
+  --nebula-violet: #4a3a86;
+  --nebula-teal: #1f5f72;
+  /* Brass and parchment: the seventy per cent that is the age of sail */
+  --brass: #c9a45c;
+  --brass-light: #e8cf94;
+  --brass-dark: #8a6a2e;
+  --parchment: #efe2c2;
+  --parchment-deep: #dccb9f;
+  --ink: #2a2118;
+  --ink-dim: #5f513d;
+  /* The thirty per cent: warm light of the instruments and the sails */
+  --glow: #ffcf70;
+  --sail: #ffe2a3;
+  --hazard: #c8553d;
+
+  --font: "Baskervville", "Baskerville", Georgia, serif;
+  --font-readout: "Chakra Petch", "Baskervville", sans-serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

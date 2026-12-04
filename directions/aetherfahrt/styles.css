@@ -1,0 +1,300 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--aether-deep);
+  color: var(--parchment);
+  font: 400 18px/1.55 var(--font);
+}
+:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 3px;
+}
+::selection {
+  background: var(--brass);
+  color: var(--aether-deep);
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Masthead: the ship's name like a stern board, the instruments beside it */
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 20px 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 40px) clamp(16px, 3vw, 40px) 20px;
+}
+.kind {
+  margin: 0;
+  color: var(--brass-light);
+  font-style: italic;
+}
+h1 {
+  margin: 0;
+  color: var(--brass-light);
+  font: italic 700 clamp(48px, 7vw, 96px) / 0.95 var(--font);
+}
+.route {
+  margin: 8px 0 0;
+  color: #d9ccae;
+}
+.instruments {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 0;
+  margin: 0;
+  border: 1px solid var(--brass-dark);
+  border-top: 3px solid var(--brass);
+}
+.instruments div {
+  padding: 10px 18px 12px;
+  border-left: 1px solid var(--brass-dark);
+}
+.instruments div:first-child {
+  border-left: 0;
+}
+.instruments dt {
+  color: var(--brass-light);
+  font-size: 15px;
+  font-style: italic;
+}
+.instruments dd {
+  margin: 2px 0 0;
+  color: var(--glow);
+  font: 600 30px/1 var(--font-readout);
+  font-variant-numeric: tabular-nums;
+}
+.instruments small {
+  display: block;
+  margin-top: 4px;
+  color: #d9ccae;
+  font: 400 14px var(--font);
+}
+
+/* The deck: chart on the left, the log on the right */
+.deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  gap: clamp(16px, 2.4vw, 32px);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 40px);
+}
+.chart-wrap {
+  border: 1px solid var(--brass-dark);
+  outline: 1px solid var(--brass);
+  outline-offset: 4px;
+  background: var(--aether);
+}
+.chart-scroll {
+  overflow-x: auto;
+}
+.chart {
+  display: block;
+  width: 100%;
+  min-width: 620px;
+  height: auto;
+}
+.chart .ae-n {
+  font: 700 13px var(--font);
+  fill: var(--brass-light);
+}
+.chart .ae-sound {
+  font: italic 400 11px var(--font);
+  fill: var(--brass-light);
+  opacity: 0.6;
+}
+.chart .ae-hazard {
+  font: italic 700 16px var(--font);
+  fill: #e7a08e;
+}
+.chart .ae-port {
+  font: italic 700 14px var(--font);
+  fill: var(--parchment);
+}
+.chart .ae-day {
+  font: 400 11px var(--font);
+  fill: var(--brass-light);
+}
+.chart .ae-cart {
+  font: italic 700 15px var(--font);
+  fill: var(--brass-light);
+}
+.port {
+  cursor: pointer;
+}
+.port:focus {
+  outline: none;
+}
+.port:focus-visible .ae-port,
+.port:hover .ae-port {
+  text-decoration: underline;
+}
+.port.passed .ae-port {
+  fill: var(--glow);
+}
+.noscript {
+  padding: 2rem;
+}
+.dayline {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 18px;
+  align-items: center;
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--brass-dark);
+}
+.dayline label {
+  color: var(--brass-light);
+  font-style: italic;
+}
+.dayline input {
+  width: 100%;
+  accent-color: var(--brass);
+}
+.ticks {
+  grid-column: 2;
+  position: relative;
+  height: 18px;
+  font: 500 13px var(--font-readout);
+  color: #d9ccae;
+}
+.ticks span {
+  position: absolute;
+  translate: -50% 0;
+}
+.ticks span:nth-child(1) {
+  left: 0.6%;
+}
+.ticks span:nth-child(2) {
+  left: 15%;
+}
+.ticks span:nth-child(3) {
+  left: 34.1%;
+}
+.ticks span:nth-child(4) {
+  left: 48.7%;
+}
+.ticks span:nth-child(5) {
+  left: 70.6%;
+}
+.ticks span:nth-child(6) {
+  left: 99.4%;
+}
+
+/* The log: parchment strips, the latest watch marked */
+.log {
+  align-self: start;
+  padding: 22px 22px 18px;
+  background: var(--parchment);
+  color: var(--ink);
+  border-left: 6px solid var(--brass);
+}
+.log h2 {
+  margin: 0;
+  font: italic 700 34px/1 var(--font);
+}
+.log-sub {
+  margin: 6px 0 14px;
+  color: var(--ink-dim);
+  font-size: 15px;
+}
+.entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.entries li {
+  padding: 10px 0;
+  border-top: 1px solid var(--parchment-deep);
+}
+.entries .when {
+  margin: 0;
+  font-weight: 700;
+  font-size: 16px;
+}
+.entries .d {
+  color: var(--brass-dark);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.entries .what {
+  margin: 2px 0 0;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.entries .now {
+  margin: 0 -12px;
+  padding: 10px 12px;
+  background: #f8edcf;
+  box-shadow: inset 3px 0 0 var(--hazard);
+}
+.entries .ahead .what {
+  display: none;
+}
+.entries .ahead .when {
+  color: #9c8d70;
+  font-weight: 400;
+}
+.entries .ahead .when::after {
+  content: " · noch nicht geschrieben";
+  font-style: italic;
+}
+
+.foot {
+  max-width: 1280px;
+  margin: 26px auto 34px;
+  padding: 0 clamp(16px, 3vw, 40px);
+  color: #b9b09a;
+  font-size: 15px;
+}
+.foot a {
+  color: var(--brass-light);
+}
+
+@media (max-width: 1080px) {
+  .masthead,
+  .deck {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .instruments {
+    justify-self: start;
+  }
+}
+@media (max-width: 600px) {
+  .instruments {
+    grid-template-columns: repeat(2, auto);
+  }
+  .instruments div:nth-child(3) {
+    border-left: 0;
+  }
+  .instruments div:nth-child(n + 3) {
+    border-top: 1px solid var(--brass-dark);
+  }
+  .dayline {
+    grid-template-columns: 1fr;
+  }
+  .ticks {
+    grid-column: 1;
+  }
+}

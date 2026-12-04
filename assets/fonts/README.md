@@ -41,6 +41,10 @@ Every family is licensed under the [SIL Open Font License 1.1](https://openfontl
 | Sofia Sans, Sofia Sans Extra Condensed (variable) | `@fontsource-variable/sofia-sans`, `@fontsource-variable/sofia-sans-extra-condensed` | Wellenbericht |
 | Archivo (variable) | `@fontsource-variable/archivo` | Zürcher Konkrete |
 | Source Serif 4 (variable, optical sizes) | `@fontsource-variable/source-serif-4` (opsz files) | Formenatlas page |
+| IM Fell English | `@fontsource/im-fell-english` | Rätselbuch (titles, stamps) |
+| Gelasio (variable) | `@fontsource-variable/gelasio` | Rätselbuch (text) |
+| Baskervville (variable) | `@fontsource-variable/baskervville` | Ätherfahrt |
+| Chakra Petch | `@fontsource/chakra-petch` | Ätherfahrt (instrument readouts only) |
 
 To refresh a file: `npm i @fontsource-variable/<family>` in a scratch folder and copy
 `files/<family>-latin-*.woff2` here. Keep the `@font-face` rules in `../fonts.css` in sync.

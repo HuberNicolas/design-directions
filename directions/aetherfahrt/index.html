@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ätherfahrt · Fahrtenplan der Morgenwind</title>
+    <meta
+      name="description"
+      content="Designrichtung im Genre von Der Schatzplanet: Segelschiffe des 18. Jahrhunderts im Äther. Ein Fahrtenplan als Seekarte mit Logbuch und Instrumenten."
+    />
+    <meta name="theme-color" content="#0b1024" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../assets/fonts.css" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="fahrt.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="title">
+        <p class="kind">Fahrtenplan der</p>
+        <h1>Morgenwind</h1>
+        <p class="route">Silberbucht nach Kap Morgen, 42 Tage durch die Südpassage</p>
+      </div>
+      <dl class="instruments" aria-live="polite">
+        <div>
+          <dt>Tag</dt>
+          <dd><span id="r-day">17</span><small>von 42</small></dd>
+        </div>
+        <div>
+          <dt>Kurs</dt>
+          <dd><span id="r-course">074</span><small>Grad</small></dd>
+        </div>
+        <div>
+          <dt>Sternwind</dt>
+          <dd><span id="r-wind">5</span><small id="r-wind-dir">aus Südwest</small></dd>
+        </div>
+        <div>
+          <dt>Strecke</dt>
+          <dd><span id="r-dist">3’180</span><small>von 7’400 Meilen</small></dd>
+        </div>
+      </dl>
+    </header>
+
+    <main class="deck">
+      <section class="chart-wrap" aria-labelledby="chart-title">
+        <h2 id="chart-title" class="sr-only">Ätherkarte der Südpassage</h2>
+        <div
+          class="chart-scroll"
+          tabindex="0"
+          aria-label="Karte, auf kleinen Bildschirmen seitlich scrollbar"
+        >
+          <svg
+            id="chart"
+            class="chart"
+            viewBox="0 0 900 560"
+            role="group"
+            aria-labelledby="chart-title"
+            aria-describedby="chart-desc"
+          >
+            <desc id="chart-desc">
+              Seekarte des Äthers: sechs Häfen und Marken von Silberbucht im Westen bis Kap Morgen
+              im Osten, verbunden durch den Kurs der Morgenwind. Das Glasriff in der Mitte ist als
+              Gefahrenzone schraffiert.
+            </desc>
+          </svg>
+        </div>
+        <noscript><p class="noscript">Die Karte wird mit JavaScript gezeichnet.</p></noscript>
+        <div class="dayline">
+          <label for="day">Tag der Reise</label>
+          <input id="day" type="range" min="1" max="42" value="17" step="1" />
+          <div class="ticks" aria-hidden="true">
+            <span>1</span><span>7</span><span>15</span><span>21</span><span>30</span><span>42</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="log" aria-labelledby="log-title">
+        <h2 id="log-title">Logbuch</h2>
+        <p class="log-sub">Geführt von der Steuerfrau, jede Wache in einer Zeile.</p>
+        <ol id="entries" class="entries"></ol>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      Designrichtung «Ätherfahrt», eine Studie im Genre von Der Schatzplanet: Segelschiffe des 18.
+      Jahrhunderts im Äther, siebzig Teile Segelzeit, dreissig Teile Zukunft. Schiff, Häfen und
+      Logbuch sind erfunden; nichts stammt aus dem Film.
+      <a href="../../">Zurück zu allen Richtungen</a>
+    </footer>
+  </body>
+</html>

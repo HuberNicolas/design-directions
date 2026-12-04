@@ -1,0 +1,453 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--leather-deep);
+  color: var(--ink);
+  font: 400 17px/1.5 var(--font-text);
+}
+:focus-visible {
+  outline: 3px solid var(--coin);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--coin);
+  color: var(--ink);
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The case book: leather with a stitched edge, two panes on the left, the index on the right */
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+  gap: 28px;
+  max-width: 1120px;
+  margin: clamp(12px, 3vw, 36px) auto 0;
+  padding: clamp(14px, 2.4vw, 28px);
+  background: var(--leather);
+  border-radius: 14px;
+  outline: 2px dashed var(--stitch);
+  outline-offset: -10px;
+}
+.panes {
+  display: grid;
+  gap: 14px;
+}
+
+/* Top pane: the painted town */
+.scene {
+  position: relative;
+  border-radius: var(--r-frame);
+  overflow: hidden;
+  border: 3px solid var(--stitch);
+  background: var(--sky-low);
+}
+.place {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  margin: 0;
+  padding: 3px 12px 4px;
+  background: rgba(51, 36, 26, 0.82);
+  color: var(--card);
+  border-radius: 4px;
+  font: 400 19px/1.2 var(--font-title);
+}
+.town {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.glint {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.glint::after {
+  content: "";
+  position: absolute;
+  inset: 13px;
+  border-radius: 50%;
+  background: #fff6d0;
+  opacity: 0.35;
+}
+.glint:hover::after,
+.glint:focus-visible::after {
+  opacity: 0.9;
+}
+.glint.found {
+  pointer-events: none;
+}
+.glint.found::after {
+  inset: 6px;
+  opacity: 1;
+  background: var(--coin);
+  border: 2px solid #8a6516;
+}
+.talk {
+  position: relative;
+  margin: -8px 10px 10px;
+  padding: 14px 16px 12px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+}
+.speaker {
+  position: absolute;
+  top: -15px;
+  left: 14px;
+  margin: 0;
+  padding: 2px 10px;
+  background: var(--teal);
+  color: #fff;
+  border-radius: 4px;
+  font: 400 16px/1.3 var(--font-title);
+}
+#line {
+  margin: 4px 0 0;
+  min-height: 3em;
+}
+.link-btn {
+  display: block;
+  margin: 6px 0 0 auto;
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: var(--seal);
+  font: 700 15px var(--font-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* Bottom pane: the puzzle card */
+.puzzle {
+  position: relative;
+  border-radius: var(--r-frame);
+  border: 3px solid var(--stitch);
+  background: var(--card);
+  overflow: hidden;
+}
+.pz-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0 16px;
+  padding: 12px 16px 10px;
+  background: var(--seal);
+  color: var(--card);
+}
+.pz-num {
+  margin: 0;
+  font: italic 400 16px/1.2 var(--font-title);
+}
+.pz-head h2 {
+  grid-column: 1;
+  margin: 0;
+  font: 400 30px/1.05 var(--font-title);
+}
+.pz-value {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin: 0;
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--seal);
+  border: 3px double var(--seal);
+  font: 700 26px/1 var(--font-text);
+  font-variant-numeric: lining-nums;
+}
+.pz-value small {
+  margin-top: -14px;
+  font: 600 11px var(--font-text);
+}
+.pz-body {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 22px;
+  align-items: start;
+  padding: 16px 18px 6px;
+}
+.pz-text {
+  margin: 0;
+}
+.board {
+  grid-row: span 2;
+  display: grid;
+  grid-template-columns: repeat(3, 64px);
+  gap: 8px;
+  padding: 10px;
+  background: #3b3530;
+  border-radius: 8px;
+}
+.lamp {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #4c4540;
+  cursor: pointer;
+}
+.lamp svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.lamp .glass {
+  fill: var(--lamp-off);
+  transition: fill 180ms ease;
+}
+.lamp .halo {
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+.lamp[aria-pressed="true"] .glass {
+  fill: var(--lamp);
+}
+.lamp[aria-pressed="true"] .halo {
+  opacity: 1;
+}
+.moves {
+  margin: 0;
+  color: var(--ink-dim);
+  font-variant-numeric: tabular-nums;
+}
+.pz-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  padding: 10px 18px 14px;
+}
+.btn {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: var(--teal);
+  color: #fff;
+  font: 700 15px var(--font-text);
+  cursor: pointer;
+}
+.btn.quiet {
+  background: transparent;
+  color: var(--ink);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.coins {
+  margin: 0 0 0 auto;
+  color: var(--ink-dim);
+  font-size: 15px;
+  text-align: right;
+}
+.coins b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  margin-left: 4px;
+  border-radius: 50%;
+  background: var(--coin);
+  color: var(--ink);
+}
+.coin-note {
+  display: block;
+  font-size: 14px;
+}
+.hints {
+  margin: 0;
+  padding: 0 18px 0 40px;
+}
+.hints:not(:empty) {
+  padding-bottom: 14px;
+}
+.hints li {
+  margin-top: 4px;
+}
+.stamp {
+  position: absolute;
+  right: 26px;
+  bottom: 74px;
+  margin: 0;
+  padding: 6px 18px 8px;
+  border: 4px double var(--seal);
+  border-radius: 10px;
+  color: var(--seal);
+  font: 400 44px/1 var(--font-title);
+  rotate: -12deg;
+  background: rgba(243, 231, 203, 0.85);
+}
+.stamp:not([hidden]) {
+  animation: stamp 420ms var(--ease-out);
+}
+@keyframes stamp {
+  from {
+    scale: 1.6;
+    opacity: 0;
+  }
+}
+
+/* The index of the case book */
+.book {
+  align-self: start;
+  padding: 22px 24px;
+  background: var(--card);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px var(--card-deep);
+}
+.book h2 {
+  margin: 0;
+  font: 400 40px/1 var(--font-title);
+}
+.tally {
+  display: flex;
+  gap: 18px;
+  margin: 8px 0 16px;
+  color: var(--ink-dim);
+}
+.tally b {
+  color: var(--ink);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--ink);
+}
+.entries li {
+  display: grid;
+  grid-template-columns: 44px 1fr 34px 76px;
+  gap: 10px;
+  align-items: baseline;
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--card-deep);
+}
+.entries .n {
+  font: italic 400 17px var(--font-title);
+  color: var(--ink-dim);
+}
+.entries .t {
+  font-weight: 600;
+}
+.entries .v {
+  text-align: right;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink-dim);
+}
+.entries .s {
+  justify-self: end;
+  font-size: 14px;
+  color: var(--ink-dim);
+}
+.entries .done .s {
+  padding: 0 8px;
+  border: 1.5px solid var(--seal);
+  border-radius: 4px;
+  color: var(--seal);
+  font: 400 15px var(--font-title);
+  rotate: -4deg;
+}
+.entries .missed .t {
+  color: var(--ink-dim);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+.entries .current {
+  background: rgba(216, 169, 51, 0.28);
+  margin: 0 -10px;
+  padding: 10px 12px;
+  border-radius: 4px;
+}
+.entries .current .s {
+  color: var(--ink);
+  font-weight: 700;
+}
+.entries .locked {
+  color: var(--ink-dim);
+}
+.entries .locked .t {
+  font-style: italic;
+  font-weight: 400;
+}
+.book-note {
+  margin: 16px 0 0;
+  font-size: 15px;
+  color: var(--ink-dim);
+}
+
+.foot {
+  max-width: 1120px;
+  margin: 18px auto 32px;
+  padding: 0 clamp(14px, 2.4vw, 28px);
+  color: #d9c6a8;
+  font-size: 14px;
+}
+.foot a {
+  color: #f3e7cb;
+}
+
+@media (max-width: 980px) {
+  .case {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 640px;
+  }
+}
+@media (max-width: 560px) {
+  .pz-body {
+    grid-template-columns: 1fr;
+  }
+  .board {
+    grid-row: auto;
+    justify-self: center;
+  }
+  .entries li {
+    grid-template-columns: 38px 1fr 28px 64px;
+    gap: 6px;
+  }
+  .pz-head h2 {
+    font-size: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stamp:not([hidden]) {
+    animation: none;
+  }
+  .lamp .glass,
+  .lamp .halo {
+    transition: none;
+  }
+}
