@@ -14,7 +14,7 @@ colors:
   note-ink: "#23324d"
 typography:
   receipt:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Share Tech Mono', monospace"
     fontSize: "14px"
     use: "only on the receipt, it is the printer's face"
   ui:
@@ -45,4 +45,4 @@ monospace; the notes and controls in Work Sans.
 
 ## Type choice (December 2026)
 
-Geist Mono only on the receipt (the printer's face). Work Sans for notes and controls around it.
+Share Tech Mono only on the receipt: narrow and square like the bitmap face of a thermal printer. It has no bold; the synthetic bold reads like the printer's double-strike emphasis. Work Sans for notes and controls around it.

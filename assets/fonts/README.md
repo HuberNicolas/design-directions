@@ -30,6 +30,7 @@ Every family is licensed under the [SIL Open Font License 1.1](https://openfontl
 | Old Standard TT | `@fontsource/old-standard-tt` | Herbarium |
 | Cutive Mono | `@fontsource/cutive-mono` | Herbarium (accession numbers only) |
 | Work Sans (variable) | `@fontsource-variable/work-sans` | Kassenbon |
+| Share Tech Mono | `@fontsource/share-tech-mono` | Kassenbon (receipt only) |
 | Andika | `@fontsource/andika` | Korrekturrand |
 | Atkinson Hyperlegible Next (variable) | `@fontsource-variable/atkinson-hyperlegible-next` | Lawinenbulletin |
 | Saira Condensed | `@fontsource/saira-condensed` | Modell-Quartett |
