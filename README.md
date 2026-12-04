@@ -91,6 +91,11 @@ The 20 % that is the same everywhere, so the unique 80 % can focus on the idea:
   documents and tools, and no two worlds share a pairing. Monospace only where the world really
   prints in it (code, logs, a receipt printer, a typewriter); numbers elsewhere use the text face
   with tabular figures. The reasons are in each DESIGN.md under "Type choice".
+- **Capitals only where the world prints them.** Enamel signs, rubber stamps, carved registers,
+  auction lot numbers, packaging and map legends may be set in spaced capitals. Section headings
+  are not: they are sentence case and carry their weight through size and weight, not tracking.
+- **Grounds from the material.** A page's background is the surface the world really sits on
+  (basalt, a steel cabinet, map paper, school-desk linoleum), not a warm off-white by default.
 - **Accessibility.** Semantic HTML, visible `:focus-visible` styles, colour never the only signal,
   text alternatives for drawings, body contrast ≥ 4.5:1.
 - **Motion.** At most one authored motion moment per page, always disabled under

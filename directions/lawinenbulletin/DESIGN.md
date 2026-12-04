@@ -20,11 +20,9 @@ typography:
   level-name:
     fontSize: "34px"
     fontWeight: 800
-  label:
-    fontSize: "13px"
+  heading:
+    fontSize: "17px"
     fontWeight: 700
-    letterSpacing: "0.08em"
-    textTransform: uppercase
 components:
   level-badge:
     anatomy: "triangle in the level colour with the number, the level name beside it"

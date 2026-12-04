@@ -96,9 +96,7 @@ header p {
 }
 h3 {
   margin: 28px 0 10px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 17px;
 }
 .problems {
   display: grid;

@@ -184,9 +184,7 @@ a {
 }
 .basket-head h2 {
   margin: 0;
-  font: 800 18px var(--font-plate);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 800 22px var(--font-plate);
 }
 .basket-head span {
   color: var(--ink-dim);

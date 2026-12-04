@@ -19,12 +19,11 @@ typography:
     fontSize: "clamp(32px, 4vw, 52px)"
   label:
     fontFamily: "'IBM Plex Sans', sans-serif"
-    fontWeight: 700
-    fontSize: "13px"
-    letterSpacing: "0.08em"
+    fontWeight: 600
+    fontSize: "15px"
   numbers:
     fontFamily: "'IBM Plex Sans', sans-serif"
-    fontSize: "11px"
+    fontSize: "12px"
 rounded:
   none: "0"
 components:
