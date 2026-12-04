@@ -40,6 +40,7 @@ Every family is licensed under the [SIL Open Font License 1.1](https://openfontl
 | IBM Plex Sans (variable) | `@fontsource-variable/ibm-plex-sans` | Webstuhl |
 | Sofia Sans, Sofia Sans Extra Condensed (variable) | `@fontsource-variable/sofia-sans`, `@fontsource-variable/sofia-sans-extra-condensed` | Wellenbericht |
 | Archivo (variable) | `@fontsource-variable/archivo` | Zürcher Konkrete |
+| Source Serif 4 (variable, optical sizes) | `@fontsource-variable/source-serif-4` (opsz files) | Formenatlas page |
 
 To refresh a file: `npm i @fontsource-variable/<family>` in a scratch folder and copy
 `files/<family>-latin-*.woff2` here. Keep the `@font-face` rules in `../fonts.css` in sync.

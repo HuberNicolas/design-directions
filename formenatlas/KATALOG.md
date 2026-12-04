@@ -40,9 +40,21 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Rot und Gelb tragen Bedeutung; zusätzlich durch Form oder Beschriftung
   unterscheiden.
 
+### 04 Etappenprofil
+
+- **Herkunft:** Roadbook der grossen Radrundfahrten, seit den 1930er-Jahren; heute auf jedem
+  Fernsehbild einer Bergetappe.
+- **Warum ikonisch:** Ein gezacktes Profil mit farbigen Rampen sagt sofort „hier wird es hart“.
+- **Grammatik:** Höhe über Distanz, stark überhöht; Abschnitte nach Steigung gefärbt; Pässe mit
+  Name, Höhe und Kategorie.
+- **Einsatz:** Projektverlauf mit Belastungsspitzen, Lernpfad mit schweren Stellen, Wanderseite,
+  Fortschritt eines langen Ablaufs.
+- **Vorsicht:** Strecke und Passnamen sind erfunden. Die Überhöhung immer beibehalten, ohne sie
+  wird das Profil flach und unlesbar.
+
 ## Wissenschaft
 
-### 04 DNA-Chromatogramm
+### 05 DNA-Chromatogramm
 
 - **Herkunft:** Sanger-Sequenzierung auf Kapillar-Sequenzern ab den 1990er-Jahren.
 - **Warum ikonisch:** Vier farbige Spitzenreihen mit Buchstaben darüber: so sieht ein Genom aus,
@@ -52,7 +64,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Ladeanzeige, Signatur, Datenstrom, Hintergrund für Biotech- oder Daten-Themen.
 - **Vorsicht:** Die Sequenz ist zufällig und hat keine biologische Bedeutung.
 
-### 05 Doppelhelix
+### 06 Doppelhelix
 
 - **Herkunft:** Strukturmodell der DNA, 1953 (Watson, Crick, auf Grundlage der Daten von Franklin
   und Wilkins).
@@ -62,7 +74,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Trenner, Zeitachse mit zwei Spuren, Logo-Idee für Zusammenarbeit.
 - **Vorsicht:** Abgenutzt, wenn sie nur dekoriert. Mit echter Paarung und Farbe bleibt sie präzise.
 
-### 06 EKG-Streifen
+### 07 EKG-Streifen
 
 - **Herkunft:** Elektrokardiogramm, Willem Einthoven, Anfang des 20. Jahrhunderts.
 - **Warum ikonisch:** Rosa Raster und die Zacke des QRS-Komplexes bedeuten „lebt“.
@@ -70,7 +82,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Uptime-Anzeige, Puls eines Systems, Aktivitätsverlauf.
 - **Vorsicht:** Kein medizinisches Bild. Nie neben echten Patientendaten oder als Befund zeigen.
 
-### 07 Feynman-Diagramm
+### 08 Feynman-Diagramm
 
 - **Herkunft:** Richard Feynman, Ende der 1940er-Jahre.
 - **Warum ikonisch:** Zwei Pfeile, eine Welle, zwei Pfeile: Physik als Comic.
@@ -80,7 +92,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Physikalisch korrekt bleiben, Fachleute lesen mit. Hier: Elektron-Positron-
   Annihilation zu einem Myon-Paar.
 
-### 08 Lissajous-Figur
+### 09 Lissajous-Figur
 
 - **Herkunft:** Jules Antoine Lissajous, 1857; später das Oszilloskop im X-Y-Betrieb.
 - **Warum ikonisch:** Grüne Schleifen auf schwarzem Glas. Das Bild von „Labor“ und „Signal“.
@@ -90,7 +102,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Leuchten nur so stark wie Phosphor wirklich ist; keine Glow-Dekoration ausserhalb
   des Bildschirms.
 
-### 09 Spektrallinien
+### 10 Spektrallinien
 
 - **Herkunft:** Joseph von Fraunhofer kartierte 1814 Hunderte dunkle Linien im Sonnenlicht und benannte die stärksten mit Buchstaben.
 - **Warum ikonisch:** Ein Regenbogen mit Strichcode: das Bild dafür, dass Licht verrät, woraus Sterne bestehen.
@@ -98,7 +110,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Fingerabdruck einer Marke, Fortschrittsbalken, Visualisierung von Zusammensetzungen.
 - **Vorsicht:** Die Farben des Bandes sind eine Annäherung an das sichtbare Spektrum; die Linienpositionen sind echt.
 
-### 10 Periodensystem
+### 11 Periodensystem
 
 - **Herkunft:** Dmitri Mendelejew und Lothar Meyer, 1869; heute 118 Elemente.
 - **Warum ikonisch:** Die Silhouette mit den hohen Rändern und dem abgesetzten f-Block erkennt man ohne ein einziges Symbol.
@@ -106,7 +118,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Systematik für eigene Kategorien: ein „Periodensystem“ der Komponenten, Methoden oder Teammitglieder.
 - **Vorsicht:** Als Metapher ist es abgegriffen. Nur verwenden, wenn die eigene Ordnung wirklich Zeilen und Spalten mit Bedeutung hat.
 
-### 11 Blasenkammer
+### 12 Blasenkammer
 
 - **Herkunft:** Donald Glaser, 1952; grosse Kammern am CERN und in Berkeley lieferten Millionen Fotos.
 - **Warum ikonisch:** Spiralen und gebogene Punktspuren: Teilchenphysik, wie man sie sich vorstellt.
@@ -114,9 +126,31 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Hintergrund für Forschungsthemen, Visualisierung von Ereignissen, generative Titelbilder.
 - **Vorsicht:** Generiert, keine echte Aufnahme. Physikalisch plausibel, aber nicht messbar.
 
+### 13 Hertzsprung-Russell-Diagramm
+
+- **Herkunft:** Ejnar Hertzsprung und Henry Norris Russell, unabhängig voneinander um 1910.
+- **Warum ikonisch:** Eine Diagonale aus Sternen, oben rechts die Riesen, unten links die Zwerge:
+  das Lebensbild der Sterne auf einer Seite.
+- **Grammatik:** Temperatur nach rechts abnehmend; Leuchtkraft logarithmisch; Punktfarbe gleich
+  Sternfarbe.
+- **Einsatz:** Streudiagramm mit Populationen, Reifegrad von Produkten oder Projekten,
+  Hintergrund für Astronomie- und Datenthemen.
+- **Vorsicht:** Die Sterne sind erfunden, nur die Sonne steht an ihrem Ort. Die umgekehrte
+  Temperaturachse ist Konvention, sie bleibt umgekehrt.
+
+### 14 Seismogramm
+
+- **Herkunft:** Trommelseismografen ab 1900; der Helikorder der Erdbebendienste schreibt bis heute
+  Zeile um Zeile.
+- **Warum ikonisch:** Ruhige Linien und plötzlich ein Ausschlag, der über mehrere Zeilen reicht.
+- **Grammatik:** eine Zeile pro Zeitabschnitt, gelesen wie Text; erst die P-Welle, dann die
+  stärkere S-Welle; eine lange Koda.
+- **Einsatz:** Log- und Ereignisansicht, Lastspitzen im Betrieb, Aktivität über einen Tag.
+- **Vorsicht:** Das Signal ist erfunden. Nicht neben echten Erdbebendaten zeigen.
+
 ## Natur
 
-### 12 Jahresringe
+### 15 Jahresringe
 
 - **Herkunft:** Dendrochronologie, A. E. Douglass, ab Anfang des 20. Jahrhunderts.
 - **Warum ikonisch:** Ein Querschnitt erzählt Zeit als Fläche. Dürrejahre sieht man als enge
@@ -125,7 +159,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Jubiläen, Commit-Historie als Ringe, Firmenchronik, Wachstum über Jahre.
 - **Vorsicht:** Ringbreiten sind generiert. Mit echten Daten wird die Form zur Grafik.
 
-### 13 Phyllotaxis
+### 16 Phyllotaxis
 
 - **Herkunft:** Die Anordnung der Kerne im Sonnenblumenkopf; mathematisches Modell von Helmut Vogel, 1979.
 - **Warum ikonisch:** Zwei Spiralfamilien kreuzen sich, und ihre Anzahl ist immer eine Fibonacci-Zahl.
@@ -133,7 +167,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Anordnung vieler gleichwertiger Punkte (Mitglieder, Beiträge), Logos, Ladeanimationen.
 - **Vorsicht:** Nicht jede Spirale in der Natur ist Fibonacci; hier ist es das Modell, nicht eine bestimmte Blume.
 
-### 14 Schneekristall
+### 17 Schneekristall
 
 - **Herkunft:** Wilson Bentley fotografierte 1885 als Erster einen Schneekristall; Ukichiro Nakaya erforschte ab 1932 ihr Wachstum.
 - **Warum ikonisch:** Sechs gleiche Arme: niemand zeichnet einen Schneekristall mit fünf oder acht.
@@ -141,7 +175,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Winterkommunikation, Einzigartigkeit (jeder Seed eine andere Flocke), Avatare.
 - **Vorsicht:** Nie mit acht Armen zeichnen, das ist der häufigste Fehler in Winterdekoration.
 
-### 15 Blitz
+### 18 Blitz
 
 - **Herkunft:** Georg Christoph Lichtenberg entdeckte 1777 die verzweigten Entladungsfiguren, die heute seinen Namen tragen.
 - **Warum ikonisch:** Der zackige, sich verästelnde Kanal ist sofort Energie, Gefahr, Moment.
@@ -149,7 +183,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Fehlerzustände, Energie- und Stromthemen, generative Hintergründe.
 - **Vorsicht:** Nicht als Warnsymbol für Elektrizität verwenden, dafür gibt es genormte Zeichen.
 
-### 16 Isobaren und Fronten
+### 19 Isobaren und Fronten
 
 - **Herkunft:** Synoptische Wetterkarte, Frontenmodell der Bergener Schule um 1920.
 - **Warum ikonisch:** H, T und Linien mit Dreiecken und Halbkreisen kennt man aus jeder
@@ -160,7 +194,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Das Druckfeld ist generiert, keine Prognose. „T“ für Tief ist die deutsche
   Konvention, englisch „L“.
 
-### 17 Sternkarte
+### 20 Sternkarte
 
 - **Herkunft:** Himmelsatlanten seit Johann Bayers Uranometria, 1603.
 - **Warum ikonisch:** Punkte und dünne Linien auf Dunkelblau. Jede Person sucht den Wagen.
@@ -169,9 +203,29 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Kompetenzkarte, Netzwerk von Personen, Navigation durch Themen.
 - **Vorsicht:** Positionen des Grossen Wagens sind angenähert; die Hintergrundsterne generiert.
 
+### 21 Gezeitenkurve
+
+- **Herkunft:** Gezeitentafeln der Häfen und Pegelschreiber, ab dem 19. Jahrhundert.
+- **Warum ikonisch:** Eine gleichmässige Welle, die jeden Tag ein wenig weiterrückt.
+- **Grammatik:** zwei Hoch- und zwei Niedrigwasser pro Tag; jeden Tag rund 50 Minuten später;
+  Zeit und Höhe an jedem Wendepunkt.
+- **Einsatz:** Rhythmen und Zyklen, Schichtplanung, Erreichbarkeit über die Woche.
+- **Vorsicht:** Ort und Werte sind erfunden. Für Wassersport nie eine erfundene Kurve zeigen.
+
+### 22 Giraffenfell
+
+- **Herkunft:** Das Fell der Netzgiraffe; als Geometrie die Zerlegung nach Georgi Woronoi, 1908.
+- **Warum ikonisch:** Braune Vielecke in einem hellen Netz erkennt man auch ohne Tier.
+- **Grammatik:** jeder Fleck gehört zum nächsten Punkt; gleich breite Fugen; gerundete Ecken, zur
+  Mitte dunkler.
+- **Einsatz:** Zuständigkeitsgebiete, Clustering, Kartenhintergrund, Muster für Natur- und
+  Kinderthemen.
+- **Vorsicht:** Als Muster schnell dekorativ. Wo die Zellen Daten zeigen, die Punkte sichtbar
+  machen.
+
 ## Kunst
 
-### 18 De Stijl
+### 23 De Stijl
 
 - **Herkunft:** Kunstbewegung in den Niederlanden ab 1917, mit Malerei, Architektur und Möbeln.
 - **Warum ikonisch:** Schwarze Raster und Primärfarben gehören zu den bekanntesten Bildern der Moderne.
@@ -179,7 +233,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Layoutraster sichtbar machen, Kategorien als Flächen, generative Titelbilder.
 - **Vorsicht:** Generiert, nicht nach einem bestimmten Gemälde. Keine bekannten Kompositionen nachbauen.
 
-### 19 Op-Art
+### 24 Op-Art
 
 - **Herkunft:** Kunstrichtung der 1960er-Jahre, die mit optischen Effekten arbeitet.
 - **Warum ikonisch:** Schwarz-weisse Wellen, die sich zu bewegen scheinen.
@@ -187,7 +241,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Plakate, Hintergründe für kurze Momente, Musikcover.
 - **Vorsicht:** Starke Muster können Schwindel auslösen und lenken vom Lesen ab. Nie hinter Text und nie animiert. Generiert, kein bestimmtes Werk.
 
-### 20 Achtstern
+### 25 Achtstern
 
 - **Herkunft:** Khatam-Muster der islamischen Geometrie, von Isfahan bis zur Alhambra in Granada.
 - **Warum ikonisch:** Ein Stern aus zwei Quadraten, unendlich wiederholt, ergibt ein Muster ohne Anfang und Ende.
@@ -195,7 +249,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Flächen und Ornamente mit Ruhe, Muster für Textilien, Hintergründe.
 - **Vorsicht:** Ornament mit kultureller und religiöser Bedeutung; respektvoll und nicht als Exotik-Kulisse einsetzen.
 
-### 21 Truchet-Kacheln
+### 26 Truchet-Kacheln
 
 - **Herkunft:** Sébastien Truchet, 1704; die Viertelkreis-Variante beschrieb Cyril Stanley Smith, 1987.
 - **Warum ikonisch:** Eine einzige Kachel mit zwei Lagen ergibt endlose Wege.
@@ -204,9 +258,19 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Hintergründe, generative Logos, Ladebildschirm, Muster aus einem Hash.
 - **Vorsicht:** Als Hintergrund nur mit wenig Kontrast, sonst flimmert Text darüber.
 
+### 27 Kreuzstich
+
+- **Herkunft:** Mustertücher der Volksstickerei, seit dem 16. Jahrhundert in ganz Europa.
+- **Warum ikonisch:** Kleine Kreuze auf einem Raster aus Löchern. Pixelkunst, bevor es Pixel gab.
+- **Grammatik:** ein Kreuz pro Gewebeloch; der obere Stich liegt immer gleich; das Motiv ist um
+  beide Achsen gespiegelt.
+- **Einsatz:** Pixel-Icons, Bordüren, Platzhalter-Avatare, Muster für Handwerk- und
+  Heimatthemen.
+- **Vorsicht:** Das Motiv ist generiert, keine Vorlage einer bestimmten Region.
+
 ## Politik
 
-### 22 Parlamentshalbrund
+### 28 Parlamentshalbrund
 
 - **Herkunft:** Darstellung der Sitzverteilung, angelehnt an die Sitzordnung im Plenarsaal.
 - **Warum ikonisch:** Ein Halbkreis aus Punkten heisst Wahlsonntag.
@@ -214,7 +278,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Zusammensetzung eines Gremiums, Abstimmungen in Vereinen, Anteile mit fester Gesamtzahl.
 - **Vorsicht:** Fraktionen, Farben und Sitze erfunden. Echte Parteifarben nur mit echten Daten verwenden; Reihenfolge links–rechts ist eine politische Aussage.
 
-### 23 Politspinne
+### 29 Politspinne
 
 - **Herkunft:** Netzdiagramm (Radar); in der Schweiz vertraut aus Online-Wahlhilfen.
 - **Warum ikonisch:** Ein unregelmässiges Achteck auf Ringen liest man sofort als Profil.
@@ -222,7 +286,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Vergleich von Profilen: Kompetenzen, Produkte, Teams.
 - **Vorsicht:** Achsen und Werte erfunden. Netzdiagramme verzerren Flächen; für genaue Vergleiche Balken bevorzugen.
 
-### 24 Abstimmungskarte
+### 30 Abstimmungskarte
 
 - **Herkunft:** Kachelkarte der 26 Kantone; das Ständemehr gilt seit der Bundesverfassung von 1848.
 - **Warum ikonisch:** Abstimmungssonntage werden in der Schweiz als Kantonsflickenteppich erzählt.
@@ -230,9 +294,20 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Regionale Resultate jeder Art, Umfragen, Verbreitung nach Kanton.
 - **Vorsicht:** Resultate erfunden. Kacheln zeigen Kantone gleich gross, was bei Bevölkerungsfragen täuschen kann.
 
+### 31 Westminster-Bänke
+
+- **Herkunft:** Sitzordnung des britischen Unterhauses; viele Parlamente nach seinem Vorbild.
+- **Warum ikonisch:** Zwei Bänke, die sich gegenüberstehen: Regierung gegen Opposition statt
+  Halbrund.
+- **Grammatik:** Regierung und Opposition gegenüber; ein Quadrat pro Sitz, Fraktionen als
+  Blöcke; Vorsitz am Kopfende, Neutrale auf den Querbänken.
+- **Einsatz:** Abstimmungen mit zwei Lagern, Teamaufstellungen, Pro und Contra.
+- **Vorsicht:** Fraktionen und Sitze sind erfunden. Die Form behauptet zwei Lager; für
+  Konkordanzsysteme passt das Halbrund besser.
+
 ## Geschichte
 
-### 25 Portolankarte
+### 32 Portolankarte
 
 - **Herkunft:** Seekarten des Mittelmeers ab dem 13. Jahrhundert; die Carta Pisana um 1275 gilt als älteste erhaltene.
 - **Warum ikonisch:** Ein Netz aus feinen farbigen Linien über einer Küste: das Bild für Entdeckung und Navigation.
@@ -240,7 +315,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Orientierung in komplexen Themen, Projektkarten, Reisethemen.
 - **Vorsicht:** Küste und Ortsnamen erfunden.
 
-### 26 Histomap
+### 33 Histomap
 
 - **Herkunft:** John B. Sparks, 1931: 4000 Jahre Weltgeschichte als Ströme auf einem Blatt.
 - **Warum ikonisch:** Farbige Ströme, die sich verdrängen, zeigen Geschichte als Fluss statt als Liste.
@@ -248,7 +323,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Marktanteile über Zeit, Sprachen, Technologien, Themen in einem Archiv.
 - **Vorsicht:** Ströme und Namen erfunden. Das Original ist umstritten, weil „Macht“ nicht messbar ist; eigene Daten klar definieren.
 
-### 27 Quipu
+### 34 Quipu
 
 - **Herkunft:** Knotenschnüre der Inka, verwendet bis ins 16. Jahrhundert; die Zahlenschrift entschlüsselte L. Leland Locke 1912.
 - **Warum ikonisch:** Ein Bündel Schnüre als Datenbank: Rechnen ohne Schrift.
@@ -256,7 +331,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Datenvisualisierung mit Haptik, Hierarchien, Summen und Teile.
 - **Vorsicht:** Zahlen generiert, die Summe ist gerechnet. Kulturerbe der Anden, nicht als Dekor verwenden.
 
-### 28 Lochkarte
+### 35 Lochkarte
 
 - **Herkunft:** IBM-Karte mit 80 Spalten, 1928, Hollerith-Code.
 - **Warum ikonisch:** Die abgeschrägte Ecke und die Lochreihen sind Computer, bevor es Bildschirme
@@ -267,9 +342,43 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   stanzt jeden Text.
 - **Vorsicht:** Keine IBM-Marke oder Logos aufdrucken.
 
+### 36 Neumen auf vier Linien
+
+- **Herkunft:** Quadratnotation des gregorianischen Chorals ab dem 12. Jahrhundert; das
+  Liniensystem nach Guido von Arezzo.
+- **Warum ikonisch:** Rote Linien und schwarze Quadrate sehen aus wie Mittelalter, auch für alle,
+  die keine Noten lesen.
+- **Grammatik:** vier rote Linien; C- oder F-Schlüssel am Anfang, Custos am Ende; Noten einer
+  Silbe eng beisammen.
+- **Einsatz:** Zeitachsen mit Ereignisgruppen, Initialen und Kapitelanfänge, Musik- und
+  Geschichtsthemen.
+- **Vorsicht:** Melodie und Silben sind erfunden und nicht singbar. Musikwissenschaftler lesen
+  mit.
+
+### 37 Morsestreifen
+
+- **Herkunft:** Samuel Morse und Alfred Vail, 1838; der Morseschreiber prägt Punkte und Striche
+  in einen Papierstreifen.
+- **Warum ikonisch:** Punkt, Strich, Lücke: der erste digitale Code, den man sehen kann.
+- **Grammatik:** Strich gleich drei Punkte; Lücken von einem, drei und sieben Punkten; eine Spur
+  von links nach rechts.
+- **Einsatz:** Ladebalken, Trenner, versteckte Botschaften, Ticker.
+- **Vorsicht:** Die Nachrichten werden echt codiert. Wer eigenen Text einsetzt, sollte ihn
+  prüfen, bevor jemand ihn entziffert.
+
+### 38 Strichcode EAN-13
+
+- **Herkunft:** Universal Product Code 1973, europäische Erweiterung EAN 1976.
+- **Warum ikonisch:** Schwarze Striche über Ziffern stehen für Ware, Kasse und Logistik.
+- **Grammatik:** 95 Module mit Rand- und Mittelzeichen; die erste Ziffer steckt im Muster der
+  linken Hälfte; die letzte ist die Prüfziffer.
+- **Einsatz:** Etiketten, Tickets, Kassenbons, Inventar.
+- **Vorsicht:** Der Code ist echt und scannbar. Die Nummern stammen aus dem internen Bereich
+  20–29, der nie an Produkte vergeben wird.
+
 ## Länder
 
-### 29 Wanderwegweiser
+### 39 Wanderwegweiser
 
 - **Herkunft:** Die gelbe Signalisation des Schweizer Wanderwegnetzes: Standort weiss mit Höhe,
   Ziele gelb mit Gehzeit, Bergwanderwege mit weiss-rot-weisser Spitze.
@@ -280,7 +389,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Breadcrumbs, Onboarding mit Zeitangabe, „Nächste Schritte“ am Seitenende.
 - **Vorsicht:** Ortsnamen und Zeiten sind erfunden. Nicht als echte Signalisation verwenden.
 
-### 30 Tartan
+### 40 Tartan
 
 - **Herkunft:** Schottische Weberei; Clan-Setts wurden ab dem frühen 19. Jahrhundert gesammelt, heute im Scottish Register of Tartans.
 - **Warum ikonisch:** Kariert ist nicht gleich Tartan: das gespiegelte Sett und die diagonale Köpermischung machen ihn unverwechselbar.
@@ -288,7 +397,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Muster aus Daten (eine Fadenzählung pro Projekt), Textilien, Verpackung.
 - **Vorsicht:** Fadenzählungen erfunden. Registrierte Tartans können geschützt sein.
 
-### 31 Signalflaggen
+### 41 Signalflaggen
 
 - **Herkunft:** Internationales Signalbuch, erstmals 1857; heutige Fassung von 1965.
 - **Warum ikonisch:** Bunte Quadrate in kräftigen Paaren lesen sich als Schiff, Hafen, Botschaft.
@@ -296,7 +405,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Namen und Initialen als Flaggen, Wimpelketten, Codes.
 - **Vorsicht:** Einzelflaggen haben auf See Bedeutungen (A: Taucher im Wasser), die Kombination ist daher keine harmlose Dekoration an Booten.
 
-### 32 Azulejo
+### 42 Azulejo
 
 - **Herkunft:** Portugiesische Wandfliesen; Musterfliesen (azulejos de padrão) ab dem 17. Jahrhundert.
 - **Warum ikonisch:** Blau auf Weiss, vierfach gedreht, über ganze Fassaden.
@@ -306,7 +415,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 
 ## Zahlen zeigen
 
-### 33 Flussband
+### 43 Flussband
 
 - **Herkunft:** Charles Joseph Minard, Karte des Russlandfeldzugs, 1869.
 - **Warum ikonisch:** Ein Band, das schmaler wird, erzählt Verlust ohne ein Wort.
@@ -315,7 +424,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Datenpipelines, Bewerbungstrichter, Budgetfluss.
 - **Vorsicht:** Zahlen erfunden. Bei echten Daten die Breite exakt halten, sonst lügt die Form.
 
-### 34 Polardiagramm
+### 44 Polardiagramm
 
 - **Herkunft:** Florence Nightingale, 1858.
 - **Warum ikonisch:** Ein Kreis aus Monatsflächen; eine der ersten Grafiken, die Politik verändert
@@ -325,7 +434,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Jahreszyklen, Saisonalität, Arbeitszeit über das Jahr.
 - **Vorsicht:** Werte erfunden. Wer den Radius statt der Fläche skaliert, übertreibt.
 
-### 35 Isotype
+### 45 Isotype
 
 - **Herkunft:** Otto Neurath und Gerd Arntz, Wien ab 1925.
 - **Warum ikonisch:** Reihen gleicher Figuren, die zählbar sind. Der Ursprung aller Piktogramme.
@@ -333,7 +442,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Statistiken für alle, Jahresberichte, Erklärseiten.
 - **Vorsicht:** Werte erfunden. Die Figur ist eine eigene Silhouette, nicht von Arntz übernommen.
 
-### 36 Kammlinien
+### 46 Kammlinien
 
 - **Herkunft:** Gestapelte Messungen eines Radiopulsars in einer Dissertation von 1970; heute als
   Ridgeline-Plot bekannt.
@@ -345,6 +454,27 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   ist sie hell, mit wanderndem Gipfel und eigenen Daten gezeichnet, um nicht an das Cover zu
   erinnern.
 
+### 47 Wärmestreifen
+
+- **Herkunft:** Ed Hawkins, University of Reading, 2018.
+- **Warum ikonisch:** Ein Band von Blau nach Rot, ohne Zahl und ohne Achse, versteht man weltweit.
+- **Grammatik:** ein Streifen pro Jahr; Blau kühler, Rot wärmer als das Mittel; keine Achsen, keine
+  Zahlen.
+- **Einsatz:** Langzeitreihen jeder Art, Bannerbild, Jahresrückblick.
+- **Vorsicht:** Die Reihe ist erfunden. Die Form ist mit dem Klimawandel verbunden; mit anderen
+  Daten das Thema klar benennen, sonst liest man Temperatur.
+
+### 48 Bevölkerungspyramide
+
+- **Herkunft:** Francis Amasa Walker, Statistischer Atlas der USA, 1874.
+- **Warum ikonisch:** Die Silhouette verrät die Gesellschaft: Pyramide jung, Glocke stabil, Urne
+  alternd.
+- **Grammatik:** Alter nach oben in gleichen Klassen; Männer links, Frauen rechts, gleiche Skala;
+  die Silhouette erzählt.
+- **Einsatz:** Altersstruktur von Kunden, Teams oder Codebasen, Vergleich zweier Gruppen.
+- **Vorsicht:** Werte erfunden. Zwei Geschlechter als Achse ist eine Konvention der Statistik;
+  wo es nicht um Geschlecht geht, die Seiten anders benennen.
+
 ## Weitere Kandidaten
 
-Noch nicht gezeichnet, aber ebenso ikonisch: Höhenprofil einer Tour-Etappe, Schnittmusterbogen, Notenzeile mit Neumen, Morsestreifen, Strichcode EAN-13, Gezeitenkurve, Schaltplan, Kompassrose, Seismogramm, Hertzsprung-Russell-Diagramm, Voronoi-Zellen einer Giraffe, Scherenschnitt, Kreuzstich, Sanduhr-Bevölkerungspyramide.
+Noch nicht gezeichnet, aber ebenso ikonisch: Schnittmusterbogen, Schaltplan, Kompassrose, Scherenschnitt.

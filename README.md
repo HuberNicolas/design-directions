@@ -62,7 +62,7 @@ More seeds that did not make it yet are in [`docs/backlog.md`](docs/backlog.md).
 
 ## Formenatlas
 
-[`formenatlas/`](formenatlas/) is a separate collection of 36 iconic graphic forms from science, nature, art, politics, history and countries: the octilinear transit diagram, the Swiss clock-face timetable node, a Fraunhofer spectrum, the periodic table, a bubble chamber, phyllotaxis, De Stijl, a parliament hemicycle, a tile map of the cantons with the cantons' majority, a portolan chart, a quipu, tartan, signal flags, azulejos and more. Each form is a dependency-free ES module that returns an SVG string, most of them seeded. They are building blocks for new projects, not a site direction. See its [README](formenatlas/README.md) and the [catalogue](formenatlas/katalog.html).
+[`formenatlas/`](formenatlas/) is a separate collection of 48 iconic graphic forms from science, nature, art, politics, history and countries: the octilinear transit diagram, the Swiss clock-face timetable node, a Fraunhofer spectrum, the periodic table, a bubble chamber, phyllotaxis, De Stijl, a parliament hemicycle, a tile map of the cantons with the cantons' majority, a portolan chart, a quipu, square-note neumes, an EAN-13 barcode that really scans, a stage profile, a Hertzsprung–Russell diagram, warming stripes, tartan, signal flags, azulejos and more. Each form is a dependency-free ES module that returns an SVG string, most of them seeded. They are building blocks for new projects, not a site direction. See its [README](formenatlas/README.md) and the [catalogue](formenatlas/katalog.html).
 
 ## What each direction contains
 

@@ -55,7 +55,8 @@ export function draw() {
   const labels = LINES.filter(([n]) => n !== "K")
     .map(
       ([n, l]) =>
-        `<text x="${x(l).toFixed(1)}" y="88" text-anchor="middle" font-family="Crimson Pro, serif" font-size="15" fill="#1d1d1b">${n === "H" ? "H K" : n}</text>`,
+        // b and E lie 10 nm apart: b leans left of its line, E right, so they never touch.
+        `<text x="${(x(l) + (n === "b" ? -2 : n === "E" ? 2 : 0)).toFixed(1)}" y="88" text-anchor="${n === "b" ? "end" : n === "E" ? "start" : "middle"}" font-family="Crimson Pro, serif" font-size="15" fill="#1d1d1b">${n === "H" ? "H K" : n}</text>`,
     )
     .join("");
   let axis = "";

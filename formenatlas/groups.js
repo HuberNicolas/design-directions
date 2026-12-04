@@ -35,9 +35,21 @@ import * as flussband from "./formen/flussband.js";
 import * as nightingale from "./formen/nightingale.js";
 import * as isotype from "./formen/isotype.js";
 import * as kammlinien from "./formen/kammlinien.js";
+import * as etappenprofil from "./formen/etappenprofil.js";
+import * as hertzsprung from "./formen/hertzsprung.js";
+import * as seismogramm from "./formen/seismogramm.js";
+import * as gezeiten from "./formen/gezeiten.js";
+import * as giraffe from "./formen/giraffe.js";
+import * as kreuzstich from "./formen/kreuzstich.js";
+import * as westminster from "./formen/westminster.js";
+import * as neumen from "./formen/neumen.js";
+import * as morsestreifen from "./formen/morsestreifen.js";
+import * as ean13 from "./formen/ean13.js";
+import * as waermestreifen from "./formen/waermestreifen.js";
+import * as pyramide from "./formen/pyramide.js";
 
 export const GROUPS = [
-  ["Netze und Wege", [metrolinien, taktknoten, gleisbild]],
+  ["Netze und Wege", [metrolinien, taktknoten, gleisbild, etappenprofil]],
   [
     "Wissenschaft",
     [
@@ -49,12 +61,17 @@ export const GROUPS = [
       spektrallinien,
       periodensystem,
       blasenkammer,
+      hertzsprung,
+      seismogramm,
     ],
   ],
-  ["Natur", [jahresringe, phyllotaxis, schneeflocke, blitz, isobaren, sternkarte]],
-  ["Kunst", [destijl, opart, achtstern, truchet]],
-  ["Politik", [parlament, spinne, kantonskarte]],
-  ["Geschichte", [portolan, histomap, quipu, lochkarte]],
+  [
+    "Natur",
+    [jahresringe, phyllotaxis, schneeflocke, blitz, isobaren, sternkarte, gezeiten, giraffe],
+  ],
+  ["Kunst", [destijl, opart, achtstern, truchet, kreuzstich]],
+  ["Politik", [parlament, spinne, kantonskarte, westminster]],
+  ["Geschichte", [portolan, histomap, quipu, lochkarte, neumen, morsestreifen, ean13]],
   ["Länder", [wegweiser, tartan, signalflaggen, azulejo]],
-  ["Zahlen zeigen", [flussband, nightingale, isotype, kammlinien]],
+  ["Zahlen zeigen", [flussband, nightingale, isotype, kammlinien, waermestreifen, pyramide]],
 ];

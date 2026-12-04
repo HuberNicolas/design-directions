@@ -25,7 +25,10 @@ const RATIOS = [
 export function draw({ seed = 6 } = {}) {
   const r = rng(seed);
   const [a, b] = RATIOS[Math.floor(r() * RATIOS.length)];
-  const delta = (Math.PI / 2) * (0.2 + r() * 0.8);
+  // The figure collapses into an open curve when b·δ is an odd multiple of 90°. Keep b·δ within
+  // ±54° of a multiple of 180°, so every seed draws open loops.
+  const phase = (r() * 0.6 - 0.3) * Math.PI;
+  const delta = (phase + 2 * Math.PI) / b;
   const X = 40;
   const Y = 22;
   const D = 32;
@@ -47,5 +50,5 @@ export function draw({ seed = 6 } = {}) {
     <rect x="${X - 8}" y="${Y - 8}" width="${10 * D + 16}" height="${8 * D + 16}" rx="14" fill="#0f1c14"/>${grat}
     <path d="${d}" fill="none" stroke="#6dfb9b" stroke-width="5" opacity=".14"/>
     <path d="${d}" fill="none" stroke="#8dffb4" stroke-width="1.5"/>
-    <text x="${X}" y="294" font-family="Geist Mono, monospace" font-size="11" fill="#7fd99c">X-Y  ${a}:${b}  δ ${Math.round((delta * 180) / Math.PI)}°</text></svg>`;
+    <text x="${X}" y="294" font-family="Geist Mono, monospace" font-size="11" fill="#7fd99c">X-Y  ${a}:${b}  δ ${Math.round((delta * 180) / Math.PI) % 360}°</text></svg>`;
 }

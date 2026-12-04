@@ -79,6 +79,8 @@ const page = `<!doctype html>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Katalog: Formenatlas</title>
     <meta name="description" content="Herkunft, Grammatik, Einsatz und Vorsicht für ${forms.length} ikonische grafische Formen." />
+    <meta name="theme-color" content="#fcfcfa" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../assets/fonts.css" />
     <link rel="stylesheet" href="atlas.css" />
   </head>
