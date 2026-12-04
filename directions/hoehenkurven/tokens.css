@@ -1,7 +1,7 @@
 /* Höhenkurven: design tokens. Mirrors the frontmatter of DESIGN.md. */
 :root {
-  --paper: #f3efe4;
-  --paper-edge: #e6e0d0;
+  --paper: #fbfbf9;
+  --paper-edge: #dfe2df;
   --ink: #22201b;
   --ink-dim: #5b564b;
   --contour: #b07a43;

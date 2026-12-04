@@ -293,6 +293,9 @@ button.row:hover {
   color: var(--dim);
   text-align: center;
 }
+.foot a {
+  color: var(--ink);
+}
 
 @media (max-width: 760px) {
   .table {

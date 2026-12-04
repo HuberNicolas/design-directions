@@ -4,8 +4,8 @@ target: free study (async messaging, handoffs)
 mode: operate
 description: An inbox as a 1930s pneumatic tube station. Brass tubes connect enamel station plates, capsules travel with a red or green band, typed slips land in a basket.
 colors:
-  wall: "#e8e1d0"
-  wall-dim: "#d8cfb9"
+  wall: "#d9e4dc"
+  wall-dim: "#c4d3c8"
   enamel: "#2e5b4f"
   enamel-text: "#f3ecd8"
   brass: "#b8893a"
@@ -45,7 +45,7 @@ components:
 
 ## Overview
 
-**North Star: "The Central Station."** A plastered office wall with a brass tube network and
+**North Star: "The Central Station."** A pale green tiled office wall with a brass tube network and
 green enamel station plates. On the right, the dispatch slip; below, the basket of incoming
 slips. Sending rolls the slip into a capsule that travels to its station; an empty capsule comes
 back and drops a receipt into the basket.
@@ -60,3 +60,7 @@ back and drops a receipt into the basket.
 ## Type choice (December 2026)
 
 Overpass for plates and controls (enamel signage). Courier Prime only for typed slips: a real typewriter face.
+
+## Ground (December 2026)
+
+The wall is the pale green of 1950s post office tiles, a tint of the enamel signs, instead of plaster beige.

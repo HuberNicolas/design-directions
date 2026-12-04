@@ -4,11 +4,12 @@ target: free study (scheduling with shared capacity)
 mode: operate
 description: A graphical timetable. Time left to right, stations top to bottom, trains as lines; single-track sections are shaded bands and crossings inside them are marked red.
 colors:
-  paper: "#fbfaf6"
+  table: "#e1e5e8"
+  paper: "#fcfcfb"
   ink: "#1d2125"
   dim: "#5a6168"
-  grid: "#e3e1d8"
-  grid-hour: "#bdb9ab"
+  grid: "#e2e5e7"
+  grid-hour: "#b5bcc2"
   single-track: "#efe7cf"
   intercity: "#1f4e9c"
   regio: "#2c7a52"
@@ -48,3 +49,7 @@ conflicts only.
 ## Type choice (December 2026)
 
 Barlow Semi Condensed for labels and times (tabular figures): narrow technical lettering, so station names and minute marks fit the dense graph like on a real timetable drawing.
+
+## Ground (December 2026)
+
+White planning paper on a cool grey drafting table, like a printed timetable drawing. The only warm colour is the single-track shading, because it marks something.

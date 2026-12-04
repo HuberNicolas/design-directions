@@ -1,10 +1,11 @@
 /* Bildfahrplan: design tokens. */
 :root {
-  --paper: #fbfaf6;
+  --table: #e1e5e8;
+  --paper: #fcfcfb;
   --ink: #1d2125;
   --dim: #5a6168;
-  --grid: #e3e1d8;
-  --grid-hour: #bdb9ab;
+  --grid: #e2e5e7;
+  --grid-hour: #b5bcc2;
   --single: #efe7cf;
   --ic: #1f4e9c;
   --regio: #2c7a52;

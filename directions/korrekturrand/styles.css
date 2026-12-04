@@ -244,7 +244,7 @@ a {
   margin: 0 auto 40px;
   padding: 0 16px;
   font-size: 14px;
-  color: var(--dim);
+  color: var(--ink);
 }
 
 @media (max-width: 860px) {

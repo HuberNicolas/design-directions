@@ -4,8 +4,8 @@ target: reusable (data maps, projections, data stories)
 mode: read
 description: Density plots drawn as a Swiss hiking map. Clusters are summits, missing data is a lake, outliers are huts, the route between clusters is a marked trail.
 colors:
-  paper: "#f3efe4"
-  paper-edge: "#e6e0d0"
+  paper: "#fbfbf9"
+  paper-edge: "#dfe2df"
   ink: "#22201b"
   ink-dim: "#5b564b"
   contour: "#b07a43"
@@ -94,3 +94,7 @@ Contours draw in once from the summits outward (stroke-dashoffset). Reduced moti
 
 **Do** state that height is density. **Do** name things from the data.
 **Don't** use hillshade gradients or 3D. **Don't** use swisstopo symbols or typefaces verbatim.
+
+## Ground (December 2026)
+
+White map paper on a grey map table: Swiss national maps are printed on white, so the contours carry the brown, not the paper. The sheet number now sits under the title, as in a map's title block, not as a label above it.

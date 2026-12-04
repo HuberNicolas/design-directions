@@ -5,7 +5,7 @@ mode: read
 description: ML model cards as a Swiss package insert: a folding box with the essentials, and a folded leaflet with the six standard sections, side effects with frequencies.
 colors:
   paper: "#ffffff"
-  table: "#eceae4"
+  table: "#e1e5e8"
   ink: "#151515"
   ink-dim: "#55524c"
   rule: "#151515"
@@ -61,3 +61,7 @@ No real brand, no regulatory number, no pill imagery. The word "Modell" is alway
 ## Type choice (December 2026)
 
 Arimo throughout: metric-compatible with Arial, the face real package inserts are set in.
+
+## Ground (December 2026)
+
+Box and insert lie on a cool grey surface, closer to a pharmacy counter than a warm kitchen table.

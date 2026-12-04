@@ -8,7 +8,7 @@ html {
 }
 body {
   margin: 0;
-  background: #eceae3;
+  background: var(--table);
   color: var(--ink);
   font: 400 16px/1.5 var(--font);
 }

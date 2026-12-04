@@ -4,7 +4,7 @@ target: free study (code review, feedback)
 mode: read
 description: Code review as a teacher's correction in a squared school notebook. Red wavy lines, circles and ticks on the code, category letters and comments in the margin, a Swiss grade at the end, the revision in blue ink.
 colors:
-  desk: "#d9d4c7"
+  desk: "#c3cbc6"
   paper: "#fdfdf8"
   grid: "#cfdbe8"
   margin-line: "#e05a5a"
@@ -55,3 +55,7 @@ handwriting. Every code line sits exactly on two grid squares.
 ## Type choice (December 2026)
 
 Andika for the interface: SIL's face for beginning readers, so the page reads like a school exercise book.
+
+## Ground (December 2026)
+
+The notebook lies on grey-green desk linoleum, the surface of a Swiss school desk.

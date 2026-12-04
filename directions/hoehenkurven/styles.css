@@ -102,14 +102,14 @@ a {
   border-bottom: 1px solid var(--ink);
 }
 .title-block .sheet-no {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600;
   color: var(--ink-dim);
 }
 .title-block h1 {
-  margin: 6px 0 10px;
+  margin: 0 0 4px;
   font-size: clamp(30px, 3.6vw, 48px);
   font-weight: 800;
   line-height: 1;

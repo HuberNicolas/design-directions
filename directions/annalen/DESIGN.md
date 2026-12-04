@@ -4,6 +4,7 @@ target: free study (histories, annual reports)
 mode: read
 description: Ancient Egyptian annals as a timeline format. Registers of year compartments divided by a notched palm rib, events in hierarchical scale, a cartouche for the name and a nilometer for each year's key number, in Egyptian pigments on limestone.
 colors:
+  basalt: "#252421"
   limestone: "#e8dabd"
   gypsum: "#f5eedf"
   ink: "#1f1b16"
@@ -55,3 +56,7 @@ nilometer with the year's number. The palm ribs between the compartments count t
 ## Type choice (December 2026)
 
 Gentium Book Plus for all text and numbers (tabular figures): SIL's face for scholarly text with transliteration, the register of Egyptology publications. Marcellus stays for what is carved.
+
+## Ground (December 2026)
+
+The limestone slab lies on black basalt (`basalt` #252421), the stone the Palermo Stone itself is cut from. The page around the annals is that stone, so the slab no longer sits beige on beige.
