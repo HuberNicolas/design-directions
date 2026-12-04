@@ -16,14 +16,14 @@ colors:
   back: "#1f2a44"
 typography:
   title:
-    fontFamily: "'Unbounded', sans-serif"
+    fontFamily: "'Saira Condensed', sans-serif"
     fontWeight: 800
   card-name:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Saira Condensed', sans-serif"
     fontWeight: 800
     fontSize: "22px"
   stats:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Saira Condensed', sans-serif"
     fontSize: "15px"
 components:
   card:
@@ -51,3 +51,7 @@ the row on both, and the scoreboard says who wins and why.
   and cost. An arrow and the words "höher gewinnt" or "tiefer gewinnt" say it.
 - Win and lose are always word + colour.
 - One motion: the card flip (0.5s), replaced by a crossfade under reduced motion.
+
+## Type choice (December 2026)
+
+Saira Condensed for everything, numbers with tabular figures: a motorsport grotesk, the lettering of car quartets.

@@ -11,9 +11,9 @@
   --text-dim: #a9a397;
   --postmark: rgba(20, 20, 24, 0.72);
 
-  --font-album: "Cormorant SC", Georgia, serif;
-  --font-title: "Cormorant", Georgia, serif;
-  --font-body: "Crimson Pro", Georgia, serif;
-  --font-cat: "Geist Mono", ui-monospace, monospace;
+  --font-album: "Spectral SC", Georgia, serif;
+  --font-title: "Spectral", Georgia, serif;
+  --font-body: "Spectral", Georgia, serif;
+  --font-cat: "Spectral", Georgia, serif;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }

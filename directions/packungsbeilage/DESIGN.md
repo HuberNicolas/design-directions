@@ -14,15 +14,15 @@ colors:
   box-accent: "#e2382b"
 typography:
   box-name:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Arimo', sans-serif"
     fontSize: "clamp(28px, 3vw, 40px)"
     fontWeight: 800
   leaflet-heading:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Arimo', sans-serif"
     fontSize: "17px"
     fontWeight: 700
   leaflet-body:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Arimo', sans-serif"
     fontSize: "16px"
     lineHeight: 1.45
 rounded:
@@ -57,3 +57,7 @@ sizes, with fold lines between columns.
 ## Don'ts
 
 No real brand, no regulatory number, no pill imagery. The word "Modell" is always visible.
+
+## Type choice (December 2026)
+
+Arimo throughout: metric-compatible with Arial, the face real package inserts are set in.

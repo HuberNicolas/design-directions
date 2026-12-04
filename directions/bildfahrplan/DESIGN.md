@@ -16,9 +16,9 @@ colors:
   conflict: "#d0342c"
 typography:
   ui:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Barlow Semi Condensed', sans-serif"
   times:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Barlow Semi Condensed', sans-serif"
     fontSize: "11px"
 components:
   graph:
@@ -44,3 +44,7 @@ conflicts only.
 - Single-track sections: a warm band across the full width with the section name.
 - Conflict detection runs on every change; the list says which trains, where and when.
 - Keyboard: every shift button is reachable; the graph has a text summary.
+
+## Type choice (December 2026)
+
+Barlow Semi Condensed for labels and times (tabular figures): narrow technical lettering, so station names and minute marks fit the dense graph like on a real timetable drawing.

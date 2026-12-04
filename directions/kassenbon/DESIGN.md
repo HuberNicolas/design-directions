@@ -18,7 +18,7 @@ typography:
     fontSize: "14px"
     use: "only on the receipt, it is the printer's face"
   ui:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Work Sans', sans-serif"
 components:
   receipt:
     anatomy: "paper strip 380px wide, zigzag torn top and bottom edge, store header, date and till line, sections by service, discount lines, subtotal, VAT 8.1 %, total, barcode, thank-you line"
@@ -34,7 +34,7 @@ components:
 
 **North Star: "Check Your Receipt."** A dark counter, a long receipt lying on it, and beside it
 three margin notes that point at highlighted lines. The receipt is typed in the printer's
-monospace; the notes and controls in Source Sans 3.
+monospace; the notes and controls in Work Sans.
 
 ## Rules
 
@@ -42,3 +42,7 @@ monospace; the notes and controls in Source Sans 3.
 - Discounts are minus lines with the reason; VAT is its own line at the Swiss rate of 8.1 %.
 - Highlights use one marker yellow; every highlight has a numbered note.
 - Prints on a narrow column without the counter.
+
+## Type choice (December 2026)
+
+Geist Mono only on the receipt (the printer's face). Work Sans for notes and controls around it.

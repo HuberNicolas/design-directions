@@ -116,6 +116,7 @@ a {
   bottom: 3px;
   font: 500 10px var(--font-num);
   color: #3d2810;
+  font-variant-numeric: tabular-nums;
 }
 .space .sort {
   font-family: var(--font-ui);

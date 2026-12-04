@@ -15,18 +15,18 @@ colors:
   violet: "#6a3fb2"
 typography:
   display:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Archivo', sans-serif"
     fontSize: "clamp(44px, 7vw, 104px)"
     fontWeight: 800
     lineHeight: 0.95
     letterSpacing: "-0.035em"
   body:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Archivo', sans-serif"
     fontSize: "18px"
     fontWeight: 450
     lineHeight: 1.5
   label:
-    fontFamily: "'Inter Tight', sans-serif"
+    fontFamily: "'Archivo', sans-serif"
     fontSize: "13px"
     fontWeight: 600
 rounded:
@@ -59,7 +59,7 @@ posters, always in series order offset by the seed.
 
 ## Typography
 
-Inter Tight 800 for titles (tight, flush left), 450 for text, 600 for labels. Sentence case.
+Archivo 800 for titles (tight, flush left), 450 for text, 600 for labels. Sentence case.
 
 ## Layout
 
@@ -77,3 +77,7 @@ form (4 columns) and live poster (8 columns).
 
 **Do** make the number countable. **Do** keep colours in series order.
 **Don't** add gradients, shadows or texture to posters. **Don't** imitate specific artworks.
+
+## Type choice (December 2026)
+
+Archivo, a grotesk in the Akzidenz line that the Zurich school set its posters in.

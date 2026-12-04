@@ -22,9 +22,9 @@ typography:
     fontFamily: "'Libre Caslon Text', serif"
     fontSize: "clamp(26px, 3vw, 40px)"
   ui:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Libre Franklin', sans-serif"
   frequency:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Libre Franklin', sans-serif"
     fontSize: "10px"
 components:
   case:
@@ -51,3 +51,7 @@ bright colour is vermilion for the proof's mark and focus.
 - Every compartment shows its frequency in percent.
 - Typing on the keyboard sets the same letters; Backspace removes; Space adds a space.
 - Motion: a sort drops into the stick (translate, 0.25s), off under reduced motion.
+
+## Type choice (December 2026)
+
+Libre Franklin for controls and counts (tabular figures): Franklin Gothic, ATF 1902, a grotesk from the letterpress era. Libre Caslon Text for the sorts.

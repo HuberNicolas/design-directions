@@ -11,6 +11,6 @@
   --freight: #1d2125;
   --conflict: #d0342c;
 
-  --font: "Source Sans 3", system-ui, sans-serif;
-  --font-num: "Geist Mono", ui-monospace, monospace;
+  --font: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --font-num: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
 }

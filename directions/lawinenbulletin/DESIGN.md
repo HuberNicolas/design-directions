@@ -16,7 +16,7 @@ colors:
   level-5: "#111111 with red, the scale's own"
 typography:
   all:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Atkinson Hyperlegible Next', sans-serif"
   level-name:
     fontSize: "34px"
     fontWeight: 800
@@ -52,3 +52,7 @@ rose and the behaviour advice. Sober, public-service typography, nothing decorat
 - The level is always number + word + colour.
 - Problems use the avalanche vocabulary as their names and the platform meaning as their text.
 - Printable on one A4 page.
+
+## Type choice (December 2026)
+
+Atkinson Hyperlegible Next throughout: drawn for legibility first, which is what a risk bulletin read under stress needs.

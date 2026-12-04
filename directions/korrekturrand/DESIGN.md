@@ -22,7 +22,7 @@ typography:
     fontSize: "22px"
     use: "only for the teacher's marks and comments"
   ui:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Andika', sans-serif"
 components:
   page:
     anatomy: "squared paper (16px grid), red margin line on the right, two holes on the left"
@@ -51,3 +51,7 @@ handwriting. Every code line sits exactly on two grid squares.
 - Each mark has a matching margin note with a category letter; a legend explains the letters.
 - The grade is always shown with the scale.
 - Hovering or focusing a margin note highlights its line.
+
+## Type choice (December 2026)
+
+Andika for the interface: SIL's face for beginning readers, so the page reads like a school exercise book.

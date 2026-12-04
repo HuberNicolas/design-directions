@@ -125,6 +125,9 @@ a {
 .line.hl {
   background: linear-gradient(transparent 8%, var(--marker) 8% 92%, transparent 92%);
 }
+.line.hl .qty {
+  color: color-mix(in oklab, var(--ink-dim) 55%, var(--ink));
+}
 .line .ref {
   position: absolute;
   left: -30px;

@@ -14,15 +14,15 @@ colors:
   stamp: "#5b3f8c"
 typography:
   label:
-    fontFamily: "'Crimson Pro', serif"
+    fontFamily: "'Old Standard TT', serif"
     fontSize: "17px"
   binomial:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Old Standard TT', serif"
     fontStyle: italic
     fontSize: "22px"
-    fontWeight: 600
+    fontWeight: 400
   accession:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Cutive Mono', monospace"
     fontSize: "12px"
 rounded:
   none: "0"
@@ -55,3 +55,7 @@ a barcode. A drawer list on the left shows the neighbouring sheets.
   date, leg. (owner), det. (steward). Real names always next to the Latin joke.
 - Determination slips are append-only, newest on top.
 - One stamp colour (violet), one specimen colour (green). No textures.
+
+## Type choice (December 2026)
+
+Old Standard TT for labels and binomials: the modern-style roman of 19th-century scientific books, the age of the herbarium sheet. Binomials in its italic, by botanical convention. Cutive Mono only for accession numbers, as if typed onto the label.

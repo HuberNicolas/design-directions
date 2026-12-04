@@ -11,8 +11,8 @@
   --lose: #b6372c;
   --back: #1f2a44;
 
-  --font-title: "Unbounded", sans-serif;
-  --font-card: "Inter Tight", system-ui, sans-serif;
-  --font-num: "Geist Mono", ui-monospace, monospace;
+  --font-title: "Saira Condensed", "Arial Narrow", sans-serif;
+  --font-card: "Saira Condensed", "Arial Narrow", sans-serif;
+  --font-num: "Saira Condensed", "Arial Narrow", sans-serif;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }

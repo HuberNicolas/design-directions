@@ -52,6 +52,7 @@ a {
 }
 #score {
   font: 600 15px var(--font-num);
+  font-variant-numeric: tabular-nums;
 }
 
 .table {
@@ -189,6 +190,7 @@ button.row:hover {
 }
 .val {
   font: 600 15px var(--font-num);
+  font-variant-numeric: tabular-nums;
 }
 .val small {
   font-size: 11px;

@@ -6,7 +6,7 @@ body {
   background: #e6eaee;
   color: var(--ink);
   font:
-    400 16px/1.5 "Source Sans 3",
+    400 16px/1.5 var(--font),
     system-ui,
     sans-serif;
 }
@@ -64,7 +64,7 @@ header p {
   display: grid;
   place-items: end center;
   padding-bottom: 18px;
-  font: 800 46px/1 "Source Sans 3";
+  font: 800 46px/1 var(--font);
 }
 .level h2 {
   margin: 0;
@@ -135,7 +135,7 @@ h3 {
   height: auto;
 }
 .rose text {
-  font: 700 12px "Source Sans 3";
+  font: 700 12px var(--font);
   fill: var(--ink);
 }
 .legend {

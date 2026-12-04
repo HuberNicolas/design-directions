@@ -14,7 +14,7 @@
   --ink-dim: #5d574b;
 
   --font-plate: "Overpass", system-ui, sans-serif;
-  --font-ui: "Source Sans 3", system-ui, sans-serif;
-  --font-slip: "Geist Mono", ui-monospace, monospace;
+  --font-ui: "Overpass", system-ui, sans-serif;
+  --font-slip: "Courier Prime", "Courier New", monospace;
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
 }

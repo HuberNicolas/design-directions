@@ -18,10 +18,10 @@ typography:
     fontFamily: "'Marcellus', serif"
     use: "cartouche, register headings, year numbers, major events"
   text:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Gentium Book Plus', serif"
     fontSize: "16px"
   numbers:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Gentium Book Plus', serif"
 components:
   cartouche:
     anatomy: "elongated oval with a tie bar at the end, double outline, name in Marcellus"
@@ -51,3 +51,7 @@ nilometer with the year's number. The palm ribs between the compartments count t
   red for setbacks, ochre for milestones. Text is always ink on limestone.
 - The nilometer scale is shared across all years, so drops are visible.
 - No real hieroglyphs as ornament; pictograms are authored and labelled.
+
+## Type choice (December 2026)
+
+Gentium Book Plus for all text and numbers (tabular figures): SIL's face for scholarly text with transliteration, the register of Egyptology publications. Marcellus stays for what is carved.

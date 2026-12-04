@@ -52,6 +52,7 @@ a {
 .sheet-no {
   font: 500 13px var(--font-num);
   color: var(--ink-dim);
+  font-variant-numeric: tabular-nums;
 }
 .label {
   margin: 0 0 8px;
@@ -126,8 +127,9 @@ a {
   outline-offset: -2px;
 }
 .cap {
-  font: 500 11px/1.2 var(--font-num);
+  font: 500 12px/1.2 var(--font-num);
   color: var(--ink-dim);
+  font-variant-numeric: tabular-nums;
 }
 .part-wrap {
   display: grid;
@@ -184,6 +186,7 @@ a {
   margin-top: 10px;
   font: 500 12px var(--font-num);
   color: var(--ink-dim);
+  font-variant-numeric: tabular-nums;
 }
 .presets {
   display: flex;
@@ -229,6 +232,7 @@ a {
 .explain code {
   font: 500 14px var(--font-num);
   color: var(--ink);
+  font-variant-numeric: tabular-nums;
 }
 .foot {
   margin-top: 32px;

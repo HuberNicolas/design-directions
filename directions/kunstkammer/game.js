@@ -599,7 +599,7 @@ function announce(text) {
 function finale() {
   $("#book").insertAdjacentHTML(
     "beforeend",
-    `<div class="finale"><h3>Die Sammlung ist vollständig.</h3><p>Alle neun Muster sind ersteigert. Der Vorhang kann aufgehen.</p></div>`,
+    `<div class="finale"><h3>Die Sammlung ist vollständig</h3><p>Alle neun Muster sind ersteigert. Der Vorhang kann aufgehen.</p></div>`,
   );
 }
 

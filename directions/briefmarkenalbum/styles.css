@@ -45,6 +45,7 @@ a {
   margin: 0;
   color: var(--text-dim);
   font: 500 14px var(--font-cat);
+  font-variant-numeric: tabular-nums;
 }
 
 /* The stockbook page */
@@ -152,6 +153,7 @@ a {
   color: var(--text-dim);
   font: 500 12px/1.3 var(--font-cat);
   text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 .gap span:nth-child(2) {
   font: italic 600 18px var(--font-title);
@@ -185,6 +187,7 @@ a {
   margin: 18px 0 0;
   font: 500 13px var(--font-cat);
   color: var(--ink-dim);
+  font-variant-numeric: tabular-nums;
 }
 #card h2 {
   margin: 2px 0 12px;

@@ -87,6 +87,10 @@ The 20 % that is the same everywhere, so the unique 80 % can focus on the idea:
 - **Tokens first.** Every colour, font, radius and easing is a CSS custom property in `tokens.css`.
 - **Self-hosted fonts.** Latin WOFF2 subsets in [`assets/fonts`](assets/fonts), all OFL-1.1, no
   third-party font CDN (keeps visitor IPs private, GDPR / revDSG friendly).
+- **Type from the world, not from a house style.** Each world chooses its faces from its own era,
+  documents and tools, and no two worlds share a pairing. Monospace only where the world really
+  prints in it (code, logs, a receipt printer, a typewriter); numbers elsewhere use the text face
+  with tabular figures. The reasons are in each DESIGN.md under "Type choice".
 - **Accessibility.** Semantic HTML, visible `:focus-visible` styles, colour never the only signal,
   text alternatives for drawings, body contrast ≥ 4.5:1.
 - **Motion.** At most one authored motion moment per page, always disabled under

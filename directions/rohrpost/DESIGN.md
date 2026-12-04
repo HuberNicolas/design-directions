@@ -23,10 +23,10 @@ typography:
     textTransform: uppercase
     letterSpacing: "0.08em"
   ui:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'Overpass', sans-serif"
     fontSize: "17px"
   slip:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'Courier Prime', monospace"
     fontSize: "14px"
     use: "only for typed slips, the typewriter is the real tool here"
 rounded:
@@ -54,5 +54,9 @@ back and drops a receipt into the basket.
 
 - Urgency is always shown as band colour _and_ the word "Dringend".
 - The network shows where a capsule is at every moment; the hint line says it in words.
-- Slips use the typewriter face; all controls use Source Sans 3.
+- Slips use the typewriter face (Courier Prime); plates and controls use Overpass.
 - Motion: capsule travel only, 1.5 s ease-in-out; reduced motion delivers instantly.
+
+## Type choice (December 2026)
+
+Overpass for plates and controls (enamel signage). Courier Prime only for typed slips: a real typewriter face.

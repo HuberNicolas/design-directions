@@ -14,16 +14,16 @@ colors:
   yarns: "indigo #22306e, madder #b2392b, saffron #d9a21b, flax #e8dcc0, moss #4f6b3a, charcoal #2b2b2b"
 typography:
   title:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'IBM Plex Sans', sans-serif"
     fontWeight: 800
     fontSize: "clamp(32px, 4vw, 52px)"
   label:
-    fontFamily: "'Source Sans 3', sans-serif"
+    fontFamily: "'IBM Plex Sans', sans-serif"
     fontWeight: 700
     fontSize: "13px"
     letterSpacing: "0.08em"
   numbers:
-    fontFamily: "'Geist Mono', monospace"
+    fontFamily: "'IBM Plex Sans', sans-serif"
     fontSize: "11px"
 rounded:
   none: "0"
@@ -53,3 +53,7 @@ the yarn colours.
 - Drawdown colour: a warp-up cell shows the warp colour, otherwise the weft colour.
 - The squared grid is the subject's own canvas (allowed); it never appears outside the draft.
 - One authored motion: the swatch cross-fades when the cloth changes (off under reduced motion).
+
+## Type choice (December 2026)
+
+IBM Plex Sans throughout, counts with tabular figures: the Jacquard loom's punched cards led to IBM's, so the loom gets IBM's face.

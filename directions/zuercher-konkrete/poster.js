@@ -66,8 +66,8 @@ export function poster({ name, number, rule = "raster", variant = 0, unit = "" }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="${title}: ${caption}">
 <rect width="600" height="800" fill="${PAPER}"/>
 ${body}
-<text x="40" y="660" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-weight="800" font-size="${title.length > 18 ? 40 : 52}" letter-spacing="-1.5" fill="${INK}">${title}</text>
-<text x="40" y="704" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-weight="500" font-size="22" fill="${INK}">${caption}</text>
+<text x="40" y="660" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="800" font-size="${title.length > 18 ? 40 : 52}" letter-spacing="-1.5" fill="${INK}">${title}</text>
+<text x="40" y="704" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="500" font-size="22" fill="${INK}">${caption}</text>
 <rect x="40" y="740" width="520" height="2" fill="${INK}"/>
 </svg>`;
 }

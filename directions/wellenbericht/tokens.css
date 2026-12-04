@@ -1,6 +1,6 @@
 /* Wellenbericht: design tokens. */
 :root {
-  --foam: #f6f3ec;
+  --foam: #f1f5f4;
   --sand: #eadfc6;
   --deep: #0d3b4a;
   --sea: #1f6f84;
@@ -12,9 +12,8 @@
   --fair: #c99712;
   --poor: #c4553b;
 
-  --font-verdict: "Unbounded", sans-serif;
-  --font-ui: "Figtree", system-ui, sans-serif;
-  --font-num: "Geist Mono", ui-monospace, monospace;
-  --r-card: 16px;
+  --font-verdict: "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+  --font-ui: "Sofia Sans", system-ui, sans-serif;
+  --font-num: "Sofia Sans", system-ui, sans-serif;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
