@@ -268,9 +268,41 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   Heimatthemen.
 - **Vorsicht:** Das Motiv ist generiert, keine Vorlage einer bestimmten Region.
 
+### 28 Bauhaus-Grundformen
+
+- **Herkunft:** Bauhaus Weimar; Wassily Kandinsky liess 1923 in einem Fragebogen den drei Grundformen je eine Farbe zuordnen.
+- **Warum ikonisch:** Gelbes Dreieck, rotes Quadrat, blauer Kreis: die Moderne als Fibel.
+- **Grammatik:** Dreieck gelb, Quadrat rot, Kreis blau; nur Grundformen, ganz, halbiert oder geviertelt; ein Raster mit Schwarz und Weiss als Grund.
+- **Einsatz:** Kategorien mit drei Arten, Ladebildschirme, Plakate, Muster für Lern- und Kinderthemen.
+- **Vorsicht:** Abgegriffen, wenn es nur Retro-Stimmung liefert. Generiert, kein bestimmtes Plakat.
+
+### 29 Konstruktivismus
+
+- **Herkunft:** Russische Avantgarde ab 1919; Plakate und Buchumschläge von El Lissitzky, Alexander Rodtschenko und anderen.
+- **Warum ikonisch:** Alles kippt auf eine steile Achse; Kreis und roter Keil wirken wie eine Bewegung.
+- **Grammatik:** Eine Hauptachse und ihre Senkrechte statt der Waagrechten; nur Rot, Schwarz und Papier; Kreis, Keil, Balken; die Schrift läuft mit der Achse.
+- **Einsatz:** Titelbilder, Ankündigungen, Kampagnenseiten, Kapitelanfänge.
+- **Vorsicht:** Die Form trägt politische Geschichte. Wörter hier neutral gewählt; keine echten Parolen oder Symbole einsetzen.
+
+### 30 Hommage an das Quadrat
+
+- **Herkunft:** Josef Albers, Serie ab 1950, über tausend Bilder.
+- **Warum ikonisch:** Drei oder vier Quadrate, nach unten gerückt: man sieht sofort, dass es um Farbe geht und um nichts sonst.
+- **Grammatik:** Quadrate ineinander, waagrecht zentriert; nach unten gerückt, oben drei Teile, seitlich zwei, unten einer; flache Farben einer Familie, ohne Linien.
+- **Einsatz:** Avatare und Platzhalter aus einer Farbe, Farbpaletten zeigen, Kacheln für Kategorien.
+- **Vorsicht:** Farben generiert, kein bestimmtes Bild. Die Proportion beibehalten, sonst wird es ein beliebiges Rahmenbild.
+
+### 31 Penrose-Parkett
+
+- **Herkunft:** Roger Penrose, 1974; die Form P3 aus zwei Rauten.
+- **Warum ikonisch:** Fünfzählige Sterne, die sich nie periodisch wiederholen: Ordnung ohne Wiederholung.
+- **Grammatik:** Zwei Rauten mit 72° und 36°; nie periodisch, aber überall fünfzählig; entsteht durch wiederholtes Teilen im Goldenen Schnitt.
+- **Einsatz:** Hintergründe für Mathematik- und Wissenschaftsthemen, Bodenmuster, generative Logos.
+- **Vorsicht:** Fein und dicht; als Hintergrund hinter Text nur mit wenig Kontrast.
+
 ## Politik
 
-### 28 Parlamentshalbrund
+### 32 Parlamentshalbrund
 
 - **Herkunft:** Darstellung der Sitzverteilung, angelehnt an die Sitzordnung im Plenarsaal.
 - **Warum ikonisch:** Ein Halbkreis aus Punkten heisst Wahlsonntag.
@@ -278,7 +310,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Zusammensetzung eines Gremiums, Abstimmungen in Vereinen, Anteile mit fester Gesamtzahl.
 - **Vorsicht:** Fraktionen, Farben und Sitze erfunden. Echte Parteifarben nur mit echten Daten verwenden; Reihenfolge links–rechts ist eine politische Aussage.
 
-### 29 Politspinne
+### 33 Politspinne
 
 - **Herkunft:** Netzdiagramm (Radar); in der Schweiz vertraut aus Online-Wahlhilfen.
 - **Warum ikonisch:** Ein unregelmässiges Achteck auf Ringen liest man sofort als Profil.
@@ -286,7 +318,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Vergleich von Profilen: Kompetenzen, Produkte, Teams.
 - **Vorsicht:** Achsen und Werte erfunden. Netzdiagramme verzerren Flächen; für genaue Vergleiche Balken bevorzugen.
 
-### 30 Abstimmungskarte
+### 34 Abstimmungskarte
 
 - **Herkunft:** Kachelkarte der 26 Kantone; das Ständemehr gilt seit der Bundesverfassung von 1848.
 - **Warum ikonisch:** Abstimmungssonntage werden in der Schweiz als Kantonsflickenteppich erzählt.
@@ -294,7 +326,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Regionale Resultate jeder Art, Umfragen, Verbreitung nach Kanton.
 - **Vorsicht:** Resultate erfunden. Kacheln zeigen Kantone gleich gross, was bei Bevölkerungsfragen täuschen kann.
 
-### 31 Westminster-Bänke
+### 35 Westminster-Bänke
 
 - **Herkunft:** Sitzordnung des britischen Unterhauses; viele Parlamente nach seinem Vorbild.
 - **Warum ikonisch:** Zwei Bänke, die sich gegenüberstehen: Regierung gegen Opposition statt
@@ -307,7 +339,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 
 ## Geschichte
 
-### 32 Portolankarte
+### 36 Portolankarte
 
 - **Herkunft:** Seekarten des Mittelmeers ab dem 13. Jahrhundert; die Carta Pisana um 1275 gilt als älteste erhaltene.
 - **Warum ikonisch:** Ein Netz aus feinen farbigen Linien über einer Küste: das Bild für Entdeckung und Navigation.
@@ -315,7 +347,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Orientierung in komplexen Themen, Projektkarten, Reisethemen.
 - **Vorsicht:** Küste und Ortsnamen erfunden.
 
-### 33 Histomap
+### 37 Histomap
 
 - **Herkunft:** John B. Sparks, 1931: 4000 Jahre Weltgeschichte als Ströme auf einem Blatt.
 - **Warum ikonisch:** Farbige Ströme, die sich verdrängen, zeigen Geschichte als Fluss statt als Liste.
@@ -323,7 +355,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Marktanteile über Zeit, Sprachen, Technologien, Themen in einem Archiv.
 - **Vorsicht:** Ströme und Namen erfunden. Das Original ist umstritten, weil „Macht“ nicht messbar ist; eigene Daten klar definieren.
 
-### 34 Quipu
+### 38 Quipu
 
 - **Herkunft:** Knotenschnüre der Inka, verwendet bis ins 16. Jahrhundert; die Zahlenschrift entschlüsselte L. Leland Locke 1912.
 - **Warum ikonisch:** Ein Bündel Schnüre als Datenbank: Rechnen ohne Schrift.
@@ -331,7 +363,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Datenvisualisierung mit Haptik, Hierarchien, Summen und Teile.
 - **Vorsicht:** Zahlen generiert, die Summe ist gerechnet. Kulturerbe der Anden, nicht als Dekor verwenden.
 
-### 35 Lochkarte
+### 39 Lochkarte
 
 - **Herkunft:** IBM-Karte mit 80 Spalten, 1928, Hollerith-Code.
 - **Warum ikonisch:** Die abgeschrägte Ecke und die Lochreihen sind Computer, bevor es Bildschirme
@@ -342,7 +374,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   stanzt jeden Text.
 - **Vorsicht:** Keine IBM-Marke oder Logos aufdrucken.
 
-### 36 Neumen auf vier Linien
+### 40 Neumen auf vier Linien
 
 - **Herkunft:** Quadratnotation des gregorianischen Chorals ab dem 12. Jahrhundert; das
   Liniensystem nach Guido von Arezzo.
@@ -355,7 +387,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Melodie und Silben sind erfunden und nicht singbar. Musikwissenschaftler lesen
   mit.
 
-### 37 Morsestreifen
+### 41 Morsestreifen
 
 - **Herkunft:** Samuel Morse und Alfred Vail, 1838; der Morseschreiber prägt Punkte und Striche
   in einen Papierstreifen.
@@ -366,7 +398,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Die Nachrichten werden echt codiert. Wer eigenen Text einsetzt, sollte ihn
   prüfen, bevor jemand ihn entziffert.
 
-### 38 Strichcode EAN-13
+### 42 Strichcode EAN-13
 
 - **Herkunft:** Universal Product Code 1973, europäische Erweiterung EAN 1976.
 - **Warum ikonisch:** Schwarze Striche über Ziffern stehen für Ware, Kasse und Logistik.
@@ -378,7 +410,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 
 ## Länder
 
-### 39 Wanderwegweiser
+### 43 Wanderwegweiser
 
 - **Herkunft:** Die gelbe Signalisation des Schweizer Wanderwegnetzes: Standort weiss mit Höhe,
   Ziele gelb mit Gehzeit, Bergwanderwege mit weiss-rot-weisser Spitze.
@@ -389,7 +421,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Breadcrumbs, Onboarding mit Zeitangabe, „Nächste Schritte“ am Seitenende.
 - **Vorsicht:** Ortsnamen und Zeiten sind erfunden. Nicht als echte Signalisation verwenden.
 
-### 40 Tartan
+### 44 Tartan
 
 - **Herkunft:** Schottische Weberei; Clan-Setts wurden ab dem frühen 19. Jahrhundert gesammelt, heute im Scottish Register of Tartans.
 - **Warum ikonisch:** Kariert ist nicht gleich Tartan: das gespiegelte Sett und die diagonale Köpermischung machen ihn unverwechselbar.
@@ -397,7 +429,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Muster aus Daten (eine Fadenzählung pro Projekt), Textilien, Verpackung.
 - **Vorsicht:** Fadenzählungen erfunden. Registrierte Tartans können geschützt sein.
 
-### 41 Signalflaggen
+### 45 Signalflaggen
 
 - **Herkunft:** Internationales Signalbuch, erstmals 1857; heutige Fassung von 1965.
 - **Warum ikonisch:** Bunte Quadrate in kräftigen Paaren lesen sich als Schiff, Hafen, Botschaft.
@@ -405,7 +437,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Namen und Initialen als Flaggen, Wimpelketten, Codes.
 - **Vorsicht:** Einzelflaggen haben auf See Bedeutungen (A: Taucher im Wasser), die Kombination ist daher keine harmlose Dekoration an Booten.
 
-### 42 Azulejo
+### 46 Azulejo
 
 - **Herkunft:** Portugiesische Wandfliesen; Musterfliesen (azulejos de padrão) ab dem 17. Jahrhundert.
 - **Warum ikonisch:** Blau auf Weiss, vierfach gedreht, über ganze Fassaden.
@@ -413,9 +445,141 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Muster aus einem Baustein, Hintergründe, Verpackung, Kacheln in Interfaces.
 - **Vorsicht:** Generiert; keine historischen Fliesen kopiert.
 
+### 47 Seigaiha
+
+- **Herkunft:** Japanisches Wellenmuster, bekannt seit der Heian-Zeit; der Name kommt von einem höfischen Tanz.
+- **Warum ikonisch:** Konzentrische Bögen in Reihen lesen sich als Meer, auch ganz ohne Farbe.
+- **Grammatik:** Jede Welle aus Kreisen mit gleicher Mitte; Reihen um eine halbe Welle versetzt, jede überdeckt die vorige; zwei Farben im Wechsel.
+- **Einsatz:** Hintergründe, Verpackung, Trenner, ruhige Flächen in Interfaces.
+- **Vorsicht:** Kulturell verankertes Muster; nicht als Japan-Kulisse für fremde Inhalte einsetzen.
+
+### 48 Scherenschnitt
+
+- **Herkunft:** Saanenland und Pays-d'Enhaut, ab dem frühen 19. Jahrhundert; bekannt durch Johann Jakob Hauswirth.
+- **Warum ikonisch:** Schwarzes, gespiegeltes Papier mit Kühen und Lebensbaum ist Schweizer Volkskunst auf einen Blick.
+- **Grammatik:** Einmal gefaltet, alles an der Mitte gespiegelt; Schwarz auf Weiss, jede Form hängt mit den anderen zusammen; Lebensbaum in der Mitte, Alpaufzug auf der Grundlinie.
+- **Einsatz:** Einladungen, Jubiläen, Titelbilder für Schweizer Themen, Plotter- und Laserschnitt.
+- **Vorsicht:** Generiert, keine Vorlage. Wer es wirklich schneiden will, prüft, dass alle Teile verbunden sind.
+
+### 49 Nordisches Kreuz
+
+- **Herkunft:** Der Dannebrog, belegt seit dem 14. Jahrhundert; Vorbild der Flaggen von Schweden, Norwegen, Finnland, Island und vieler Regionen.
+- **Warum ikonisch:** Das zum Mast verschobene Kreuz sagt Norden, egal in welchen Farben.
+- **Grammatik:** Kreuz zum Mast verschoben, vorne Quadrat, hinten länger (12 : 4 : 21); ein zweites, schmaleres Kreuz darf im ersten liegen; zwei oder drei Farben.
+- **Einsatz:** Teamflaggen, Vereine, Spielwelten, Kennzeichnung von Gruppen.
+- **Vorsicht:** Flaggen erfunden; die Farbfolgen bestehender Landes- und Regionalflaggen sind ausgeschlossen, auch vertauscht. Vor Gebrauch trotzdem prüfen.
+
+### 50 Wappen
+
+- **Herkunft:** Europäische Heraldik ab dem 12. Jahrhundert; in der Schweiz trägt jede Gemeinde ein Wappen.
+- **Warum ikonisch:** Ein Schild mit klaren Feldern und einem Zeichen erkennt man als Herkunft und Zugehörigkeit.
+- **Grammatik:** Metall nie auf Metall, Farbe nie auf Farbe; ein Heroldsbild teilt das Feld, ein gemeines Bild liegt darauf; die Blasonierung beschreibt das Wappen vollständig.
+- **Einsatz:** Abzeichen, Teamzeichen, Spielwelten, Kennzeichen für Projekte; die Blasonierung als Text-zu-Bild-Spielerei.
+- **Vorsicht:** Wappen erfunden; Übereinstimmung mit echten Gemeinde- oder Familienwappen ist Zufall. Wappen können geschützt sein.
+
+### 51 Kente
+
+- **Herkunft:** Asante und Ewe in Ghana und Togo; Streifenweberei seit dem 17. Jahrhundert belegt.
+- **Warum ikonisch:** Schmale, bunte Streifen mit Blöcken im Schachbrett sind weltweit als Kente bekannt.
+- **Grammatik:** Schmale Streifen, Kante an Kante vernäht; längsgestreifte Abschnitte wechseln mit quer gewebten Blöcken; Nachbarstreifen versetzt.
+- **Einsatz:** Muster für Textil- und Kulturthemen, Kacheln, Bordüren.
+- **Vorsicht:** Kulturerbe mit benannten Mustern und Bedeutungen; hier nur die Bauweise, kein benanntes Muster. Nicht als exotische Dekoration einsetzen.
+
+## Bücher und Druck
+
+### 52 Satzspiegel
+
+- **Herkunft:** Villard de Honnecourt, um 1230; Jan Tschichold rekonstruierte 1953 den Kanon mittelalterlicher Handschriften, J. A. van de Graaf fand dieselbe Konstruktion.
+- **Warum ikonisch:** Eine Doppelseite mit roten Diagonalen ist das Bild für Buchgestaltung schlechthin.
+- **Grammatik:** Seite und Satzspiegel 2 : 3; Ränder innen, oben, aussen, unten wie 2 : 3 : 4 : 6; gefunden mit Diagonalen, ohne Massstab.
+- **Einsatz:** Layoutraster für Lesetexte, Erklärseiten zu Typografie, Druckvorlagen.
+- **Vorsicht:** Die Konstruktion ist echt. Sie gilt für das Seitenverhältnis 2 : 3; auf anderen Formaten ändern sich die Ränder.
+
+### 53 Marmorpapier
+
+- **Herkunft:** Ebru aus dem Osmanischen Reich, ab dem 15. Jahrhundert; in Europa ab dem 17. Jahrhundert als Vorsatzpapier in Büchern. Mathematisch beschrieben von Aubrey Jaffer und Shufang Lu, 2012.
+- **Warum ikonisch:** Farbadern, die sich zu Herzen und Federn verziehen, gehören zu alten Büchern.
+- **Grammatik:** Jeder neue Tropfen schiebt alle älteren Farben weg; Stift und Kamm verziehen die Farbe, sie reisst nie; drei Bogenarten: Stein, Gel-Git, Kamm.
+- **Einsatz:** Vorsatz- und Titelbilder, Hintergründe für Literatur- und Archivthemen, Unikate aus einem Seed.
+- **Vorsicht:** Gross als SVG (über 100 KB). Für Hintergründe besser einmal als Bild speichern.
+
+### 54 Buchrücken
+
+- **Herkunft:** Bibliotheken und Verlagseinbände seit dem 19. Jahrhundert.
+- **Warum ikonisch:** Ein Regal voller Rücken heisst Wissen, Sammlung, Geschichte.
+- **Grammatik:** Höhe nach Format: Oktav, Quart, Folio; Reihen in gleichem Leinen mit Bandnummer; Rückentitel von unten nach oben, wie im deutschen Sprachraum üblich (englisch von oben nach unten).
+- **Einsatz:** Leselisten, Bibliotheken, Archive, Navigation durch Kapitel oder Bände.
+- **Vorsicht:** Titel erfunden. Die Leserichtung ist eine Konvention; bei englischen Titeln umdrehen.
+
+### 55 Halbtonraster
+
+- **Herkunft:** Autotypie, Georg Meisenbach, 1882; Vierfarbendruck ab etwa 1900.
+- **Warum ikonisch:** Bunte Punkte in Rosetten zeigen, dass ein Bild gedruckt ist.
+- **Grammatik:** Tonwert gleich Punktfläche; jede Farbe ihr eigener Winkel, C 15°, M 75°, Y 0°, K 45°; aus der Nähe Rosetten, aus der Ferne Farbe.
+- **Einsatz:** Druck- und Medienthemen, Comic-Anmutung, Bildbehandlung für eigene Motive.
+- **Vorsicht:** Mischt mit mix-blend-mode; ältere SVG-Programme zeigen die Farben deckend. Gross als SVG.
+
+### 56 Katalogkarte
+
+- **Herkunft:** Zettelkatalog; Kartenformat nach Melvil Dewey, 1876; gedruckte Karten der Library of Congress ab 1901.
+- **Warum ikonisch:** Getippte Karte mit Loch unten: das Bild für Suchen und Ordnen vor dem Computer.
+- **Grammatik:** Format 7,5 × 12,5 cm, Loch unten in der Mitte; Signatur oben links, Haupteintrag unter dem Autor; Kollation und Schlagwörter am Schluss.
+- **Einsatz:** Detailansicht in Sammlungen, Notiz- und Wissensapps, Literaturverzeichnisse.
+- **Vorsicht:** Bücher und Personen erfunden. Die Notation folgt den Regeln, ist aber vereinfacht.
+
+## Technik
+
+### 57 QR-Code
+
+- **Herkunft:** Masahiro Hara, Denso Wave, 1994; genormt als ISO/IEC 18004.
+- **Warum ikonisch:** Drei Quadrate in den Ecken und ein Pixelfeld bedeuten: mit dem Telefon lesen.
+- **Grammatik:** Drei Suchmuster, Taktlinien und ein Ausrichtungsmuster; Reed-Solomon-Korrektur über GF(256); eine Maske bricht grosse Flächen auf.
+- **Einsatz:** Tickets, Visitenkarten, Plakate, Brücke vom Papier ins Netz. `draw({ text })` codiert bis 26 Bytes (Version 2, Stufe L).
+- **Vorsicht:** Der Code ist echt und scannbar. Formatbits gegen die Normtabelle und Reed-Solomon-Syndrome geprüft; vor dem Druck mit einem Telefon testen. „QR Code“ ist eine Marke von Denso Wave.
+
+### 58 Leiterplatte
+
+- **Herkunft:** Paul Eisler, 1936; Grossserie ab den 1950er-Jahren.
+- **Warum ikonisch:** Grüne Platte, goldene Lötaugen, Bahnen in 45°: Elektronik, ohne dass man ein Bauteil kennt.
+- **Grammatik:** Leiterbahnen nur in 0°, 45° und 90°; zwei Netze berühren sich nie; Bestückungsdruck weiss mit Umriss, Kerbe und Bezeichner.
+- **Einsatz:** Hintergründe für Technikthemen, Abhängigkeiten zeigen, Ladeanimationen entlang einer Bahn.
+- **Vorsicht:** Die Netze sind zufällig verbunden, keine funktionierende Schaltung. Fachleute sehen das an den Bauteilen.
+
+### 59 Wafer-Karte
+
+- **Herkunft:** Halbleiterfertigung; Wafer-Tests mit Kartierung der Chips seit den 1960er-Jahren.
+- **Warum ikonisch:** Ein Kreis voller kleiner Rechtecke in Grün und Rot ist das Bild für Chipfertigung.
+- **Grammatik:** Nur ganze Chips innerhalb des Randausschlusses; die Kerbe zeigt die Kristallrichtung; Fehler kommen in Mustern: Rand, Kratzer, Haufen.
+- **Einsatz:** Testergebnisse, Qualität über viele Einheiten, Ausfälle in einer Flotte.
+- **Vorsicht:** Messwerte erfunden. Echte Wafer-Karten sind Betriebsgeheimnis.
+
+### 60 Zeitdiagramm
+
+- **Herkunft:** Datenblätter der Digitaltechnik; die SPI-Schnittstelle von Motorola, Mitte der 1980er-Jahre.
+- **Warum ikonisch:** Rechteckwellen untereinander, ein Sechseckband für den Bus: so sieht Hardware-Kommunikation aus.
+- **Grammatik:** Zeit läuft nach rechts, alle Signale an einem Takt; Busse als Sechseckband, jede Kreuzung ist ein Wechsel; gestrichelte Linien markieren die Abtastflanke.
+- **Einsatz:** Abläufe zwischen Diensten, Protokolle erklären, Zeitpläne mit parallelen Spuren.
+- **Vorsicht:** Die Übertragung ist korrekt für SPI-Modus 0, die Bytes sind zufällig.
+
+### 61 Schaltplan
+
+- **Herkunft:** Symbole nach IEC 60617; der astabile Multivibrator nach Henri Abraham und Eugène Bloch, 1919.
+- **Warum ikonisch:** Der Blinker mit zwei Transistoren ist die erste Schaltung vieler Bastler.
+- **Grammatik:** Nur waagrechte und senkrechte Leitungen; Verbindung als Punkt, Kreuzung ohne Punkt; genormte Symbole, Widerstand als Rechteck.
+- **Einsatz:** Erklärseiten zu Elektronik, Architekturdiagramme mit Bauteil-Metapher, Bastelanleitungen.
+- **Vorsicht:** Die Schaltung funktioniert (f ≈ 1,5 Hz). Die Symbole sind IEC; in amerikanischen Plänen ist der Widerstand eine Zickzacklinie.
+
+### 62 Testbild
+
+- **Herkunft:** Fernseh-Testbilder ab den 1950er-Jahren; Farbbalken nach EBU.
+- **Warum ikonisch:** Kreis, Gitter und Farbbalken heissen Sendeschluss.
+- **Grammatik:** Der Kreis zeigt die Geometrie; Gitter für Konvergenz, Graustufen für Helligkeit, Balken für Farbe; Strichgruppen steigender Frequenz zeigen die Auflösung.
+- **Einsatz:** Leere Zustände, Fehlerseiten, Wartungsseiten, Kalibrierung.
+- **Vorsicht:** Eigene Komposition; Testbilder bestimmter Sender sind Werke und hier nicht nachgebaut.
+
 ## Zahlen zeigen
 
-### 43 Flussband
+### 63 Flussband
 
 - **Herkunft:** Charles Joseph Minard, Karte des Russlandfeldzugs, 1869.
 - **Warum ikonisch:** Ein Band, das schmaler wird, erzählt Verlust ohne ein Wort.
@@ -424,7 +588,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Datenpipelines, Bewerbungstrichter, Budgetfluss.
 - **Vorsicht:** Zahlen erfunden. Bei echten Daten die Breite exakt halten, sonst lügt die Form.
 
-### 44 Polardiagramm
+### 64 Polardiagramm
 
 - **Herkunft:** Florence Nightingale, 1858.
 - **Warum ikonisch:** Ein Kreis aus Monatsflächen; eine der ersten Grafiken, die Politik verändert
@@ -434,7 +598,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Jahreszyklen, Saisonalität, Arbeitszeit über das Jahr.
 - **Vorsicht:** Werte erfunden. Wer den Radius statt der Fläche skaliert, übertreibt.
 
-### 45 Isotype
+### 65 Isotype
 
 - **Herkunft:** Otto Neurath und Gerd Arntz, Wien ab 1925.
 - **Warum ikonisch:** Reihen gleicher Figuren, die zählbar sind. Der Ursprung aller Piktogramme.
@@ -442,7 +606,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Statistiken für alle, Jahresberichte, Erklärseiten.
 - **Vorsicht:** Werte erfunden. Die Figur ist eine eigene Silhouette, nicht von Arntz übernommen.
 
-### 46 Kammlinien
+### 66 Kammlinien
 
 - **Herkunft:** Gestapelte Messungen eines Radiopulsars in einer Dissertation von 1970; heute als
   Ridgeline-Plot bekannt.
@@ -454,7 +618,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   ist sie hell, mit wanderndem Gipfel und eigenen Daten gezeichnet, um nicht an das Cover zu
   erinnern.
 
-### 47 Wärmestreifen
+### 67 Wärmestreifen
 
 - **Herkunft:** Ed Hawkins, University of Reading, 2018.
 - **Warum ikonisch:** Ein Band von Blau nach Rot, ohne Zahl und ohne Achse, versteht man weltweit.
@@ -464,7 +628,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Die Reihe ist erfunden. Die Form ist mit dem Klimawandel verbunden; mit anderen
   Daten das Thema klar benennen, sonst liest man Temperatur.
 
-### 48 Bevölkerungspyramide
+### 68 Bevölkerungspyramide
 
 - **Herkunft:** Francis Amasa Walker, Statistischer Atlas der USA, 1874.
 - **Warum ikonisch:** Die Silhouette verrät die Gesellschaft: Pyramide jung, Glocke stabil, Urne
@@ -477,4 +641,4 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 
 ## Weitere Kandidaten
 
-Noch nicht gezeichnet, aber ebenso ikonisch: Schnittmusterbogen, Schaltplan, Kompassrose, Scherenschnitt.
+Noch nicht gezeichnet, aber ebenso ikonisch: Schnittmusterbogen, Kompassrose, Strickmuster, Schreibmaschinentastatur, Lochstreifen, Siebensegmentanzeige.

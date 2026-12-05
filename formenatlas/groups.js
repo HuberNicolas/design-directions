@@ -47,6 +47,26 @@ import * as morsestreifen from "./formen/morsestreifen.js";
 import * as ean13 from "./formen/ean13.js";
 import * as waermestreifen from "./formen/waermestreifen.js";
 import * as pyramide from "./formen/pyramide.js";
+import * as bauhaus from "./formen/bauhaus.js";
+import * as konstruktivismus from "./formen/konstruktivismus.js";
+import * as albers from "./formen/albers.js";
+import * as penrose from "./formen/penrose.js";
+import * as seigaiha from "./formen/seigaiha.js";
+import * as scherenschnitt from "./formen/scherenschnitt.js";
+import * as nordkreuz from "./formen/nordkreuz.js";
+import * as wappen from "./formen/wappen.js";
+import * as kente from "./formen/kente.js";
+import * as satzspiegel from "./formen/satzspiegel.js";
+import * as marmorpapier from "./formen/marmorpapier.js";
+import * as buecherregal from "./formen/buecherregal.js";
+import * as halbton from "./formen/halbton.js";
+import * as katalogkarte from "./formen/katalogkarte.js";
+import * as qrcode from "./formen/qrcode.js";
+import * as leiterplatte from "./formen/leiterplatte.js";
+import * as wafer from "./formen/wafer.js";
+import * as zeitdiagramm from "./formen/zeitdiagramm.js";
+import * as schaltplan from "./formen/schaltplan.js";
+import * as testbild from "./formen/testbild.js";
 
 export const GROUPS = [
   ["Netze und Wege", [metrolinien, taktknoten, gleisbild, etappenprofil]],
@@ -69,9 +89,17 @@ export const GROUPS = [
     "Natur",
     [jahresringe, phyllotaxis, schneeflocke, blitz, isobaren, sternkarte, gezeiten, giraffe],
   ],
-  ["Kunst", [destijl, opart, achtstern, truchet, kreuzstich]],
+  [
+    "Kunst",
+    [destijl, opart, achtstern, truchet, kreuzstich, bauhaus, konstruktivismus, albers, penrose],
+  ],
   ["Politik", [parlament, spinne, kantonskarte, westminster]],
   ["Geschichte", [portolan, histomap, quipu, lochkarte, neumen, morsestreifen, ean13]],
-  ["Länder", [wegweiser, tartan, signalflaggen, azulejo]],
+  [
+    "Länder",
+    [wegweiser, tartan, signalflaggen, azulejo, seigaiha, scherenschnitt, nordkreuz, wappen, kente],
+  ],
+  ["Bücher und Druck", [satzspiegel, marmorpapier, buecherregal, halbton, katalogkarte]],
+  ["Technik", [qrcode, leiterplatte, wafer, zeitdiagramm, schaltplan, testbild]],
   ["Zahlen zeigen", [flussband, nightingale, isotype, kammlinien, waermestreifen, pyramide]],
 ];

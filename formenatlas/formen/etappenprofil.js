@@ -94,6 +94,6 @@ export function draw({ seed = 3 } = {}) {
     <text x="${X1}" y="${Y0 + 30}" text-anchor="end" font-family="Source Sans 3, sans-serif" font-size="10" fill="#55524b">km</text>
     <g font-family="Source Sans 3, sans-serif" font-size="10" fill="#1d1d1b">${STEPS.map(
       ([, c], i) =>
-        `<rect x="${X0 + i * 52}" y="${Y0 + 24}" width="10" height="8" fill="${c}"/><text x="${X0 + 14 + i * 52}" y="${Y0 + 32}">${["< 3 %", "3–6 %", "6–9 %", "≥ 9 %"][i]}</text>`,
+        `<rect x="${X0 + i * 52}" y="${Y0 + 24}" width="10" height="8" fill="${c}"/><text x="${X0 + 14 + i * 52}" y="${Y0 + 32}">${["&lt; 3 %", "3–6 %", "6–9 %", "≥ 9 %"][i]}</text>`,
     ).join("")}</g></svg>`;
 }
