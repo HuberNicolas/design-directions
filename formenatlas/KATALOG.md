@@ -577,9 +577,173 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Leere Zustände, Fehlerseiten, Wartungsseiten, Kalibrierung.
 - **Vorsicht:** Eigene Komposition; Testbilder bestimmter Sender sind Werke und hier nicht nachgebaut.
 
+## Mathematik
+
+### 63 Lorenz-Attraktor
+
+- **Herkunft:** Edward N. Lorenz, ein vereinfachtes Wettermodell, 1963. Daraus stammt der Schmetterlingseffekt.
+- **Warum ikonisch:** Zwei Flügel aus einer einzigen Linie stehen für Chaos: streng berechnet und trotzdem nicht vorhersagbar.
+- **Grammatik:** Drei Gleichungen mit σ = 10, ρ = 28, β = 8/3. Die Bahn umkreist zwei Fixpunkte und schneidet sich nie. Zwei Starts mit 0,0001 Abstand laufen erst gemeinsam und trennen sich dann.
+- **Einsatz:** Unsicherheit und Prognosen, Empfindlichkeit von Systemen, Titelbild für Komplexität.
+- **Vorsicht:** Die Gleichungen sind echt, der Start ist erfunden. Der Schmetterling ist ein Bild für Empfindlichkeit, kein Beweis für ein bestimmtes Wetter.
+
+### 64 Mandelbrot-Menge
+
+- **Herkunft:** Benoît Mandelbrot, 1980. Erste Bilder von Robert Brooks und Peter Matelski, 1978.
+- **Warum ikonisch:** Das Apfelmännchen ist das Fraktal schlechthin: eine Zeile Formel, unendlich viel Rand.
+- **Grammatik:** z → z² + c ab z = 0. Schwarz bleibt beschränkt, die Bänder sind Höhenlinien der Fluchtgeschwindigkeit. Am Rand wiederholt sich die Figur in kleineren Kopien.
+- **Einsatz:** Selbstähnlichkeit, Komplexität aus einfachen Regeln, Titel für Mathematik und Code.
+- **Vorsicht:** Das Raster ist grob, damit die Datei klein bleibt. Feine Fäden am Rand fehlen. Für Nahaufnahmen braucht es eine Pixel-Grafik.
+
+### 65 Byrnes Euklid
+
+- **Herkunft:** Oliver Byrne, The First Six Books of the Elements of Euclid, London 1847. Euklids Beweise mit Farben statt Buchstaben.
+- **Warum ikonisch:** Rote, gelbe und blaue Flächen mit schwarzen Linien. Das Buch sieht aus wie De Stijl, siebzig Jahre zu früh.
+- **Grammatik:** Nur Rot, Gelb, Blau und Schwarz. Gleiche Flächen tragen die gleiche Farbe. Die Gleichung steht als kleine Figuren daneben. Hier Buch I, Satz 47: der Satz des Pythagoras.
+- **Einsatz:** Erklärgrafiken ohne Legende, Lernmaterial, Beweise in Präsentationen.
+- **Vorsicht:** Die Farben tragen den Beweis. Wer sie dekorativ vertauscht, zerstört die Aussage.
+
+### 66 Hutkachel
+
+- **Herkunft:** David Smith, Joseph Myers, Craig Kaplan und Chaim Goodman-Strauss, 2023: die erste einzelne Kachel, die die Ebene nur aperiodisch füllt.
+- **Warum ikonisch:** Eine Form, die aussieht wie ein Hemd oder ein Hut, löst ein Problem, das sechzig Jahre offen war.
+- **Grammatik:** Acht Drachenvierecke eines Sechseckgitters bilden die Kachel. Sie füllt die Fläche lückenlos und wiederholt sich nie. Die gespiegelten Kacheln (dunkel) sind selten und stehen allein. Gebaut mit der Substitution der Metakacheln H, T, P und F.
+- **Einsatz:** Muster, die nie langweilig werden: Hintergründe, Böden, Verpackung, Titel für Forschung.
+- **Vorsicht:** Ein Ausschnitt beweist nichts. Aperiodisch ist erst die unendliche Fläche.
+
+### 67 Sierpinski-Dreieck
+
+- **Herkunft:** Wacław Sierpiński, 1915. Als Muster schon in den Cosmati-Böden des 13. Jahrhunderts.
+- **Warum ikonisch:** Das Dreieck aus Dreiecken ist das Schulbeispiel für Selbstähnlichkeit.
+- **Grammatik:** Aus jedem Dreieck wird die Mitte entfernt. Jedes Teil ist das Ganze im halben Massstab. Die ungeraden Zahlen im Pascalschen Dreieck ergeben dieselbe Figur; hier sind es 64 Zeilen.
+- **Einsatz:** Rekursion erklären, Logos, Muster, Ladeanzeigen.
+- **Vorsicht:** Ab der sechsten Stufe sieht man keinen Unterschied mehr. Tiefer lohnt sich nur in Grossformat.
+
+### 68 Hilbert-Kurve
+
+- **Herkunft:** David Hilbert, 1891, nach Giuseppe Peano, 1890.
+- **Warum ikonisch:** Ein Labyrinth ohne Verzweigung: eine einzige Linie füllt ein Quadrat.
+- **Grammatik:** Die Linie besucht jedes Feld genau einmal. Jede Stufe setzt vier gedrehte Kopien der vorigen zusammen. Was auf der Linie nah ist, liegt auch im Quadrat nah.
+- **Einsatz:** Ordnung in Daten (Geohash, Datenbank-Indizes), Fortschritt als Linie, Muster.
+- **Vorsicht:** Die Umkehrung gilt nicht: Nachbarn im Quadrat können auf der Linie weit auseinander liegen.
+
+### 69 Ulam-Spirale
+
+- **Herkunft:** Stanisław Ulam, 1963, auf einem Notizblatt während eines langweiligen Vortrags.
+- **Warum ikonisch:** Die Primzahlen sollen zufällig verteilt sein, und doch zeigen sich Diagonalen.
+- **Grammatik:** Die Zahlen laufen in einer eckigen Spirale nach aussen. Nur Primzahlen werden markiert. Diagonalen sind quadratische Polynome; ab Start 41 ist die Hauptdiagonale Eulers n² + n + 41.
+- **Einsatz:** Muster in Daten, Mathematik zum Anfassen, Hintergründe.
+- **Vorsicht:** Das Auge findet auch in Zufallspunkten Linien. Die rote Hervorhebung zeigt nur Läufe von vier und mehr.
+
+### 70 Feigenbaum-Diagramm
+
+- **Herkunft:** Robert May, 1976 (Populationsbiologie); Mitchell Feigenbaum, 1978 (die Konstante δ).
+- **Warum ikonisch:** Ein Ast wird zu zwei, zu vier, zu acht, dann zu Rauschen. Das ist der Weg ins Chaos als Bild.
+- **Grammatik:** Waagrecht der Parameter r, senkrecht die Werte, die bleiben. Die Verdopplungen kommen immer schneller, im Verhältnis 4,669. Im Chaos öffnen sich Fenster, das grösste mit Periode drei.
+- **Einsatz:** Kipppunkte, Wachstum mit Grenze, Systeme, die instabil werden.
+- **Vorsicht:** Die logistische Gleichung ist ein Modell. Echte Populationen folgen ihr selten so sauber.
+
+### 71 Galtonbrett
+
+- **Herkunft:** Francis Galton, 1873; beschrieben in Natural Inheritance, 1889.
+- **Warum ikonisch:** Kugeln, Nägel und Fächer machen aus Zufall eine Glockenkurve, sichtbar und mechanisch.
+- **Grammatik:** An jedem Stift halb links, halb rechts. Viele kleine Zufälle addieren sich zur Binomialverteilung, nahe an der Normalverteilung (gestrichelt). Eine Kugel ist mit ihrem Weg markiert.
+- **Einsatz:** Statistik erklären, Streuung und Risiko, Ergebnisse vieler Versuche.
+- **Vorsicht:** Die Glockenkurve entsteht aus unabhängigen, gleich grossen Einflüssen. Wo das nicht stimmt, ist die Verteilung schief.
+
+### 72 Voronoi-Diagramm
+
+- **Herkunft:** Georgi Woronoi, 1908; als Werkzeug schon bei John Snow, Cholerakarte, London 1854.
+- **Warum ikonisch:** Die Zellen sehen aus wie Giraffenfell, Libellenflügel oder getrockneter Schlamm. Die Natur teilt Raum oft so.
+- **Grammatik:** Jeder Ort gehört zum nächsten Zentrum. Zellgrenzen sind Mittelsenkrechten. Die Nachbarn verbunden ergeben die Delaunay-Triangulation; der Kreis um eine Zellecke enthält kein weiteres Zentrum.
+- **Einsatz:** Einzugsgebiete, nächster Standort, Karten, organische Muster.
+- **Vorsicht:** Die Punkte sind zufällig und einmal entspannt. Für echte Einzugsgebiete zählt oft die Reisezeit, nicht die Luftlinie.
+
+## Physik und Chemie
+
+### 73 Chladni-Figur
+
+- **Herkunft:** Ernst Florens Friedrich Chladni, Entdeckungen über die Theorie des Klanges, 1787.
+- **Warum ikonisch:** Sand auf einer gestrichenen Platte ordnet sich zu Mustern. Man sieht Klang.
+- **Grammatik:** Der Sand liegt auf den Knotenlinien, wo die Platte ruht. Jede Tonhöhe hat eine eigene Figur. Gerechnet nach Ritz: cos(nπx) cos(mπy) ± cos(mπx) cos(nπy) = 0.
+- **Einsatz:** Sound und Musik, Schwingung, Ordnung aus Energie, Plattencover.
+- **Vorsicht:** Die Formel nähert eine freie Platte. Echte Platten zeigen leicht verzogene Linien.
+
+### 74 Bohrsches Atommodell
+
+- **Herkunft:** Niels Bohr, 1913, nach dem Kernmodell von Ernest Rutherford, 1911.
+- **Warum ikonisch:** Kern mit Bahnen ist das Zeichen für Atom, Energie und Wissenschaft überhaupt.
+- **Grammatik:** Kern in der Mitte, Elektronen auf Kreisen. Jede Schale fasst höchstens 2n² Elektronen; die Besetzung folgt der echten Konfiguration. Protonen und Neutronen nach dem häufigsten Isotop.
+- **Einsatz:** Chemie und Physik erklären, Elementkarten, Lernspiele.
+- **Vorsicht:** Das Modell ist überholt, die Elektronen bewegen sich nicht auf Bahnen (siehe Orbitale). Der Kern ist in Wahrheit hunderttausendmal kleiner.
+
+### 75 Feldlinien
+
+- **Herkunft:** Michael Faraday, Kraftlinien, 1830er-Jahre. Eisenfeilspäne um Magnete schon bei Petrus Peregrinus, 1269.
+- **Warum ikonisch:** Bögen von Plus nach Minus machen eine unsichtbare Kraft sichtbar.
+- **Grammatik:** Linien beginnen an Plus und enden an Minus, ihre Zahl ist proportional zur Ladung. Dichte zeigt Stärke. Feldlinien kreuzen sich nie und stehen senkrecht auf den Äquipotentiallinien (gestrichelt).
+- **Einsatz:** Anziehung und Abstossung, Einfluss, Spannungsfelder in Teams oder Märkten.
+- **Vorsicht:** Ein ebener Schnitt durch ein räumliches Feld. Die Liniendichte stimmt in der Ebene nur ungefähr.
+
+### 76 Doppelspalt
+
+- **Herkunft:** Thomas Young, 1801. Mit einzelnen Elektronen Akira Tonomura, 1989.
+- **Warum ikonisch:** Streifen aus zwei Spalten sind der Beweis, dass Licht eine Welle ist, und das Rätsel der Quantenphysik.
+- **Grammatik:** Zwei Kreiswellen überlagern sich. Hell, wo der Wegunterschied ein Vielfaches der Wellenlänge ist. Längere Wellen geben breitere Streifen. Das Muster ist aus der gezeichneten Geometrie gerechnet.
+- **Einsatz:** Überlagerung, Interferenz von Ideen, Quantenthemen.
+- **Vorsicht:** Der Massstab ist frei: Die Wellenlänge ist im Bild riesig, damit man die Wellen sieht.
+
+### 77 Raumzeit-Trichter
+
+- **Herkunft:** Albert Einstein, allgemeine Relativitätstheorie, 1915. Das Gummituch als Bild seit den 1960er-Jahren.
+- **Warum ikonisch:** Ein Gitter mit einer Kugel in der Delle ist das Bild für Schwerkraft als Geometrie.
+- **Grammatik:** Ein regelmässiges Gitter, von der Masse eingedellt. Je tiefer der Trichter, desto stärker die Schwerkraft. Ein Planet zieht seine eigene kleine Delle mit.
+- **Einsatz:** Einfluss und Anziehung, Plattformen, die alles anziehen, Physik erklären.
+- **Vorsicht:** Ein Bild, keine Rechnung. Die Metapher erklärt Schwerkraft mit Schwerkraft und lässt die Zeit weg.
+
+### 78 Orbitale
+
+- **Herkunft:** Erwin Schrödinger, 1926. Die Bilder nach Linus Pauling und den Chemiebüchern seither.
+- **Warum ikonisch:** Kugel, Hantel und Kleeblatt erkennt jeder, der einmal Chemie hatte.
+- **Grammatik:** Die Form zeigt den Winkelanteil |Y|, nicht eine Bahn. Zwei Farben für das Vorzeichen. Knotenebenen (gestrichelt) trennen die Lappen; 3d z² hat statt Ebenen zwei Kegel.
+- **Einsatz:** Chemie und Physik, Symbole für Zustände, Lernmaterial.
+- **Vorsicht:** Es ist ein ebener Schnitt durch eine räumliche Form. Die Grösse ist nicht massstäblich zwischen den Schalen.
+
+### 79 Minkowski-Diagramm
+
+- **Herkunft:** Hermann Minkowski, Vortrag «Raum und Zeit», Köln 1908.
+- **Warum ikonisch:** Der Lichtkegel teilt die Welt in Zukunft, Vergangenheit und ein Anderswo.
+- **Grammatik:** Zeit nach oben, Raum zur Seite, Licht unter 45°. Was ausserhalb des Kegels liegt, ist weder früher noch später. Bewegte Achsen kippen zur Lichtlinie hin; die Hyperbeln markieren für alle dieselbe Einheit.
+- **Einsatz:** Ursache und Wirkung, Reichweite von Entscheidungen, Physik erklären.
+- **Vorsicht:** Die Bahn des Teilchens bleibt steiler als 45°. Wer sie flacher zeichnet, lässt etwas schneller als Licht fliegen.
+
+### 80 Keplerbahn
+
+- **Herkunft:** Johannes Kepler, Astronomia nova, 1609.
+- **Warum ikonisch:** Ellipse, Sonne im Brennpunkt und zwei gleiche Flächen: die Himmelsmechanik in einem Bild.
+- **Grammatik:** Die Sonne steht in einem Brennpunkt, nicht in der Mitte. Gleiche Zeiten, gleiche Flächen. Die Punkte sind gleiche Zeitschritte aus der Kepler-Gleichung: nah an der Sonne weit auseinander, fern dicht.
+- **Einsatz:** Zyklen mit schnellen und langsamen Phasen, Raumfahrt, Physik erklären.
+- **Vorsicht:** Die Exzentrizität ist übertrieben. Die Erdbahn (e = 0,017) sieht aus wie ein Kreis.
+
+### 81 Schatten eines Schwarzen Lochs
+
+- **Herkunft:** Event Horizon Telescope, Bild von M87*, veröffentlicht 2019. Die Grösse des Schattens berechnete James Bardeen schon 1973.
+- **Warum ikonisch:** Ein glühender Ring um ein schwarzes Loch in der Mitte: das erste Foto von etwas, das kein Licht entlässt.
+- **Grammatik:** Dunkler Schatten in einem hellen Ring. Eine Seite ist heller, weil dort das Gas auf uns zu fliegt. Der Schatten ist gut zweieinhalbmal so gross wie der Horizont.
+- **Einsatz:** Das Unbekannte, Grenzen des Wissens, Astronomie.
+- **Vorsicht:** Eigene Zeichnung nach der Geometrie, kein Messbild. Das echte Bild ist eine Rekonstruktion aus wenigen Teleskopen.
+
+### 82 Benzolring
+
+- **Herkunft:** August Kekulé, 1865. Die Kreisschreibweise nach Robert Robinson, 1925.
+- **Warum ikonisch:** Ein Sechseck mit Strichen ist das Zeichen für Chemie und organische Moleküle.
+- **Grammatik:** Sechs Kohlenstoffatome im Ring, an jeder Ecke ein Wasserstoff. Einfach- und Doppelbindungen wechseln sich ab. Der Doppelpfeil verbindet zwei Schreibweisen desselben Moleküls, der Kreis meint beide zugleich.
+- **Einsatz:** Chemie und Pharma, Struktur und Bindung, Muster aus Sechsecken.
+- **Vorsicht:** Der Doppelpfeil ist kein Gleichgewicht: Das Molekül springt nicht zwischen den Formen hin und her.
+
 ## Zahlen zeigen
 
-### 63 Flussband
+### 83 Flussband
 
 - **Herkunft:** Charles Joseph Minard, Karte des Russlandfeldzugs, 1869.
 - **Warum ikonisch:** Ein Band, das schmaler wird, erzählt Verlust ohne ein Wort.
@@ -588,7 +752,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Datenpipelines, Bewerbungstrichter, Budgetfluss.
 - **Vorsicht:** Zahlen erfunden. Bei echten Daten die Breite exakt halten, sonst lügt die Form.
 
-### 64 Polardiagramm
+### 84 Polardiagramm
 
 - **Herkunft:** Florence Nightingale, 1858.
 - **Warum ikonisch:** Ein Kreis aus Monatsflächen; eine der ersten Grafiken, die Politik verändert
@@ -598,7 +762,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Jahreszyklen, Saisonalität, Arbeitszeit über das Jahr.
 - **Vorsicht:** Werte erfunden. Wer den Radius statt der Fläche skaliert, übertreibt.
 
-### 65 Isotype
+### 85 Isotype
 
 - **Herkunft:** Otto Neurath und Gerd Arntz, Wien ab 1925.
 - **Warum ikonisch:** Reihen gleicher Figuren, die zählbar sind. Der Ursprung aller Piktogramme.
@@ -606,7 +770,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Einsatz:** Statistiken für alle, Jahresberichte, Erklärseiten.
 - **Vorsicht:** Werte erfunden. Die Figur ist eine eigene Silhouette, nicht von Arntz übernommen.
 
-### 66 Kammlinien
+### 86 Kammlinien
 
 - **Herkunft:** Gestapelte Messungen eines Radiopulsars in einer Dissertation von 1970; heute als
   Ridgeline-Plot bekannt.
@@ -618,7 +782,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
   ist sie hell, mit wanderndem Gipfel und eigenen Daten gezeichnet, um nicht an das Cover zu
   erinnern.
 
-### 67 Wärmestreifen
+### 87 Wärmestreifen
 
 - **Herkunft:** Ed Hawkins, University of Reading, 2018.
 - **Warum ikonisch:** Ein Band von Blau nach Rot, ohne Zahl und ohne Achse, versteht man weltweit.
@@ -628,7 +792,7 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 - **Vorsicht:** Die Reihe ist erfunden. Die Form ist mit dem Klimawandel verbunden; mit anderen
   Daten das Thema klar benennen, sonst liest man Temperatur.
 
-### 68 Bevölkerungspyramide
+### 88 Bevölkerungspyramide
 
 - **Herkunft:** Francis Amasa Walker, Statistischer Atlas der USA, 1874.
 - **Warum ikonisch:** Die Silhouette verrät die Gesellschaft: Pyramide jung, Glocke stabil, Urne
@@ -641,4 +805,4 @@ Allgemein gilt: Die Formen sind nach ihren Regeln neu gezeichnet, nicht abgepaus
 
 ## Weitere Kandidaten
 
-Noch nicht gezeichnet, aber ebenso ikonisch: Schnittmusterbogen, Kompassrose, Strickmuster, Schreibmaschinentastatur, Lochstreifen, Siebensegmentanzeige.
+Noch nicht gezeichnet, aber ebenso ikonisch: Schnittmusterbogen, Kompassrose, Strickmuster, Schreibmaschinentastatur, Lochstreifen, Siebensegmentanzeige, Koch-Kurve, Möbiusband, Pendelspur, Kristallgitter.

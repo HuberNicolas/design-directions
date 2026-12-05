@@ -67,6 +67,26 @@ import * as wafer from "./formen/wafer.js";
 import * as zeitdiagramm from "./formen/zeitdiagramm.js";
 import * as schaltplan from "./formen/schaltplan.js";
 import * as testbild from "./formen/testbild.js";
+import * as lorenz from "./formen/lorenz.js";
+import * as mandelbrot from "./formen/mandelbrot.js";
+import * as byrne from "./formen/byrne.js";
+import * as hutkachel from "./formen/hutkachel.js";
+import * as sierpinski from "./formen/sierpinski.js";
+import * as hilbert from "./formen/hilbert.js";
+import * as ulam from "./formen/ulam.js";
+import * as feigenbaum from "./formen/feigenbaum.js";
+import * as galton from "./formen/galton.js";
+import * as voronoi from "./formen/voronoi.js";
+import * as chladni from "./formen/chladni.js";
+import * as bohr from "./formen/bohr.js";
+import * as feldlinien from "./formen/feldlinien.js";
+import * as doppelspalt from "./formen/doppelspalt.js";
+import * as raumzeit from "./formen/raumzeit.js";
+import * as orbitale from "./formen/orbitale.js";
+import * as minkowski from "./formen/minkowski.js";
+import * as kepler from "./formen/kepler.js";
+import * as schwarzesloch from "./formen/schwarzesloch.js";
+import * as benzol from "./formen/benzol.js";
 
 export const GROUPS = [
   ["Netze und Wege", [metrolinien, taktknoten, gleisbild, etappenprofil]],
@@ -101,5 +121,24 @@ export const GROUPS = [
   ],
   ["Bücher und Druck", [satzspiegel, marmorpapier, buecherregal, halbton, katalogkarte]],
   ["Technik", [qrcode, leiterplatte, wafer, zeitdiagramm, schaltplan, testbild]],
+  [
+    "Mathematik",
+    [lorenz, mandelbrot, byrne, hutkachel, sierpinski, hilbert, ulam, feigenbaum, galton, voronoi],
+  ],
+  [
+    "Physik und Chemie",
+    [
+      chladni,
+      bohr,
+      feldlinien,
+      doppelspalt,
+      raumzeit,
+      orbitale,
+      minkowski,
+      kepler,
+      schwarzesloch,
+      benzol,
+    ],
+  ],
   ["Zahlen zeigen", [flussband, nightingale, isotype, kammlinien, waermestreifen, pyramide]],
 ];
